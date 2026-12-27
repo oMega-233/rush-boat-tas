@@ -1,0 +1,20 @@
+# Original Fish southeast harbor (66,35). The stock-fed component fixture
+# measured 2.5x coverage of the plastanium, oil and coolant sites.
+opening_copper_cap = [180, 21.25]
+release_seconds = 0.72
+harbor_boosted_oil_tiles = 18
+shared_dome_seconds = 330
+
+# Additional phase for the quoted southeast harbor connections.
+harbor_feed_phase = 110
+
+[commissioning_seconds]
+phase-weaver = 8
+plastanium-compressor = 5
+
+# Harbor dome and fuel links occupy both existing copper return paths.
+# The lower hull yard later occupies the starter smelter and its feeds.
+[retire_sites]
+east-copper-south = 330
+east-copper-north = 330
+east-seed-silicon = 400

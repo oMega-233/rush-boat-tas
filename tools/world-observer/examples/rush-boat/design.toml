@@ -1,0 +1,64 @@
+version = 1
+
+[[stages]]
+id = "copper-first"
+when.buildings = [{ x = 28, y = 64, block = "core-nucleus" }]
+blocks = [
+  ["mechanical-drill",37,67], ["mechanical-drill",40,67],
+  ["mechanical-drill",37,69], ["mechanical-drill",40,69],
+  ["mechanical-drill",37,71], ["mechanical-drill",40,71],
+  ["mechanical-drill",37,73], ["mechanical-drill",40,73],
+  ["conveyor",39,65,2],
+]
+runs = [["conveyor",38,65,2,8], ["conveyor",39,74,3,9]]
+
+[[stages]]
+id = "lead-first"
+blocks = [
+  ["mechanical-drill",17,53], ["mechanical-drill",20,53],
+  ["mechanical-drill",17,55], ["mechanical-drill",20,55],
+  ["mechanical-drill",17,57], ["mechanical-drill",20,57],
+  ["conveyor",19,61,0], ["conveyor",27,61,1],
+]
+runs = [["conveyor",19,53,1,8], ["conveyor",20,61,0,7]]
+
+[[stages]]
+id = "graphite"
+blocks = [
+  ["mechanical-drill",18,66], ["mechanical-drill",18,68],
+  ["mechanical-drill",21,66], ["mechanical-drill",21,68],
+  ["mechanical-drill",18,74], ["mechanical-drill",18,76],
+  ["mechanical-drill",18,78], ["mechanical-drill",21,76],
+  ["mechanical-drill",21,78],
+  ["graphite-press",21,70], ["graphite-press",21,74],
+  ["inverted-sorter",20,70,0,"coal"], ["inverted-sorter",20,74,0,"coal"],
+  ["conveyor",23,70,0], ["conveyor",23,74,0],
+]
+runs = [
+  ["conveyor",20,66,1,4], ["conveyor",20,79,3,5],
+  ["conveyor",24,74,3,10], ["conveyor",24,64,0,2],
+]
+
+[[stages]]
+id = "copper-expand"
+blocks = [
+  ["mechanical-drill",37,75], ["mechanical-drill",40,75],
+  ["mechanical-drill",37,77], ["mechanical-drill",40,77],
+  ["mechanical-drill",42,67], ["mechanical-drill",45,67],
+  ["mechanical-drill",42,69], ["mechanical-drill",45,69],
+  ["mechanical-drill",42,71], ["mechanical-drill",45,71],
+  ["mechanical-drill",42,73], ["mechanical-drill",45,73],
+  ["mechanical-drill",42,75], ["mechanical-drill",45,75],
+  ["mechanical-drill",42,77], ["mechanical-drill",45,77],
+]
+runs = [["conveyor",39,78,3,4], ["conveyor",44,78,3,14], ["conveyor",44,64,2,14]]
+
+[[stages]]
+id = "titanium"
+when.core = { graphite = 10 }
+blocks = [
+  ["pneumatic-drill",18,31], ["pneumatic-drill",21,31],
+  ["pneumatic-drill",18,33], ["pneumatic-drill",21,33],
+  ["conveyor",20,28,0],
+]
+runs = [["conveyor",20,34,3,6], ["conveyor",21,28,0,5]]

@@ -1,0 +1,9 @@
+name: world-observer
+displayName: World Observer
+author: oMega-233
+version: 0.6.2
+minGameVersion: 160
+main: worldobserver.WorldObserver
+java: true
+hidden: true
+description: Flight recorder, detailed snapshots, and opt-in local scripts for player movement and schematic construction.

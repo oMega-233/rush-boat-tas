@@ -1,0 +1,15 @@
+# After s008-060, tick 4265. Gamma mines copper during shortages in actions 0..13.
+second = 71.083333
+stock = { copper = 2, lead = 318, metaglass = 10, graphite = 4, silicon = 178 }
+
+[counts]
+"mechanical-drill:copper" = 80
+"mechanical-drill:coal" = 30
+"mechanical-drill:sand" = 12
+combustion-generator = 2
+silicon-smelter = 2
+graphite-press = 3
+
+[warming_until]
+# Completion ticks 4187 and 4265 plus 204 ticks to effective output.
+graphite-press = [73.183333, 74.483333]

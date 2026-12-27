@@ -1,0 +1,60 @@
+# Finite Fish reference with two 12-smelter banks and the northeast harbor.
+# Use the competition map at 28,28 with 3x construction and 2x unit production.
+# The adjoining schematic files preserve the rehearsed stage inputs.
+version = 1
+steps = [
+  # Start at the southwest Gamma and fund the first ore and glass lines.
+  { "id" = "east-copper-south", "action" = "build", "wait_for_resources" = false, "x" = 72, "y" = 35, "approach" = { "x" = 53, "y" = 30 }, "schematic_file" = "east-copper-south.msch" },
+  { "id" = "east-copper-north", "action" = "build", "wait_for_resources" = false, "x" = 72, "y" = 38, "approach" = { "x" = 55, "y" = 31 }, "schematic_file" = "east-copper-north.msch" },
+  { "id" = "east-seed-silicon", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 74, "y" = 28, "turns" = 0, "approach" = { "x" = 55, "y" = 31 }, "schematic_file" = "east-seed-silicon.msch" },
+  { "id" = "second-copper-stem-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 39, "y" = 70, "turns" = 0, "approach" = { "x" = 44, "y" = 52 }, "schematic_file" = "second-copper-stem-2.msch" },
+  { "id" = "copper-expansion-1", "action" = "build", "wait_for_resources" = false, "mine_while_waiting" = "copper", "timeout_ticks" = 10800, "x" = 29, "y" = 73, "turns" = 0, "approach" = { "x" = 32, "y" = 64 }, "schematic_file" = "copper-expansion-1.msch" },
+  { "id" = "graphite-and-lead-seed-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 24, "y" = 64, "turns" = 0, "approach" = { "x" = 32, "y" = 64 }, "schematic_file" = "graphite-and-lead-seed-1.msch" },
+  { "id" = "sand-glass-and-graphite-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 29, "y" = 52, "turns" = 0, "approach" = { "x" = 32, "y" = 64 }, "schematic_file" = "sand-glass-and-graphite-1.msch" },
+  { "id" = "starter-grid-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 21, "y" = 35, "turns" = 0, "approach" = { "x" = 20, "y" = 38 }, "schematic_file" = "starter-grid-1.msch" },
+  { "id" = "starter-grid-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 21, "y" = 67, "turns" = 0, "approach" = { "x" = 20, "y" = 50 }, "schematic_file" = "starter-grid-2.msch" },
+  { "id" = "wet-titanium-and-lead-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 19, "y" = 49, "turns" = 0, "approach" = { "x" = 20, "y" = 50 }, "schematic_file" = "wet-titanium-and-lead-1.msch" },
+  { "id" = "wet-thorium-and-coal-power-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 40, "y" = 44, "turns" = 0, "approach" = { "x" = 29, "y" = 50 }, "schematic_file" = "wet-thorium-and-coal-power-1.msch" },
+  # Commission the first bank of twelve small silicon smelters.
+  { "id" = "first-silicon-input-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 55, "y" = 61, "turns" = 0, "approach" = { "x" = 37, "y" = 53 }, "schematic_file" = "first-silicon-input-1.msch" },
+  { "id" = "first-twelve-smelters-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 52, "y" = 60, "turns" = 0, "approach" = { "x" = 39, "y" = 54 }, "schematic_file" = "first-twelve-smelters-1.msch" },
+  { "id" = "first-silicon-extraction-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 43, "y" = 57, "turns" = 0, "approach" = { "x" = 39, "y" = 54 }, "schematic_file" = "first-silicon-extraction-1.msch" },
+  { "id" = "first-blast-expansion-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 45, "y" = 48, "turns" = 0, "approach" = { "x" = 39, "y" = 54 }, "schematic_file" = "first-blast-expansion-1.msch" },
+  { "id" = "first-blast-expansion-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 23, "y" = 59, "turns" = 0, "approach" = { "x" = 39, "y" = 54 }, "schematic_file" = "first-blast-expansion-2.msch" },
+  { "id" = "initial-thermal-power-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 21, "y" = 28, "turns" = 0, "approach" = { "x" = 34, "y" = 46 }, "schematic_file" = "initial-thermal-power-1.msch" },
+  { "id" = "initial-thermal-power-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 69, "y" = 48, "turns" = 0, "approach" = { "x" = 48, "y" = 46 }, "schematic_file" = "initial-thermal-power-2.msch" },
+  # Commission the second bank of twelve, then fund phase and plastics.
+  { "id" = "second-twelve-smelters-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 67, "y" = 54, "turns" = 0, "approach" = { "x" = 49, "y" = 46 }, "schematic_file" = "second-twelve-smelters-1.msch" },
+  { "id" = "second-silicon-input-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 72, "y" = 51, "turns" = 0, "approach" = { "x" = 49, "y" = 46 }, "schematic_file" = "second-silicon-input-1.msch" },
+  { "id" = "power-seed-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 19, "y" = 25, "turns" = 0, "approach" = { "x" = 39, "y" = 38 }, "schematic_file" = "power-seed-1.msch" },
+  { "id" = "phase-seed-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 52, "y" = 34, "turns" = 0, "approach" = { "x" = 39, "y" = 38 }, "schematic_file" = "phase-seed-1.msch" },
+  { "id" = "first-plastanium-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 52, "y" = 38, "turns" = 0, "approach" = { "x" = 43, "y" = 37 }, "schematic_file" = "first-plastanium-1.msch" },
+  { "id" = "first-plastanium-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 54, "y" = 20, "turns" = 0, "approach" = { "x" = 44, "y" = 35 }, "schematic_file" = "first-plastanium-2.msch" },
+  { "id" = "oil-preparation-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 61, "y" = 12, "turns" = 0, "approach" = { "x" = 45, "y" = 33 }, "schematic_file" = "oil-preparation-1.msch" },
+  { "id" = "power-extra-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 17, "y" = 25, "turns" = 0, "approach" = { "x" = 40, "y" = 32 }, "schematic_file" = "power-extra-1.msch" },
+  { "id" = "connect-thermal-and-glass-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 30, "y" = 54, "turns" = 0, "approach" = { "x" = 36, "y" = 36 }, "schematic_file" = "connect-thermal-and-glass-1.msch" },
+  { "id" = "first-phase-and-mines-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 22, "y" = 24, "turns" = 0, "approach" = { "x" = 36, "y" = 36 }, "schematic_file" = "first-phase-and-mines-1.msch" },
+  { "id" = "extend-power-and-titanium-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 22, "y" = 21, "turns" = 0, "approach" = { "x" = 36, "y" = 36 }, "schematic_file" = "extend-power-and-titanium-1.msch" },
+  { "id" = "extend-power-and-titanium-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 67, "y" = 57, "turns" = 0, "approach" = { "x" = 48, "y" = 46 }, "schematic_file" = "extend-power-and-titanium-2.msch" },
+  { "id" = "finish-phase-bank-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 48, "y" = 33, "turns" = 0, "approach" = { "x" = 48, "y" = 46 }, "schematic_file" = "finish-phase-bank-1.msch" },
+  { "id" = "phase-mines-and-power-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 32, "y" = 24, "turns" = 0, "approach" = { "x" = 41, "y" = 38 }, "schematic_file" = "phase-mines-and-power-1.msch" },
+  { "id" = "graphite-surge-and-thorium-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 53, "y" = 29, "turns" = 0, "approach" = { "x" = 41, "y" = 38 }, "schematic_file" = "graphite-surge-and-thorium-1.msch" },
+  { "id" = "graphite-surge-and-thorium-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 22, "y" = 67, "turns" = 0, "approach" = { "x" = 36, "y" = 46 }, "schematic_file" = "graphite-surge-and-thorium-2.msch" },
+  { "id" = "graphite-surge-and-thorium-3", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 38, "y" = 27, "turns" = 0, "approach" = { "x" = 34, "y" = 37 }, "schematic_file" = "graphite-surge-and-thorium-3.msch" },
+  { "id" = "graphite-surge-and-thorium-4", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 43, "y" = 30, "turns" = 0, "approach" = { "x" = 34, "y" = 37 }, "schematic_file" = "graphite-surge-and-thorium-4.msch" },
+  # Stop alloy production at the launch reserve or when lead runs low.
+  { "id" = "surge-quota", "action" = "build", "wait_for_resources" = false, "x" = 30, "y" = 26, "turns" = 0, "approach" = { "x" = 34, "y" = 37 }, "schematic_file" = "surge-quota.msch" },
+  { "id" = "surge-and-thermal-bank-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 27, "y" = 22, "turns" = 0, "approach" = { "x" = 33, "y" = 36 }, "schematic_file" = "surge-and-thermal-bank-1.msch" },
+  { "id" = "plastanium-expansion-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 52, "y" = 20, "turns" = 0, "approach" = { "x" = 37, "y" = 31 }, "schematic_file" = "plastanium-expansion-1.msch" },
+  { "id" = "finish-plastanium-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 46, "y" = 21, "turns" = 0, "approach" = { "x" = 37, "y" = 31 }, "schematic_file" = "finish-plastanium-1.msch" },
+  { "id" = "finish-plastanium-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 67, "y" = 68, "turns" = 0, "approach" = { "x" = 52, "y" = 46 }, "schematic_file" = "finish-plastanium-2.msch" },
+  # Build the lower tiers, T4 materials and coolant before finishing the dome.
+  { "id" = "harbor-lower-tiers-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 53, "y" = 17, "turns" = 0, "approach" = { "x" = 52, "y" = 38 }, "schematic_file" = "harbor-lower-tiers-1.msch" },
+  { "id" = "harbor-lower-tiers-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 72, "y" = 67, "turns" = 0, "approach" = { "x" = 58, "y" = 46 }, "schematic_file" = "harbor-lower-tiers-2.msch" },
+  { "id" = "harbor-t4-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 69, "y" = 74, "turns" = 0, "approach" = { "x" = 60, "y" = 49 }, "schematic_file" = "harbor-t4-1.msch" },
+  { "id" = "t4-feed-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 68, "y" = 70, "turns" = 0, "approach" = { "x" = 60, "y" = 49 }, "schematic_file" = "t4-feed-1.msch" },
+  { "id" = "harbor-cryofluid-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 74, "y" = 76, "turns" = 0, "approach" = { "x" = 66, "y" = 59 }, "schematic_file" = "harbor-cryofluid-1.msch" },
+  { "id" = "harbor-dome-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 60, "y" = 60, "turns" = 0, "approach" = { "x" = 66, "y" = 59 }, "schematic_file" = "harbor-dome-1.msch" },
+  { "id" = "harbor-dome-2", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 26, "y" = 14, "turns" = 0, "approach" = { "x" = 41, "y" = 34 }, "schematic_file" = "harbor-dome-2.msch" },
+  { "id" = "late-thermal-power-1", "action" = "build", "wait_for_resources" = false, "timeout_ticks" = 10800, "x" = 19, "y" = 19, "turns" = 0, "approach" = { "x" = 34, "y" = 27 }, "schematic_file" = "late-thermal-power-1.msch" },
+]

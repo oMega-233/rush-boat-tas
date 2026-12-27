@@ -1,0 +1,48 @@
+# Existing Fish capital-start copper lanes. The two east lanes can buy their
+# eight nearest drills first, then add the other six to the same return.
+# Startup travel times are planning allowances in game seconds.
+[copper_lanes.east-copper-south]
+blocks = { mechanical-drill = 8, conveyor = 20 }
+belt_rate = 5.25
+delivery_seconds = 4
+[copper_lanes.east-copper-south-extension]
+blocks = { mechanical-drill = 6 }
+belt_rate = 5.25
+delivery_seconds = 8
+requires = "east-copper-south"
+
+[copper_lanes.east-copper-north]
+blocks = { mechanical-drill = 8, conveyor = 27 }
+belt_rate = 5.25
+delivery_seconds = 4
+[copper_lanes.east-copper-north-extension]
+blocks = { mechanical-drill = 6 }
+belt_rate = 5.25
+delivery_seconds = 8
+requires = "east-copper-north"
+
+[copper_lanes.east-copper-north-wet-pair]
+# Pump at (68,46), router at (68,45), and conduit at (67,45).
+blocks = {}
+wet_drills = 2
+fittings_bill = { copper = 15, graphite = 4, metaglass = 13 }
+fittings_work_seconds = 0.2
+delivery_seconds = 4
+requires = "east-copper-north"
+
+[copper_lanes.northwest-copper-export-1]
+blocks = { mechanical-drill = 5, conveyor = 18 }
+belt_rate = 5.25
+delivery_seconds = 6
+[copper_lanes.northwest-copper-export-2]
+blocks = { mechanical-drill = 5, conveyor = 21 }
+belt_rate = 5.25
+delivery_seconds = 6
+[copper_lanes.northwest-copper-export-3]
+blocks = { mechanical-drill = 5, conveyor = 24 }
+belt_rate = 5.25
+delivery_seconds = 7
+[copper_lanes.northwest-copper-export-4]
+blocks = { mechanical-drill = 5, conveyor = 26 }
+belt_rate = 5.25
+delivery_seconds = 8

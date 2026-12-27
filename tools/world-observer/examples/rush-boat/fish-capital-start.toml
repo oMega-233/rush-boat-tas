@@ -1,0 +1,576 @@
+# Fish competition map with the southwest Gamma at (28,28).
+# Capital ramp through wet ore, hot silicon, and the first scaled plastics and phase branches.
+# See economy-bound.md for native checkpoints and the remaining scale-up.
+version = 1
+
+# Use the two known southeast returns until the northwest exports pay for expansion.
+[[stages]]
+id = "east-copper-south"
+blocks = [
+  ["conveyor", 65, 36, 3], ["mechanical-drill", 66, 34], ["mechanical-drill", 68, 34],
+  ["mechanical-drill", 70, 34], ["mechanical-drill", 72, 34], ["mechanical-drill", 74, 34],
+  ["mechanical-drill", 76, 34], ["mechanical-drill", 78, 34], ["mechanical-drill", 66, 37],
+  ["mechanical-drill", 68, 37], ["mechanical-drill", 70, 37], ["mechanical-drill", 72, 37],
+  ["mechanical-drill", 74, 37], ["mechanical-drill", 76, 37], ["mechanical-drill", 78, 37],
+]
+runs = [
+  ["conveyor", 79, 36, 2, 14], ["conveyor", 65, 35, 3, 5],
+]
+
+[[stages]]
+id = "east-copper-north"
+blocks = [
+  ["conveyor", 64, 42, 3], ["mechanical-drill", 66, 40], ["mechanical-drill", 68, 40],
+  ["mechanical-drill", 70, 40], ["mechanical-drill", 72, 40], ["mechanical-drill", 74, 40],
+  ["mechanical-drill", 76, 40], ["mechanical-drill", 78, 40], ["mechanical-drill", 66, 43],
+  ["mechanical-drill", 68, 43], ["mechanical-drill", 70, 43], ["mechanical-drill", 72, 43],
+  ["mechanical-drill", 74, 43], ["mechanical-drill", 76, 43], ["mechanical-drill", 78, 43],
+]
+runs = [
+  ["conveyor", 79, 42, 2, 15], ["conveyor", 64, 41, 3, 11],
+]
+
+# Raw construction waits can use nearby copper from the northwest player's mining range.
+[[stages]]
+id = "graphite-first"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["mechanical-drill", 18, 66], ["mechanical-drill", 18, 68], ["mechanical-drill", 21, 66],
+  ["mechanical-drill", 21, 68], ["graphite-press", 21, 70], ["inverted-sorter", 20, 70, 0, "coal"],
+  ["conveyor", 23, 70, 0],
+]
+runs = [
+  ["conveyor", 20, 66, 1, 4], ["conveyor", 24, 70, 3, 6], ["conveyor", 24, 64, 0, 2],
+]
+
+[[stages]]
+id = "lead-first"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["mechanical-drill", 17, 53], ["mechanical-drill", 20, 53], ["mechanical-drill", 17, 55],
+  ["mechanical-drill", 20, 55], ["mechanical-drill", 17, 57], ["mechanical-drill", 20, 57],
+  ["conveyor", 19, 61, 0], ["conveyor", 27, 61, 1],
+]
+runs = [
+  ["conveyor", 19, 53, 1, 8], ["conveyor", 20, 61, 0, 7],
+]
+
+[[stages]]
+id = "northwest-copper-export-1"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["conveyor", 31, 62, 2], ["conveyor", 32, 62, 2], ["conveyor", 33, 62, 2], ["conveyor", 33, 63, 3],
+  ["conveyor", 33, 64, 3], ["conveyor", 33, 65, 3], ["conveyor", 33, 66, 3], ["conveyor", 34, 66, 2],
+  ["conveyor", 35, 66, 2], ["conveyor", 36, 66, 2], ["conveyor", 37, 66, 2], ["conveyor", 38, 66, 2],
+  ["conveyor", 39, 66, 2], ["conveyor", 40, 66, 2], ["conveyor", 41, 66, 2], ["conveyor", 42, 66, 2],
+  ["conveyor", 43, 66, 2], ["conveyor", 44, 66, 2], ["mechanical-drill", 34, 67, 1],
+  ["mechanical-drill", 36, 67, 1], ["mechanical-drill", 38, 67, 1], ["mechanical-drill", 40, 67, 1],
+  ["mechanical-drill", 42, 67, 1],
+]
+
+[[stages]]
+id = "northwest-copper-export-2"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["conveyor", 31, 63, 2], ["conveyor", 32, 63, 2], ["conveyor", 32, 64, 3], ["conveyor", 32, 65, 3],
+  ["conveyor", 32, 66, 3], ["conveyor", 32, 67, 3], ["conveyor", 32, 68, 3], ["conveyor", 32, 69, 3],
+  ["conveyor", 32, 70, 3], ["conveyor", 33, 70, 2], ["conveyor", 34, 70, 2], ["conveyor", 35, 70, 2],
+  ["conveyor", 36, 70, 2], ["conveyor", 37, 70, 2], ["conveyor", 38, 70, 2], ["conveyor", 39, 70, 2],
+  ["conveyor", 40, 70, 2], ["conveyor", 41, 70, 2], ["conveyor", 42, 70, 2], ["conveyor", 43, 70, 2],
+  ["conveyor", 44, 70, 2], ["mechanical-drill", 34, 71, 1], ["mechanical-drill", 36, 71, 1],
+  ["mechanical-drill", 38, 71, 1], ["mechanical-drill", 40, 71, 1], ["mechanical-drill", 42, 71, 1],
+]
+
+[[stages]]
+id = "graphite-second"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["mechanical-drill", 18, 74], ["mechanical-drill", 18, 76], ["mechanical-drill", 18, 78],
+  ["mechanical-drill", 21, 76], ["mechanical-drill", 21, 78], ["graphite-press", 21, 74],
+  ["inverted-sorter", 20, 74, 0, "coal"], ["conveyor", 23, 74, 0],
+]
+runs = [
+  ["conveyor", 20, 79, 3, 5], ["conveyor", 24, 74, 3, 4],
+]
+
+[[stages]]
+id = "early-power"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["mechanical-drill", 14, 68], ["mechanical-drill", 16, 70], ["combustion-generator", 16, 68],
+  ["power-node", 17, 72], ["power-node", 21, 72], ["power-node", 25, 69], ["power-node", 25, 65],
+  ["power-node", 25, 60],
+]
+
+[[stages]]
+id = "glass-direct"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["kiln", 23, 54], ["mechanical-drill", 21, 49], ["mechanical-drill", 21, 51],
+  ["mechanical-drill", 25, 53], ["mechanical-drill", 25, 55], ["power-node", 24, 56],
+]
+runs = [
+  ["conveyor", 23, 49, 1, 5], ["conveyor", 23, 56, 1, 5], ["conveyor", 23, 61, 0, 1],
+]
+
+[[stages]]
+id = "northwest-copper-export-3"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["conveyor", 31, 64, 2], ["conveyor", 31, 65, 3], ["conveyor", 31, 66, 3], ["conveyor", 31, 67, 3],
+  ["conveyor", 31, 68, 3], ["conveyor", 31, 69, 3], ["conveyor", 31, 70, 3], ["conveyor", 31, 71, 3],
+  ["conveyor", 31, 72, 3], ["conveyor", 31, 73, 3], ["conveyor", 31, 74, 3], ["conveyor", 32, 74, 2],
+  ["conveyor", 33, 74, 2], ["conveyor", 34, 74, 2], ["conveyor", 35, 74, 2], ["conveyor", 36, 74, 2],
+  ["conveyor", 37, 74, 2], ["conveyor", 38, 74, 2], ["conveyor", 39, 74, 2], ["conveyor", 40, 74, 2],
+  ["conveyor", 41, 74, 2], ["conveyor", 42, 74, 2], ["conveyor", 43, 74, 2], ["conveyor", 44, 74, 2],
+  ["mechanical-drill", 34, 75, 1], ["mechanical-drill", 36, 75, 1], ["mechanical-drill", 38, 75, 1],
+  ["mechanical-drill", 40, 75, 1], ["mechanical-drill", 42, 75, 1],
+]
+
+[[stages]]
+id = "graphite-west"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["mechanical-drill", 14, 73], ["mechanical-drill", 14, 77], ["mechanical-drill", 12, 71],
+  ["mechanical-drill", 12, 75], ["mechanical-drill", 12, 79], ["graphite-press", 12, 73],
+  ["graphite-press", 12, 77], ["bridge-conveyor", 11, 77, 0, [11, 73]],
+  ["bridge-conveyor", 11, 73, 0, [11, 69]], ["bridge-conveyor", 11, 69, 0, [11, 65]],
+  ["bridge-conveyor", 11, 65], ["conveyor", 11, 64, 0],
+]
+runs = [
+  ["conveyor", 12, 64, 0, 12],
+]
+
+[[stages]]
+id = "northwest-copper-export-4"
+stand = [33, 64]
+mine_while_waiting = "copper"
+blocks = [
+  ["conveyor", 30, 67, 3], ["conveyor", 30, 68, 3], ["conveyor", 30, 69, 3], ["conveyor", 30, 70, 3],
+  ["conveyor", 30, 71, 3], ["conveyor", 30, 72, 3], ["conveyor", 30, 73, 3], ["conveyor", 30, 74, 3],
+  ["conveyor", 30, 75, 3], ["conveyor", 30, 76, 3], ["conveyor", 30, 77, 3], ["conveyor", 30, 78, 3],
+  ["conveyor", 31, 78, 2], ["conveyor", 32, 78, 2], ["conveyor", 33, 78, 2], ["conveyor", 34, 78, 2],
+  ["conveyor", 35, 78, 2], ["conveyor", 36, 78, 2], ["conveyor", 37, 78, 2], ["conveyor", 38, 78, 2],
+  ["conveyor", 39, 78, 2], ["conveyor", 40, 78, 2], ["conveyor", 41, 78, 2], ["conveyor", 42, 78, 2],
+  ["conveyor", 43, 78, 2], ["conveyor", 44, 78, 2], ["mechanical-drill", 34, 79, 1],
+  ["mechanical-drill", 36, 79, 1], ["mechanical-drill", 38, 79, 1], ["mechanical-drill", 40, 79, 1],
+  ["mechanical-drill", 42, 79, 1],
+]
+
+[[stages]]
+id = "thermal-service"
+blocks = [
+  ["power-node", 13, 13], ["power-node", 17, 17], ["power-node", 21, 21], ["power-node", 25, 24],
+  ["power-node", 31, 26], ["power-node", 34, 28], ["power-node", 34, 33], ["power-node", 33, 38],
+  ["power-node", 34, 43], ["power-node", 34, 48], ["power-node", 35, 53], ["power-node", 29, 55],
+  ["power-node", 27, 59],
+]
+
+[[stages]]
+id = "northwest-compressor-grid"
+blocks = [
+  ["power-node", 16, 65], ["power-node", 18, 62], ["power-node", 21, 62], ["power-node", 24, 62],
+]
+
+[[stages]]
+id = "east-seed-silicon"
+blocks = [
+  ["combustion-generator", 67, 27], ["underflow-gate", 68, 27], ["conveyor", 69, 27, 2],
+  ["conveyor", 70, 27, 2], ["conveyor", 71, 27, 2], ["conveyor", 72, 27, 2], ["conveyor", 73, 27, 2],
+  ["conveyor", 74, 27, 2], ["conveyor", 75, 27, 2], ["conveyor", 76, 27, 2], ["conveyor", 77, 27, 2],
+  ["conveyor", 78, 27, 2], ["conveyor", 79, 27, 2], ["silicon-smelter", 67, 28], ["conveyor", 69, 29, 2],
+  ["conveyor", 70, 29, 2], ["conveyor", 71, 29, 2], ["conveyor", 72, 29, 2], ["conveyor", 73, 29, 2],
+  ["conveyor", 74, 29, 2], ["conveyor", 75, 29, 2], ["conveyor", 76, 29, 2], ["conveyor", 77, 29, 2],
+  ["conveyor", 78, 29, 2], ["conveyor", 79, 29, 2], ["conveyor", 80, 29, 2], ["conveyor", 67, 30, 2],
+  ["mechanical-drill", 70, 30], ["mechanical-drill", 72, 30], ["mechanical-drill", 74, 30],
+  ["mechanical-drill", 76, 30], ["mechanical-drill", 78, 30], ["mechanical-drill", 80, 30],
+  ["conveyor", 67, 31, 3], ["conveyor", 80, 27, 2], ["mechanical-drill", 72, 25],
+  ["mechanical-drill", 74, 25], ["mechanical-drill", 76, 25], ["mechanical-drill", 78, 25],
+  ["mechanical-drill", 80, 25],
+]
+
+# Two watered pneumatic drills start banking titanium before the first compressor purchase.
+[[stages]]
+id = "northwest-titanium-oil-return"
+stand = [24, 55]
+blocks = [
+  ["pneumatic-drill", 11, 44], ["pneumatic-drill", 14, 44], ["underflow-gate", 13, 58],
+  ["bridge-conveyor", 13, 59, 0, [13, 63]], ["bridge-conveyor", 13, 63], ["conveyor", 25, 63, 0],
+  ["mechanical-pump", 11, 46], ["mechanical-pump", 14, 46],
+]
+runs = [
+  ["conveyor", 13, 44, 1, 14], ["conveyor", 14, 63, 0, 11],
+]
+
+# The east lead return can feed the second kiln once it is built.
+[[stages]]
+id = "east-lead"
+blocks = [
+  ["mechanical-drill", 48, 18], ["mechanical-drill", 48, 21], ["mechanical-drill", 50, 18],
+  ["mechanical-drill", 50, 21], ["mechanical-drill", 52, 18], ["mechanical-drill", 52, 21],
+  ["mechanical-drill", 54, 18], ["mechanical-drill", 54, 21], ["mechanical-drill", 56, 18],
+  ["mechanical-drill", 56, 21], ["mechanical-drill", 58, 18], ["mechanical-drill", 58, 21],
+  ["conveyor", 60, 20, 1], ["conveyor", 60, 24, 0], ["conveyor", 62, 24, 1], ["conveyor", 62, 25, 1],
+  ["underflow-gate", 60, 23],
+]
+runs = [
+  ["conveyor", 48, 20, 0, 12], ["conveyor", 60, 21, 1, 2], ["conveyor", 61, 24, 0, 1],
+]
+
+[[stages]]
+id = "silicon-six"
+stand = [33, 60]
+mine_while_waiting = "copper"
+blocks = [
+  ["silicon-smelter", 45, 48], ["silicon-smelter", 45, 50], ["silicon-smelter", 45, 53],
+  ["silicon-smelter", 45, 56], ["silicon-smelter", 45, 59], ["silicon-smelter", 45, 61],
+  ["mechanical-drill", 43, 48], ["mechanical-drill", 43, 50], ["mechanical-drill", 43, 53],
+  ["mechanical-drill", 43, 56], ["mechanical-drill", 43, 59], ["mechanical-drill", 43, 61],
+  ["mechanical-drill", 47, 47], ["mechanical-drill", 47, 50], ["mechanical-drill", 47, 53],
+  ["mechanical-drill", 47, 56], ["mechanical-drill", 47, 59], ["mechanical-drill", 47, 61],
+  ["power-node", 35, 55], ["power-node", 41, 55], ["power-node", 47, 55], ["power-node", 47, 49],
+  ["power-node", 49, 58], ["power-node", 49, 61], ["bridge-conveyor", 42, 47, 0, [42, 49]],
+  ["bridge-conveyor", 42, 49, 0, [42, 52]], ["bridge-conveyor", 42, 52, 0, [42, 55]],
+  ["bridge-conveyor", 42, 55, 0, [42, 58]], ["bridge-conveyor", 42, 58],
+  ["bridge-conveyor", 45, 52, 0, [42, 52]], ["bridge-conveyor", 45, 58, 0, [42, 58]],
+  ["bridge-conveyor", 45, 63, 0, [42, 63]], ["bridge-conveyor", 42, 63],
+]
+runs = [
+  ["conveyor", 45, 47, 2, 3], ["conveyor", 41, 58, 1, 5], ["conveyor", 41, 63, 2, 11],
+]
+
+# The titanium gate gives the new compressor priority and returns surplus to the nucleus.
+[[stages]]
+id = "northwest-first-compressor"
+blocks = [
+  ["plastanium-compressor", 14, 58], ["mechanical-pump", 14, 60], ["mechanical-pump", 15, 60],
+  ["bridge-conveyor", 16, 59, 0, [20, 59]], ["bridge-conveyor", 20, 59], ["conveyor", 21, 59, 0],
+  ["bridge-conveyor", 22, 59, 0, [25, 59]], ["bridge-conveyor", 25, 59, 0, [25, 62]],
+  ["bridge-conveyor", 25, 62],
+]
+
+[[stages]]
+id = "west-titanium-one"
+when.core = { graphite = 10 }
+blocks = [
+  ["pneumatic-drill", 21, 31], ["conveyor", 20, 28, 0], ["mechanical-pump", 23, 31],
+]
+runs = [
+  ["conveyor", 20, 32, 3, 4], ["conveyor", 21, 28, 0, 5],
+]
+
+[[stages]]
+id = "west-titanium-three"
+blocks = [
+  ["pneumatic-drill", 18, 31], ["pneumatic-drill", 18, 33], ["pneumatic-drill", 21, 33],
+]
+runs = [
+  ["conveyor", 20, 34, 3, 2],
+]
+
+[[stages]]
+id = "water-west-titanium"
+blocks = [
+  ["mechanical-pump", 18, 29], ["conduit", 18, 30, 1], ["mechanical-pump", 23, 33],
+]
+
+[[stages]]
+id = "first-thorium"
+stand = [25, 25]
+when.core = { graphite = 30, titanium = 20 }
+blocks = [
+  ["laser-drill", 36, 32], ["conveyor", 31, 32, 3], ["conveyor", 31, 31, 3], ["conveyor", 31, 30, 2],
+  ["power-node", 13, 13], ["power-node", 17, 17], ["power-node", 21, 21], ["power-node", 25, 24],
+  ["power-node", 31, 26], ["power-node", 34, 28],
+]
+runs = [
+  ["conveyor", 34, 32, 2, 3],
+]
+
+[[stages]]
+id = "cool-first-thorium"
+stand = [35, 29]
+blocks = [
+  ["mechanical-pump", 36, 29], ["conduit", 36, 30, 1],
+]
+
+[[stages]]
+id = "wet-silicon-credit"
+blocks = [
+  ["mechanical-pump", 46, 55], ["conduit", 45, 55, 2], ["liquid-router", 44, 55],
+  ["mechanical-pump", 43, 63],
+]
+
+# Finish the second kiln and add phase power while the west drill accumulates thorium.
+[[stages]]
+id = "east-kiln-steam"
+blocks = [
+  ["steam-generator", 70, 23], ["mechanical-drill", 70, 25], ["mechanical-drill", 72, 23],
+  ["mechanical-pump", 69, 23], ["power-node", 63, 23], ["power-node", 68, 23], ["power-node", 52, 28],
+  ["power-node", 57, 28], ["power-node", 60, 28],
+]
+
+[[stages]]
+id = "east-second-kiln"
+blocks = [
+  ["kiln", 58, 23], ["mechanical-drill", 53, 24], ["mechanical-drill", 55, 24], ["conveyor", 54, 23, 0],
+  ["conveyor", 55, 23, 0], ["conveyor", 56, 23, 0], ["conveyor", 57, 23, 0], ["conveyor", 57, 24, 0],
+  ["conveyor", 59, 25, 0], ["conveyor", 60, 25, 0], ["conveyor", 61, 25, 1], ["conveyor", 61, 26, 0],
+  ["mechanical-pump", 53, 27], ["mechanical-pump", 55, 27], ["conduit", 53, 26, 3], ["conduit", 55, 26, 3],
+]
+
+# Keep the coal and sand arrivals independent so both inputs remain available at the core.
+[[stages]]
+id = "central-coal-return"
+blocks = [
+  ["mechanical-drill", 50, 49], ["mechanical-drill", 52, 49], ["mechanical-drill", 54, 49],
+  ["mechanical-drill", 56, 49], ["mechanical-drill", 58, 49], ["mechanical-drill", 60, 49],
+  ["mechanical-drill", 50, 52], ["mechanical-drill", 52, 52], ["mechanical-drill", 54, 52],
+  ["mechanical-drill", 56, 52], ["mechanical-drill", 58, 52], ["mechanical-drill", 60, 52],
+  ["conveyor", 63, 51, 1],
+]
+runs = [
+  ["conveyor", 50, 51, 0, 13], ["conveyor", 63, 52, 1, 10],
+]
+
+[[stages]]
+id = "southeast-sand-returns"
+blocks = [
+  ["mechanical-drill", 53, 36], ["mechanical-drill", 55, 36], ["mechanical-drill", 57, 36],
+  ["mechanical-drill", 59, 36], ["mechanical-drill", 51, 39], ["mechanical-drill", 53, 39],
+  ["mechanical-drill", 55, 39], ["mechanical-drill", 57, 39], ["mechanical-drill", 59, 39],
+  ["mechanical-drill", 52, 42], ["mechanical-drill", 54, 42], ["mechanical-drill", 56, 42],
+  ["mechanical-drill", 58, 42], ["mechanical-drill", 60, 42], ["conveyor", 62, 38, 3],
+  ["conveyor", 63, 44, 3],
+]
+runs = [
+  ["conveyor", 51, 38, 0, 11], ["conveyor", 62, 37, 3, 7], ["conveyor", 52, 44, 0, 11],
+  ["conveyor", 63, 43, 3, 13],
+]
+
+[[stages]]
+id = "central-ramp-steam"
+blocks = [
+  ["steam-generator", 53, 47], ["mechanical-drill", 51, 47], ["mechanical-pump", 53, 46],
+  ["power-node", 50, 47], ["power-node", 54, 46],
+]
+
+# The unrestricted unloader links the core and the mixer. Leave its two other sides clear.
+[[stages]]
+id = "southwest-pyratite"
+blocks = [
+  ["pyratite-mixer", 26, 24], ["unloader", 28, 25],
+]
+
+# Cross the west titanium return with the pyratite bridge and leave the return itself in place.
+[[stages]]
+id = "first-hot-crucible"
+timeout_ticks = 7200
+blocks = [
+  ["silicon-crucible", 21, 25], ["power-node", 23, 24], ["unloader", 25, 26, 0, "coal"],
+  ["unloader", 25, 27, 0, "sand"], ["unloader", 25, 29, 0, "pyratite"],
+  ["titanium-conveyor", 22, 27, 3], ["bridge-conveyor", 21, 29, 0, [19, 29]],
+  ["bridge-conveyor", 19, 29], ["conveyor", 19, 28, 3], ["conveyor", 19, 27, 0],
+  ["conveyor", 20, 27, 3], ["titanium-conveyor", 30, 23, 1],
+]
+runs = [
+  ["conveyor", 24, 26, 2, 2], ["titanium-conveyor", 24, 27, 2, 2], ["conveyor", 24, 29, 2, 3],
+  ["titanium-conveyor", 22, 23, 0, 8], ["titanium-conveyor", 30, 24, 1, 2],
+]
+
+# Fund the larger graphite draw before paying for the next plants.
+
+[[stages]]
+id = "northeast-wet-graphite"
+timeout_ticks = 10800
+blocks = [
+  ["blast-drill", 55, 59], ["mechanical-pump", 55, 63], ["conduit", 55, 62, 3], ["multi-press", 59, 60],
+  ["mechanical-pump", 61, 59], ["titanium-conveyor", 61, 60, 0], ["titanium-conveyor", 62, 60, 1],
+  ["titanium-conveyor", 62, 61, 1],
+]
+
+[[stages]]
+id = "first-live-phase"
+timeout_ticks = 7200
+when.core = { silicon = 190, thorium = 150 }
+blocks = [
+  ["phase-weaver", 47, 31], ["laser-drill", 44, 31], ["blast-drill", 48, 34],
+  ["mechanical-pump", 46, 31], ["mechanical-pump", 46, 34], ["titanium-conveyor", 46, 30, 0],
+  ["underflow-gate", 47, 30], ["underflow-gate", 49, 30], ["titanium-conveyor", 48, 30, 0],
+  ["titanium-conveyor", 50, 30, 0], ["titanium-conveyor", 51, 30, 0], ["titanium-conveyor", 52, 30, 0],
+  ["titanium-conveyor", 53, 30, 0], ["titanium-conveyor", 54, 30, 0], ["titanium-conveyor", 55, 30, 0],
+  ["titanium-conveyor", 56, 30, 0], ["titanium-conveyor", 57, 30, 0], ["titanium-conveyor", 58, 30, 0],
+  ["titanium-conveyor", 59, 30, 0], ["titanium-conveyor", 60, 30, 0], ["titanium-conveyor", 61, 30, 0],
+  ["power-node", 47, 28], ["power-node", 42, 28], ["power-node", 38, 28],
+]
+
+[[stages]]
+id = "northeast-steam-coal-endpoint"
+blocks = [
+  ["mechanical-drill", 50, 55], ["mechanical-drill", 52, 55], ["mechanical-drill", 54, 55],
+  ["mechanical-drill", 56, 55], ["mechanical-drill", 58, 55], ["mechanical-drill", 60, 55],
+  ["bridge-conveyor", 62, 57, 0, [64, 57]], ["bridge-conveyor", 64, 57],
+]
+runs = [
+  ["conveyor", 50, 57, 0, 12], ["conveyor", 64, 58, 1, 4],
+]
+
+# Connect the steam pair before commissioning the second weaver.
+[[stages]]
+id = "northeast-steam-pair"
+blocks = [
+  ["unloader", 64, 67, 0, "coal"], ["steam-generator", 62, 67], ["steam-generator", 65, 67],
+  ["mechanical-pump", 62, 69], ["mechanical-pump", 66, 69], ["power-node", 64, 68],
+  ["power-node-large", 57, 65],
+]
+
+[[stages]]
+id = "second-phase-with-thorium"
+timeout_ticks = 7200
+blocks = [
+  ["phase-weaver", 49, 31], ["laser-drill", 43, 36], ["mechanical-pump", 46, 36],
+  ["conduit", 45, 36, 2], ["titanium-conveyor", 51, 37, 3], ["titanium-conveyor", 51, 32, 2],
+  ["power-node", 42, 33],
+]
+runs = [
+  ["titanium-conveyor", 45, 37, 0, 6], ["titanium-conveyor", 51, 36, 3, 4],
+]
+
+[[stages]]
+id = "northeast-reserve-steam"
+timeout_ticks = 10800
+blocks = [
+  ["unloader", 61, 64, 0, "coal"], ["steam-generator", 60, 62], ["steam-generator", 60, 65],
+  ["mechanical-pump", 59, 62], ["mechanical-pump", 59, 66], ["power-node", 60, 64],
+]
+
+[[stages]]
+id = "south-titanium-blast"
+timeout_ticks = 10800
+blocks = [
+  ["blast-drill", 35, 23], ["mechanical-pump", 35, 27], ["conduit", 35, 26, 3],
+  ["titanium-conveyor", 32, 24, 1], ["titanium-conveyor", 32, 27, 2], ["titanium-conveyor", 31, 27, 2],
+  ["power-node", 33, 26],
+]
+runs = [
+  ["titanium-conveyor", 33, 24, 2, 1], ["titanium-conveyor", 32, 25, 1, 2],
+]
+
+[[stages]]
+id = "southeast-lead-blast"
+timeout_ticks = 10800
+blocks = [
+  ["blast-drill", 49, 15], ["mechanical-pump", 46, 15], ["conduit", 47, 15, 0],
+  ["titanium-conveyor", 62, 17, 1], ["bridge-conveyor", 62, 23, 0, [64, 23]],
+  ["bridge-conveyor", 64, 23, 0, [64, 25]], ["bridge-conveyor", 64, 25], ["power-node", 52, 15],
+  ["power-node", 56, 16], ["power-node", 61, 18],
+]
+runs = [
+  ["titanium-conveyor", 52, 17, 0, 10], ["titanium-conveyor", 62, 18, 1, 5],
+]
+
+[[stages]]
+id = "east-oil-and-titanium-feeds"
+timeout_ticks = 10800
+blocks = [
+  ["rotary-pump", 61, 15], ["liquid-router", 63, 16], ["conduit", 63, 19, 0], ["liquid-router", 64, 19],
+  ["conduit", 65, 19, 0], ["conduit", 66, 19, 0], ["liquid-router", 67, 19],
+  ["unloader", 66, 25, 0, "titanium"], ["titanium-conveyor", 66, 24, 3], ["router", 66, 23],
+  ["titanium-conveyor", 65, 23, 3], ["titanium-conveyor", 67, 23, 3], ["titanium-conveyor", 65, 22, 3],
+  ["titanium-conveyor", 67, 22, 3], ["titanium-conveyor", 63, 20, 1], ["titanium-conveyor", 63, 21, 1],
+  ["bridge-conveyor", 63, 22, 0, [63, 25]], ["bridge-conveyor", 63, 25], ["titanium-conveyor", 69, 20, 1],
+  ["titanium-conveyor", 69, 21, 1], ["bridge-conveyor", 69, 22, 0, [69, 25]], ["bridge-conveyor", 69, 25],
+  ["titanium-conveyor", 68, 25, 2], ["titanium-conveyor", 67, 25, 1], ["titanium-conveyor", 67, 26, 2],
+  ["power-node", 67, 24],
+]
+runs = [
+  ["conduit", 63, 15, 1, 1], ["conduit", 63, 17, 1, 2],
+]
+
+[[stages]]
+id = "east-plastanium-one"
+timeout_ticks = 10800
+blocks = [
+  ["plastanium-compressor", 64, 20],
+]
+
+[[stages]]
+id = "west-titanium-blast"
+timeout_ticks = 10800
+blocks = [
+  ["blast-drill", 14, 33], ["mechanical-pump", 14, 29], ["conduit", 14, 30, 1], ["conduit", 14, 31, 1],
+  ["titanium-conveyor", 15, 36, 1], ["titanium-conveyor", 26, 37, 3], ["power-node", 19, 36],
+  ["power-node", 24, 35], ["power-node", 24, 31], ["power-node", 29, 31],
+]
+runs = [
+  ["titanium-conveyor", 15, 37, 0, 11], ["titanium-conveyor", 26, 36, 3, 6],
+]
+
+[[stages]]
+id = "east-plastanium-two"
+timeout_ticks = 10800
+blocks = [
+  ["plastanium-compressor", 67, 20],
+]
+
+[[stages]]
+id = "southwest-thermal-reserve"
+timeout_ticks = 10800
+blocks = [
+  ["thermal-generator", 13, 11], ["thermal-generator", 15, 11],
+]
+
+# Use two core titanium feeds and keep the lower row's input bridge away from both product faces.
+[[stages]]
+id = "east-second-oil-bank"
+timeout_ticks = 10800
+blocks = [
+  ["rotary-pump", 61, 12], ["conduit", 68, 19, 3], ["conduit", 68, 18, 3],
+  ["unloader", 65, 25, 0, "titanium"], ["titanium-conveyor", 65, 24, 3],
+  ["bridge-conveyor", 66, 22, 0, [66, 18]], ["bridge-conveyor", 66, 18], ["titanium-conveyor", 65, 18, 3],
+  ["titanium-conveyor", 67, 18, 3], ["titanium-conveyor", 64, 15, 3], ["titanium-conveyor", 67, 15, 3],
+  ["titanium-conveyor", 69, 14, 1],
+]
+runs = [
+  ["conduit", 63, 12, 1, 3], ["titanium-conveyor", 64, 14, 0, 5], ["titanium-conveyor", 69, 15, 1, 5],
+]
+
+[[stages]]
+id = "east-plastanium-three"
+timeout_ticks = 10800
+blocks = [
+  ["plastanium-compressor", 64, 16],
+]
+
+[[stages]]
+id = "east-plastanium-four"
+timeout_ticks = 10800
+blocks = [
+  ["plastanium-compressor", 67, 16],
+]
+
+[[stages]]
+id = "southwest-phase-power"
+timeout_ticks = 10800
+blocks = [
+  ["thermal-generator", 17, 11], ["thermal-generator", 19, 11], ["thermal-generator", 21, 11],
+  ["thermal-generator", 23, 11],
+]
+
+# Cover the two weavers and their input drills together. The second weaver supplies its fuel.
+[[stages]]
+id = "phase-pair-projector"
+timeout_ticks = 10800
+blocks = [
+  ["overdrive-projector", 52, 33], ["conveyor", 51, 31, 0], ["conveyor", 52, 31, 1],
+  ["conveyor", 52, 32, 1],
+]

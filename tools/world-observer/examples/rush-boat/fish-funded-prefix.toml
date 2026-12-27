@@ -1,0 +1,13 @@
+# Stock at 72 s after the finite-stock copper prefix of fish-funded/route.toml.
+# Native rehearsal on the original eight-team save, southwest Gamma.
+second = 72
+installed = [
+  "east-copper-south", "east-copper-north", "second-copper-stem-2",
+  "copper-expansion-1", "east-seed-silicon",
+]
+
+[stock]
+copper = 183
+lead = 446
+metaglass = 10
+silicon = 221

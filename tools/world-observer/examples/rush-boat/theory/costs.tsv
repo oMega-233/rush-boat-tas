@@ -1,0 +1,141 @@
+rules	3.0000000	2.0000000	1.0000000	1.0000000	0.40000001	3.5500000	2.5999999
+initial	copper	600
+initial	lead	500
+initial	metaglass	10
+initial	silicon	150
+prior-power	5.3999996
+mine	copper	6.6666667
+mine	lead	6.6666667
+mine	coal	6.0000000
+mine	scrap	8.5714286
+block	graphite-press	0.32499999	2	true	0.0000000	copper=75.000000,lead=30.000000
+craft	graphite-press	coal=-1.3333333,graphite=0.66666667
+block	multi-press	1.3333334	3	true	1.8000000	graphite=50.000000,lead=100.00000,silicon=25.000000,titanium=100.00000
+craft	multi-press	coal=-6.0000000,graphite=4.0000000,water=-6.0000000
+block	silicon-smelter	0.18055555	2	true	0.50000000	copper=30.000000,lead=25.000000
+craft	silicon-smelter	coal=-1.5000000,sand=-3.0000000,silicon=1.5000000
+block	silicon-crucible	1.8527777	3	true	4.0000000	metaglass=80.000000,plastanium=35.000000,silicon=60.000000,titanium=120.00000
+craft	silicon-crucible	coal=-2.6666667,pyratite=-0.66666667,sand=-4.0000000,silicon=5.3333333
+block	kiln	0.44999999	2	true	0.60000002	copper=60.000000,graphite=30.000000,lead=30.000000
+craft	kiln	lead=-2.0000000,metaglass=2.0000000,sand=-2.0000000
+block	plastanium-compressor	1.5805556	2	true	3.0000000	graphite=60.000000,lead=115.00000,silicon=80.000000,titanium=80.000000
+craft	plastanium-compressor	oil=-15.000000,plastanium=1.0000000,titanium=-2.0000000
+block	phase-weaver	1.5027778	2	true	5.0000000	lead=120.00000,silicon=130.00000,thorium=75.000000
+craft	phase-weaver	phase-fabric=0.50000000,sand=-5.0000000,thorium=-2.0000000
+block	surge-smelter	1.0944444	3	true	4.0000000	lead=80.000000,silicon=80.000000,thorium=70.000000
+craft	surge-smelter	copper=-2.4000000,lead=-3.2000000,silicon=-2.4000000,surge-alloy=0.80000000,titanium=-1.6000000
+block	cryofluid-mixer	0.76388890	2	true	1.0000000	lead=65.000000,silicon=40.000000,titanium=60.000000
+craft	cryofluid-mixer	cryofluid=12.000000,titanium=-0.50000000,water=-12.000000
+block	pyratite-mixer	0.23611110	2	true	0.20000000	copper=50.000000,lead=25.000000
+craft	pyratite-mixer	coal=-0.75000000,lead=-1.5000000,pyratite=0.75000000,sand=-1.5000000
+block	pulverizer	0.18055555	1	true	0.50000000	copper=30.000000,lead=25.000000
+craft	pulverizer	sand=1.5000000,scrap=-1.5000000
+block	combustion-generator	0.12777779	1	true	0.0000000	copper=25.000000,lead=15.000000
+fuel	combustion-generator	coal	coal=-0.50000000,power=1.0000000
+fuel	combustion-generator	pyratite	power=1.4000000,pyratite=-0.16666667
+block	steam-generator	0.52499998	2	true	0.0000000	copper=35.000000,graphite=25.000000,lead=40.000000,silicon=30.000000
+fuel	steam-generator	coal	coal=-0.66666667,power=5.5000000,water=-6.0000000
+fuel	steam-generator	pyratite	power=7.6999999,pyratite=-0.22222222,water=-6.0000000
+block	differential-generator	1.5666667	3	true	0.0000000	copper=70.000000,lead=100.00000,metaglass=50.000000,silicon=65.000000,titanium=50.000000
+fuel	differential-generator	pyratite	cryofluid=-6.0000000,power=18.000000,pyratite=-0.27272727
+block	thermal-generator	0.98888886	2	true	0.0000000	copper=40.000000,graphite=35.000000,lead=50.000000,metaglass=40.000000,silicon=35.000000
+thermal	thermal-generator	1.8000000
+block	mechanical-drill	0.033333335	2	true	0.0000000	copper=12.000000
+drill	mechanical-drill	copper	0.092307694	2.5600001	3.0000000
+drill	mechanical-drill	lead	0.092307694	2.5600001	3.0000000
+drill	mechanical-drill	coal	0.085714288	2.5600001	3.0000000
+drill	mechanical-drill	sand	0.10000000	2.5600001	3.0000000
+drill	mechanical-drill	scrap	0.10000000	2.5600001	3.0000000
+block	pneumatic-drill	0.10555556	2	true	0.0000000	copper=18.000000,graphite=10.000000
+drill	pneumatic-drill	copper	0.13333334	2.5600001	3.5000000
+drill	pneumatic-drill	lead	0.13333334	2.5600001	3.5000000
+drill	pneumatic-drill	coal	0.12000000	2.5600001	3.5000000
+drill	pneumatic-drill	sand	0.15000001	2.5600001	3.5000000
+drill	pneumatic-drill	titanium	0.10909091	2.5600001	3.5000000
+drill	pneumatic-drill	scrap	0.15000001	2.5600001	3.5000000
+block	laser-drill	0.50833333	3	true	1.1000000	copper=35.000000,graphite=30.000000,silicon=30.000000,titanium=20.000000
+drill	laser-drill	copper	0.18181819	2.5600001	4.7999997
+drill	laser-drill	lead	0.18181819	2.5600001	4.7999997
+drill	laser-drill	coal	0.15789473	2.5600001	4.7999997
+drill	laser-drill	sand	0.21428572	2.5600001	4.7999997
+drill	laser-drill	titanium	0.13953489	2.5600001	4.7999997
+drill	laser-drill	thorium	0.12500000	2.5600001	4.7999997
+drill	laser-drill	scrap	0.21428572	2.5600001	4.7999997
+block	blast-drill	1.1833333	4	true	3.0000000	copper=65.000000,silicon=60.000000,thorium=75.000000,titanium=50.000000
+drill	blast-drill	copper	0.18181819	3.2399998	6.0000000
+drill	blast-drill	lead	0.18181819	3.2399998	6.0000000
+drill	blast-drill	coal	0.15789473	3.2399998	6.0000000
+drill	blast-drill	sand	0.21428572	3.2399998	6.0000000
+drill	blast-drill	titanium	0.13953489	3.2399998	6.0000000
+drill	blast-drill	thorium	0.12500000	3.2399998	6.0000000
+drill	blast-drill	scrap	0.21428572	3.2399998	6.0000000
+block	mechanical-pump	0.12500000	1	true	0.0000000	copper=15.000000,metaglass=10.000000
+pump	mechanical-pump	7.0000000
+block	rotary-pump	0.89444447	2	true	0.30000001	copper=70.000000,metaglass=50.000000,silicon=20.000000,titanium=35.000000
+pump	rotary-pump	12.000000
+block	impulse-pump	1.5416666	3	true	1.3000000	copper=80.000000,metaglass=90.000000,silicon=30.000000,thorium=35.000000,titanium=40.000000
+pump	impulse-pump	13.200000
+block	naval-factory	1.9222223	3	true	1.2000000	copper=150.00000,lead=130.00000,metaglass=120.00000
+block	additive-reconstructor	1.4222223	3	true	3.0000000	copper=200.00000,lead=120.00000,silicon=90.000000
+block	multiplicative-reconstructor	10.444445	5	true	6.0000000	lead=650.00000,silicon=450.00000,thorium=650.00000,titanium=350.00000
+block	exponential-reconstructor	35.500000	7	true	13.000000	lead=2000.0000,phase-fabric=600.00000,plastanium=450.00000,silicon=1000.0000,thorium=750.00000,titanium=2000.0000
+block	air-factory	0.70555556	3	true	1.2000000	copper=60.000000,lead=70.000000,silicon=60.000000
+block	overdrive-dome	3.4555554	3	false	10.000000	lead=200.00000,plastanium=80.000000,silicon=130.00000,surge-alloy=120.00000,titanium=130.00000
+boost	overdrive-dome	2.5000000
+block	overdrive-projector	1.3555555	2	false	3.5000000	lead=100.00000,plastanium=30.000000,silicon=75.000000,titanium=75.000000
+boost	overdrive-projector	2.2500000
+block	conveyor	0.0027777778	1	true	0.0000000	copper=1.0000000
+block	titanium-conveyor	0.012222222	1	true	0.0000000	copper=1.0000000,lead=1.0000000,titanium=1.0000000
+block	bridge-conveyor	0.039999999	1	true	0.0000000	copper=6.0000000,lead=6.0000000
+block	unloader	0.27222222	1	true	0.0000000	silicon=30.000000,titanium=25.000000
+block	conduit	0.0083333338	1	false	0.0000000	metaglass=1.0000000
+block	power-node	0.028888889	1	false	0.0000000	copper=2.0000000,lead=6.0000000
+block	power-node-large	0.079999998	2	false	0.0000000	lead=10.000000,silicon=3.0000000,titanium=5.0000000
+unit	risso	naval-factory	22.500000	metaglass=35.000000,silicon=20.000000	-	0.0000000
+unit	mono	air-factory	17.500000	lead=15.000000,silicon=30.000000	-	0.0000000
+unit	minke	additive-reconstructor	5.0000000	graphite=40.000000,silicon=40.000000	-	0.0000000
+unit	poly	additive-reconstructor	5.0000000	graphite=40.000000,silicon=40.000000	-	0.0000000
+unit	bryde	multiplicative-reconstructor	15.000000	metaglass=40.000000,silicon=130.00000,titanium=80.000000	-	0.0000000
+unit	sei	exponential-reconstructor	45.000000	plastanium=650.00000,silicon=850.00000,titanium=750.00000	cryofluid	60.000000
+deposit	coal	720.00000
+deposit	copper	385.00000
+deposit	heat	184.25000
+deposit	lead	349.00000
+deposit	oil	36.000000
+deposit	sand	1392.0000
+deposit	thorium	240.00000
+deposit	titanium	480.00000
+deposit	water	3324.0000
+site	blast-drill:coal	16.000000
+site	blast-drill:copper	16.000000
+site	blast-drill:lead	16.000000
+site	blast-drill:sand	16.000000
+site	blast-drill:scrap	0.0000000
+site	blast-drill:thorium	16.000000
+site	blast-drill:titanium	16.000000
+site	impulse-pump:oil	9.0000000
+site	impulse-pump:water	9.0000000
+site	laser-drill:coal	9.0000000
+site	laser-drill:copper	9.0000000
+site	laser-drill:lead	9.0000000
+site	laser-drill:sand	9.0000000
+site	laser-drill:scrap	0.0000000
+site	laser-drill:thorium	9.0000000
+site	laser-drill:titanium	9.0000000
+site	mechanical-drill:coal	4.0000000
+site	mechanical-drill:copper	4.0000000
+site	mechanical-drill:lead	4.0000000
+site	mechanical-drill:sand	4.0000000
+site	mechanical-drill:scrap	0.0000000
+site	mechanical-pump:oil	1.0000000
+site	mechanical-pump:water	1.0000000
+site	pneumatic-drill:coal	4.0000000
+site	pneumatic-drill:copper	4.0000000
+site	pneumatic-drill:lead	4.0000000
+site	pneumatic-drill:sand	4.0000000
+site	pneumatic-drill:scrap	0.0000000
+site	pneumatic-drill:titanium	4.0000000
+site	rotary-pump:oil	4.0000000
+site	rotary-pump:water	4.0000000
+site	silicon-crucible	6.7500000
+site	thermal-generator	3.0000000

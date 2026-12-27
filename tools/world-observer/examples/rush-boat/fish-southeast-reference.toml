@@ -1,0 +1,881 @@
+# Southeast harbor reference from the 2026-11-30 Fish player recording.
+# Start at the southwest nucleus (28,28) as Gamma on the original Fish map.
+# Use finite match stock, 3x construction and 2x unit production.
+# Movement keys temporarily override the route. Use F7 to pause or resume.
+version = 1
+
+# Copper, graphite, glass and the first silicon smelters.
+
+[[steps]]
+id = "east-copper-three-lanes"
+action = "build"
+x = 72
+y = 38
+approach = { x = 58, y = 37 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nDXRXW6DMBBG0cEGY+OYH3UdkbKRrqDqA02RGolARNJKVdW91/jWD9HJxzAzYORJei3NeV0e0/J4Hm+ifn7FzOPbNN9FvbxKuYzXSez9dDod409Lf53OH+NyOY/z8X27zLPY2P41fa+bmG39fEybiCwig5Txj3QQwIODGirQGcNFwy2GBkO7YZhhdGLIOC46bnE0ONodwxyjHYsiRezTogrpoYMWAhzAQwMOLNRgoIIyoncUFCB7bYidaa1lrWWtZa1lrWWtZa1lrWVtRMW1Nk6LaxMVlKBBZWowUEEJGhQUHI9nSiC1jA6coGfff2p5iMAhp1qdU7sfso1J7d/B78nllGoNyVPzOaXagRSohZxSrSV11LqcUq0nDdSGnFreL0h6yYRkDuChAQcWajBQQQkaFMQT/APuYyBV"
+
+[[steps]]
+id = "northwest-copper-trunk"
+action = "build"
+x = 38
+y = 69
+approach = { x = 46, y = 55 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nDXOXQ7CIBAE4Cm0lf5gegJv0AQP4gmMD1hJNKHU0GpijHd36SovX2aABXTQEvUwhcWF5WDvEO8PSm/Pzs8QxxPyYEcHNRuz740xEmWcHouL6EY3XG24Ddb3l3jzHorGPN1rigB2gMa6NDJGMBJUbBMp5UzBlKBTGgoyUSUUak4roAtERghBZ1fknyLt0Q+ZDaN4iuL0m1lxqpmGy4YfarhsuWy5JL4DTxqp"
+
+[[steps]]
+id = "northwest-copper-router-lanes"
+action = "build"
+x = 38
+y = 72
+approach = { x = 44, y = 59 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nC3ObUrDQBSF4ZM7+bbNB66jEIvbcAXijxgHLKSJpFEQce9m8joQHu6ZO4eo1r1TOczT6qf1qf+Q/fwqHftXP95kzy+Kp/7qld+67nzqHs5O+bb85b/nRc3VD+/9dBn68fS2XMZR6TJ/rn6R9CiZjnJSBgcwVYQVYUVYE9aENWFD2BA2hC1hS7gRbcVtuNmPKQIDBzEkkEIGORRQwh3sX+g0Oo1Oo9PoNDqNzo1oW3FM/8SQQMpKFkgCIdynHErCA9MRXPjF8KBgs2Bz4w+Wbhu7"
+
+[[steps]]
+id = "northwest-copper-drill-rows"
+action = "build"
+x = 40
+y = 74
+approach = { x = 44, y = 59 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nC3KQQrCMBAF0G/UWoYhdOcpCkG9hicQFzEGLExTsd2Jd9f2O4v5w58HRbOGpKFMuUzn+IR7f1BZvGUb4S5XbErsM+oxhGMbDqcVmj6nRyxditbeX50ZgD0gqLBMPS/H2DJ2DGHMx0KEREiEHyFREiVREiVREk/iSTzJvwRLsPzNF3U1E5k="
+
+[[steps]]
+id = "northwest-copper-and-starter-silicon"
+action = "build"
+x = 35
+y = 74
+approach = { x = 41, y = 61 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nDXO4UrDMBSG4c+Tdm036wZuF+GPQEHxLrwC8UdWj7OQJtLGiYj3broPS+ApzXkPxQFbg3UfQ9KQntwH5OcXK++O6mfI8wuK4EZFPXfdg+3uH0vsRu3fXRh65+3rNHiPOudn/Y4T2njW6c3HL3tySbHv43j8nNMQgz1p0MmlPLSdBz/kxM6j+qQTgDugwRXyKdDCLFyTDVmThtSkIitSkoKYBWEuzIW5MBfmwlyYC3P5z4XLMst7/kHkjRduyG7B5LvLc8uPeRUpSUUasiEtE0NKUpGG5MmCA39a0Cu8"
+
+[[steps]]
+id = "southeast-starter-silicon-feed"
+action = "build"
+x = 74
+y = 27
+approach = { x = 61, y = 41 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nCXMUQqCQBDG8c9xNLOCDtAVBCHqFp0gethsK2HdDRUjorunfvOwv32Y+WODJEZeBd9b35/MC/L9IXXmal0HOV+g3jQWWVeWh6LcH2NsG1s9ja8r44pbWzuHTRhse3fhXTxMP+6OtcF+QgtgBwjmUZKSjOTTE2FekvEjEIGQmChJSEoWJCNLkpNoOpkayoqyoqwoK8qKsqKsKCszK7Ke+AMF0xxn"
+
+[[steps]]
+id = "southeast-starter-silicon-and-drills"
+action = "build"
+x = 74
+y = 29
+approach = { x = 61, y = 41 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nCXMMQ4CIRQE0BFcXTVmLfYaJBTGeAlPYCxY/FGSDxjAynh3cZkp3lSDAZ3E1sZQKJSLeUF8vlixmYgzxPWGZTCe0GetT0ofzxIHT/ZpgrOG1T05Zow2+umdi4tBPShQMiUmDNmxq8cqe+JCCUAPyNqarrFubBq7xv7PAnME5vkDzvQhBQ=="
+
+[[steps]]
+id = "northwest-first-graphite-press"
+action = "build"
+x = 22
+y = 75
+approach = { x = 37, y = 64 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nC3N3QqCQBAF4KOutplJ172D4EVQL9ETRBebTSqsP6xiRPTuaaeb+YbhcAYh0gBx0bWjtOPZ9PDfH0TW3MQO8C9XqNY0Aj3k+THLDycFPYcneXUO224S97DdMyvNKNg1UlSmrQtjs7urrUVaOtNX9ShZ72QYAOwBHwmChQ2JyZposiIRCYkiAZkXbx7gKSEx0SQiivj4xf8oEhFNYjKXLdUe+Av4Ap1MIfU="
+
+[[steps]]
+id = "northwest-second-and-third-graphite-presses"
+action = "build"
+x = 20
+y = 73
+approach = { x = 35, y = 65 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nD3OTU7DMBAF4BfbSfNDWjgFq0hZIS7BCRALE9w2khtHjilCiLvj6ZNYfTOjp5lBhweNdgpLckt6sSvUzy8qb9+d36Be32AWe3Got3F8HsansUSdw1f3HSKqGD6Ti9ifol3Pc3LDGt22oQ9XF48+fA0nmxzuL24622WerB8+4uw9gEeggYIWCqFiV0lXoM2RXDWkJjtSkZIYookSVE4WQiljzcX/vcoLNEM3atKQlnTkjvRkTw5CmYt8zHC5kQ/kkJFay2/CjjSkIz054PZ6SXLyD8BYJWw="
+
+[[steps]]
+id = "west-graphite-and-export-trunk"
+action = "build"
+x = 26
+y = 58
+approach = { x = 32, y = 62 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nCXR0U6DMBQG4J9SoGMbTp3bnNM3ICHeGBNfwScwXlRWN5IOCKDGGN99Lf9F8/Ukf5tzWjxgHSItm3ow9fCqW4i/f8RWfxjbQ7y9Q9b6ZKD6onjOi6dHiezQ6fZYDSZvO9P3UO7wt/ltOmRf9d50n7b5yQ96MFicTHnUdVVqm++7yloAL0CCG7dBjGsgwBTCk5IJUSQhMYmIJCERJCAzMicZuSALcukIPCGJSEwSosiEpGRKZmROMs/SNxW4sUZWZE025JZsyR3ZkXuPcJdJuOauHFK4x3FV6K6OPCuyIVuyI0s/mI8IRgQjI6lbY3KsFCtJBIkJSOq/5gwKCibI"
+
+[[steps]]
+id = "west-kilns-and-initial-power-grid"
+action = "build"
+x = 21
+y = 34
+approach = { x = 20, y = 36 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nE2OwWrCQBCG/0w2sigUKfbiQdBC8RJIoYe+hE8gPaxxweBmE1ToQXzwNtbp7EZKD8M/3zcz7GKCZYph2fiT9aeVaUHnCwbObKw7gtYfUN7UFvpYvBZ58f6WYlzbcmd8VRqXbw+Vcxi2zac95L7ZWqh95TyAMaAxlwaDEImIhVbc8RUEJZXwF1LxI8w0IUM/S2R9eucrd8KEJx0uMr4xCwMTYQodf0d+0Gl8JnB239H/nOKf6OjPdVK36KDjREr1v6U+EILwiJc+noFf+UQ6dg=="
+
+[[steps]]
+id = "northwest-coal-and-bridge-feed"
+action = "build"
+x = 14
+y = 73
+approach = { x = 19, y = 57 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nD3OXwqCQBAG8M9d/5tZjx1CUOihS3SC6GHVpYR1DZUgoqN1qZ4D23WgheE3s3wDAx9bjrju9ST1dBQ3sOcLvhKVVCPY6QxXi04iHIuyzIvDnmPTyfoqdFsLlTdDqxRCs36Xj35AVg1tc5H5/wPYAS4iwAGDD24JiJCIiNjimmbBIWD3PIIhoeSKSIk1kYEzgxfY8DzPX9jRCUz7MfWGPSPBQkpkWJ5HBEREJIRJ/gBxJCjk"
+
+[[steps]]
+id = "west-graphite-press-expansion"
+action = "build"
+x = 19
+y = 67
+approach = { x = 19, y = 57 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nEXN0WqDMBTG8a9JmmM7a9z92BsI3S4Ke4g+wdhF5sIqpFZUBqP03Zf4USaaXw4c/uIRzxrb9tLPoZ+PfoC63mCj/wxxgnr/gOn9OaCY9i+vzf7toFGfQ3vyfdf62HyNXYyovkc/nLo5NMMYpglFyv2E38sI4JA+PGF5KlIDKyi4jLlPJdKRL+lVRBND1sQSIQXZkC15IKu0tKSEMWFMGBPGhDFhTBgTxoSxhZLNHamII3X+WUYTQ9bEEiEF2WRKpnekIo6bjpsub+L/0flQvCtOhpPhZDnZPP0Bc1wfDg=="
+
+# Mechanized extraction, silicon banks and the power grid.
+
+[[steps]]
+id = "west-lead-and-southwest-pneumatic-mines"
+action = "build"
+x = 19
+y = 48
+approach = { x = 19, y = 52 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nE3QX0uEQBQF8KOjo462a09BCD7V28IuEfQl+gTRw+QOJPgPdYOIvntzPQW9+GPk3HtGcY17BdOMw+qG9dlOCL++oTv75roF4csrosH2DulyPD0cTscnjbJ3zbsd2sZ2h/Pcdh30Ms6rm5H4NedLu2I/De7S27VtfhP7fzPTpZ+Q+uiH+xxnAI9AihsggMKdP/vTrWDkpbCdgEoeIYmI/qPmXEVqzlWklqkSCUKFHWJASEgmq0q/YIvkjOTwqSuPEgzJSEoSoklMIqJISAJZthOkyEiRL0UQyk0QxDIsEU0SkpKMGJKTgg0FGwr5bwJ4a7AP8n1GapVftqFJJPwA08As9g=="
+
+[[steps]]
+id = "southwest-wet-laser-drills"
+action = "build"
+x = 27
+y = 38
+approach = { x = 21, y = 50 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nEWO3U7DMAyFz5o0C93GRscV71BpQ7wGT4C4CF0kitKk6o+4QLw4HQR7ESKK/dkn9lFwi71AUQc/Wj8+mg7ZxyeUMy/WDcieniG9aS30cDg+VMf7Q45ta+tX45vauKqb2g76bfL12ASPogvvtq98OFmsnBmoPvWNc1B9mEbbA7gDJP7PAhvuGSIhY1xT0N0m7Bgg8bK545EMeyy1jBEqzpQF5ziTXmKjcyziF6l5PMdvyPgTz+CdG5Q6o7f5MinIUbHjGgWoK9mYxYL/uMYVY/UHnbBMUAl5gkwQCeTyC7LOPqI="
+
+[[steps]]
+id = "north-silicon-first-two-smelters"
+action = "build"
+x = 59
+y = 67
+approach = { x = 39, y = 58 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nC1MSQ7CMAwcukDpgZx5RKQWiQP9Ay9AHAo1KChNUJKCEOoj+RDgVrUtezyeMeZIY+RnawKZsK/vEO+ienulFXPVru8x1/WJtEd0OCIxdUvIfFFuZbkpUohJKX1LOpCDODnVXEky96CXdchunTkHZQ1WnWnIXbR9ymsdCEKxxAVqpLdu8AI5kCBmwGMGrhRYANH69/t+eE3GdThxRKxkIh5zbBHEQM6mL2xeDooJ/QH1fzDC"
+
+[[steps]]
+id = "north-silicon-bridge-branches-and-drill"
+action = "build"
+x = 56
+y = 64
+approach = { x = 39, y = 58 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nFVOW2rDMBAcv2TZLvVfbyFIWig0d+gJSj/sWAkuihRkJ6GEnDzQdOS60EpoZ2d2drWoUCUo186O2o6vzR71ebE6D73pqa1eLhcI07TaDIjf3pHaZqchh8XyWS2fHiXuD7bTfmPcSW2bUaPu7VH7UXdqcASPcu9O2ivrOhbnsWrYaROK8uNg12PvLMRsr1rTDKPqfG8M6tb33VYrthz1p/MAHoCMN44QQ2RAQcyQSoEUCV92u1JJ6YzIo2BlLmTOyhezJKi3a8jpnBgEYzH1QLKhSAlkHIbyB/IAcWAgFJCBzWIaNpIcgZAUvzwLTok7TAuWgiECe/hdPu0RTs77j4q/9BsSy0NR"
+
+[[steps]]
+id = "north-silicon-next-four-smelters"
+action = "build"
+x = 57
+y = 69
+approach = { x = 43, y = 62 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nE2LWwrCMBBFr03V2gddScBCwVW4AvEjbQcNTNKSREHEvZvYH+fBzBnmoEEjUI6zDWTDWS3I3h/sWA3EHtnlitwqQyj8sTvJru9ztIPT041kdJ70mh1ar1lHkt4QB3KoBlY+yMlpZrSGxruyelQsl4dZAJRAjmwfN4E1xD9uYm+BDAcUK4lUdfLSqNJxt2p1zB/Fly9AkyNE"
+
+[[steps]]
+id = "north-silicon-four-more-and-pumps"
+action = "build"
+x = 53
+y = 65
+approach = { x = 43, y = 62 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nCWLzQrCMBCEx6T+FSFPErAHxZfwCcTDGhcMbNbQpCfx3Y3tHOYbZhgcsLfow1sra71Shvl8sRF6sBSY2x2dUmLsynG4+OF0tnAlSmwHXxJL5REuK0+Jagz+OUYRuMThRRoDic9TygC2QP83oIPBXDSsMMu0YBbYZVsDP6PpHnI="
+
+[[steps]]
+id = "north-silicon-final-smelter-and-steam"
+action = "build"
+x = 48
+y = 65
+approach = { x = 43, y = 62 }
+timeout_ticks = 10800
+wait_for_resources = false
+mine_while_waiting = "copper"
+schematic = "bXNjaAF4nCWO3U7DIBiG30LXNtM5f7bqdF4CiTsxehFegfGAtURJKK2UxgPjjbso+wiQ8OR5w/cC7rHmmDe99cr6FzmAff+gMHKvzAj2+obcyk6hGh92z2L3+FRiOXolO/GurHLS9w7zof9STti+VVh2qvmQVjfSiGHqBpzsjRy9aJ02hka10fSWGDtlvHIoSdpJeyyM/px0K1w/xRyogVNUQIYSecUxQ047AwuHeCKrGGU8/IdATouc0nAIf+RbnFVZ+EXMNigAjgu6TnYeS3OssIhhTU75lpxHXIHNcJdwm7BJuEm4TqgTVgReYE2gsstYxujbJXAELZs+kA=="
+
+[[steps]]
+id = "central-steam-generator-and-power-links"
+action = "build"
+x = 51
+y = 42
+approach = { x = 51, y = 44 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nB1OQU7DMBAc201kUkGphAofQJwsBU58ghcgDiasaKXYiRIXhBAPJ1DMpIfVzs7Mzi6ucGNQNV1MEtOD76E/v1C2/lnaEfrxCYvog8CO9V3tbu/rBVZjEh/cq0QZfOoGVH33LoOL3YtgnXbJx90+OEa+yQflVZBmS67xrev3oQewBEpcAwoWp9bkHxiU+Q8FZ0V8bnU+EGlyiv611TA5519ozmdYUp+Iy6N+gRNrgTwxp8rf3JpmL+tAT8FTBTNnn7EG82lFx8Rdjcs5cW4KymBD9UjytX8u9Uq6"
+
+[[steps]]
+id = "southeast-sand-blast-drill"
+action = "build"
+x = 61
+y = 21
+approach = { x = 51, y = 42 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgYWBhZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwMtQ1tDRiZOBOykksLtFNKcrMyWFgYGAEISABAJJdEEE="
+
+[[steps]]
+id = "southwest-first-thermal-generator"
+action = "build"
+x = 19
+y = 26
+approach = { x = 38, y = 36 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nBWJQQqDMBQFnzGt4s6DBNrseghPIC6+7addxB+JgS7EkwvGuBmYGVQoSzRvL5EldjRDrRvujkZ2C1Q/QAtNjHp5WGueL6vQzP7PwYj/MNr44zCRM18WDhR9AKBwodZpR4FbOrLplHLOdq0TyD8c8A=="
+
+[[steps]]
+id = "west-batteries-and-coal-generators"
+action = "build"
+x = 32
+y = 39
+approach = { x = 35, y = 36 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nE3LTQrCMBAF4Ne0VBEEBREVV2rdFUr1Gp5AXKRxsIX8SBIXIt7dhGxkFh/zZh6O2OaYCKM9aX/hT7DPF6XkHUkHdr2h0FwRxq5pT3XbnAvMfU9WcVk/SJPl3liMOu492TdmikTP9SDC+W4HKbEQRnUv5wej/wrAFCgDyMDCBLIEIgw7LIE8sEqsI1XaqrgxHOILwz6GsbBJYeAHiCUm9g=="
+
+[[steps]]
+id = "central-coal-power-bank"
+action = "build"
+x = 49
+y = 53
+approach = { x = 38, y = 40 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nCWOQU7DMBBFP0lIHKcSXXTJFSxVVa/BCRALNx2VSI5dOUEsEJdmW4SZ6aye5vmP/2CDTQ07prhSXF/8FdXXN9rgTxQWVK9vaKKfCWbZH47usD/W2M40vvs4jT64c55CwG5M8+ljWacU3YUiZb+mjO01fVJ2MZ3JBZ8vBOAZaNACDwyj6FkzrOBRJDjQKqxEOk12mjS6bjRpdK/XyeqeVXlXgkYjlb5BwVJEZ/ryx72N3FJ+uYWbmANzKLfyw5mncrs39lI86DWDTkY+EdQqKwVP/6QdLq4="
+
+[[steps]]
+id = "west-first-wet-blast-drill"
+action = "build"
+x = 23
+y = 52
+approach = { x = 38, y = 40 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nCWMQQrCMBREx9/YVl14koAW7C08gbj4TQMGfmIw6ap4d7/KvOHBLAY7mAZ790zVp3rlDFrfaIUnLwV0u8Mkjh59OQ0XO5zHBodJuFQ7v4IIjtG7B6fgWGxeYkanV/MSKoAW2GiUHgSl0xLp/tP2L/PVB4sTGYc="
+
+[[steps]]
+id = "clear-west-feed-for-kiln-expansion"
+action = "clear"
+approach = { x = 34, y = 44 }
+timeout_ticks = 10800
+sites = [
+  [36, 56, "power-node"],
+  [34, 55, "power-node"],
+  [20, 59, "conveyor"],
+  [19, 59, "conveyor"],
+  [19, 60, "mechanical-drill"],
+  [18, 59, "conveyor"],
+  [17, 59, "conveyor"],
+  [17, 60, "mechanical-drill"],
+]
+
+[[steps]]
+id = "west-kiln-expansion-and-wet-mines"
+action = "build"
+x = 29
+y = 56
+approach = { x = 34, y = 44 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nE3Q7U6DMBgF4MPHoMAc25zTmyBx+6FXsSsw/uhGVWIpBDoXY7xxzYJtXzGSkKcnh5e0xQ3yAOmhUVooveMt/I9PRJLvhezhPzwiVLwWYP3t9r7Ybu4SLHSluaqOdWGm3sR702F2VKXonmRzKp65FpjX4vBivjlwWZRdJSXY37f5v6491i3StjmJrlBNKRC+VlIh20ve69/JvDKDnRZl0TeGDsAG8OGegAiJCRERMcGIhEiJzLyexSMCIiQmREQwIiFSIiOm8DxDDOaZdWx/emHxMbO7CQwxfJuYTTmlOXXzMbluQWlJ3XJMrruktKJuNSbXXVFaU7cek+uubQrdNkwdgbHJcB6+EA1ne0vDt7vA0KyndtzC7MXZM5lVao/yA6P5RUc="
+
+[[steps]]
+id = "northeast-silicon-feeds-and-first-smelter"
+action = "build"
+x = 68
+y = 57
+approach = { x = 53, y = 54 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nFVQW07DMBCcpIkTp03yzSGCSj8Q9A6cAPERGlOM8ih5UKGqh+Q6RdTsxqUVjqzZHe9MdhcpkgmiVVP3qu4f8g3S3Xy563SpiVve7/cQZf6syg7u4xO8Oq8Uwm6+uMsWN7cR0kqtXvNar/Iy2wwVyU/SrKtU2asW6XOri7XKiPtQn02L8G2oV71uaiRDXaj2pWy22TrvFVJNJW2viqxrWtYGJCoG3SMu9fugi6xtBubF6T3aNFvVZnVTKADXgEsAh8Dh2IMbwJ4JfS5d4jiEz4EPSEp8ywsOPQQE3gQhkwKxNYmpaJQKKxVnqbBSAZelApKlwkrJkSGwMDqyjCKHgTuS1lbCYVt5tpXWlhL2k9ZPWqPIwtTCjCEhoNlnlNOJLSQMknycUJijHZP+zPNPzDfYk/twIUJqZWS4Fwc8CfG8wOhvgc64z2lgzPGLdntFBSFmoWcO5mh+6BoycM1hLPMua+fU/58Gl/QXn5xdgA=="
+
+[[steps]]
+id = "central-titanium-export-and-two-smelters"
+action = "build"
+x = 45
+y = 60
+approach = { x = 45, y = 54 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nEXLQQrCMBCF4b9JUemmeAzRinSlh/AE4iLqIIE0lSYKIt7dhCyczfceM8OWWtNcRx/Fx6N5oD5fZs5cxAXU6UztzSAswq4/dH2/17SXyd7u0qWfl7zHiTZYZ1PrwiAuysQy2mi8fQ7/G2hgDXPKaCpWKBKbjKJOscqogs6knHe6QKHK/ADlEyA5"
+
+[[steps]]
+id = "close-west-titanium-export"
+action = "build"
+x = 21
+y = 59
+approach = { x = 45, y = 54 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgZGBkZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwNtA1MrJgZBAsySxJzMsszdUF6ipLrcwvYmBgYGSAAAAbbxLy"
+
+[[steps]]
+id = "northeast-silicon-nine-smelters"
+action = "build"
+x = 66
+y = 56
+approach = { x = 45, y = 54 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgZ+BmZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwNtQ1MrJgZOAvzszJBGrQLc5NzSlJLWJgYOBkYGBmAANWBihghhBQYTYIjw2iBEpxQiigEgDrChJX"
+
+[[steps]]
+id = "northeast-silicon-three-drill-feeders"
+action = "build"
+x = 66
+y = 56
+approach = { x = 48, y = 56 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nBXGTQ5AMBQA4Ski4idOIhFcwwnEoqULyVOi3Ym7I7P4hpoqJl8OF6wLoz6J7odUtLHiiaaZxOndkvm275puaBWFEe1Ds16bCBCDIv2GkvxHffECfZcQcA=="
+
+[[steps]]
+id = "northeast-silicon-east-drill-feeder"
+action = "build"
+x = 72
+y = 57
+approach = { x = 48, y = 56 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgYWBhZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwNtY1MjViZOBOykksLtFNKcrMyWFgYGAEISABAJJoEEE="
+
+[[steps]]
+id = "southwest-fourth-laser-and-titanium-export"
+action = "build"
+x = 30
+y = 37
+approach = { x = 42, y = 50 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nCXMYQrCMAwF4Ld0m7NDhgcpyNRjeALxR60FB203tk4Q8e5GQn58vIQXVNgpaDem7FO+2An0+aIO9u7DArreUCYbPZrlcDyZ/twrtMEufjaPeQgBXfTuadPgbDDTGifs85A5r9Hwz5d/jzOADuAeUPBogJgWRHxpof5oYSs0wkaohUooBSWQUAi8/gHGXR4k"
+
+[[steps]]
+id = "northeast-coal-power-and-wet-drill"
+action = "build"
+x = 64
+y = 53
+approach = { x = 48, y = 50 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nC3IUQrCMBCE4TGppa0+FPQaAan0GJ5AfNjEoIVkI0l8Eu8uug4MP3zYYasxuMTVcz3RA+r1RhvI+lCgzhc0TNGjK4fjbKZ50tjYQKWaa15CwBi9uxMvjsJf9i5F+yx1SWxunn2mmjKAHhixBlb4Tcm/0YKNpBXsJL3gAHwAtcYfUQ=="
+
+[[steps]]
+id = "central-titanium-line-and-coal-power"
+action = "build"
+x = 52
+y = 44
+approach = { x = 48, y = 50 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nE3O30rDMBQG8K9dN7qpW7tVxhQfISAqe4s9gXiRdodZyJ+Spo4hvrfgxUw4u9hFzi+B850TVHgaYdZY48n4neyQfv9gomRNqkf6/oHMSE3I++fXrXjZvk1QaGo+pWkbqcTetUqhaqyuh9631ogDGXLSW4eis0dywtg9CSXdgbC4SnaD7lD61of3oEX4wBedQuqmVrL3l8HAGphjFS6BTWSBkrln1swjkKCInZGK2TAPQIoZ5nly/jv/YoQsnFDyGM0wZW6ZO6ZgSmbJrJiMGUfGYUMC/AMc7jjW"
+
+[[steps]]
+id = "clear-central-power-nodes"
+action = "clear"
+approach = { x = 48, y = 50 }
+timeout_ticks = 10800
+sites = [
+  [53, 34, "power-node"],
+  [47, 36, "power-node"],
+  [52, 44, "power-node-large"],
+]
+
+[[steps]]
+id = "central-wet-drill-and-new-power-links"
+action = "build"
+x = 50
+y = 38
+approach = { x = 48, y = 50 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nEWMTQrCMBSEp2kitRX1IgFRES/hCcRF2gYtpGloKy7EY9eFUp/PlXwwPwwMZshipEXje+v7gwkQ9wcmzuTWdRDHE6Q3tUXSrTZ7vd5tJdLQ3GyrfVNaLP9ZO9OeLRa1LS7GV4VxOlzrgCx3put12VbOAZD4SaLoA0FEL6RQkDQi5hxxmyYKip7MmxlopAFz3gQTATE/sH0BihM6vw=="
+
+# Thermal power, advanced materials and their overdrive coverage.
+
+[[steps]]
+id = "south-thermal-generator-bank"
+action = "build"
+x = 32
+y = 26
+approach = { x = 35, y = 37 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nDWLQQrCMBREp99QNAvBI6jrgFioeAhPIC6++m0XaSLpFxfi3U0JzuYNbxhsYWewtxhUgp74Cfp8UXu+ih9B5wtM4EEwH3fN0e0PLWH5CndJDx/frmMVrLSXNLB3nQRJrDEBsMAGCxCwzkCFeupVXswEKjB/SUVSkSiHnB/wNhlA"
+
+[[steps]]
+id = "southeast-phase-and-four-plastanium-compressors"
+action = "build"
+x = 56
+y = 23
+approach = { x = 46, y = 31 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nEXQS07DMBAG4L9pGufVhlKxQOIAbCJViEUvwQkQC6exqCUnNYlThBCn4yyco8x0hLBlfbI1nhkbd9jMke+PfTB9eNIe0ecXEqcb40ZEzy+Ie90ZpOP2cVs/7HYZSn/Qo6nfjT6ZAUXj9BjqdrDOoerM/qB7u9eu9lPnsQ420H7qaqpwMh/HAVUz2PbV/B/ceM7wF9X5wYwjHSsKaCcbsHT2bbJtPRynQAVL2/nJUQOXAsA9oLAGZjRzIEKMApgTJbMQUiETSmEprISKiXGFUoHz8IhxTdvz+fxN64eCNhy0oJkzSsiEgkmolwhRQnkuVMSMmQuxsBASQQmpkPG9lbAUSkZReMavVUIqZEIuFAx3Q1+SUrsz/plbuolfVPhKlg=="
+
+[[steps]]
+id = "southeast-multi-press-and-wet-drills"
+action = "build"
+x = 52
+y = 26
+approach = { x = 46, y = 31 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nFWNQU6EQBBFP9PAkMEZRt2aGKPbTjB6DU9gXDRQjiRNQxpwYoxHdOMRPIaOttWwMpWq939+dReusBVYla0ZyAx3qsPi9Q2xVgXpHov7B4RGNYSkz2+v5U2ex0ibUQ+17Cz1PbKGyidl6lJp2Y1Nh1XX7slK01aEzWgqso+63cudGghZYetqR5KvPdNLa5EWWvWDrGytNYBj4AIxEOAS0Qx2C5xDJIIp3Ldz7uC+WJ8Bic/WiJKYGbgDPwi5Y0/3y3s/ENj4NYFsxsmMU48QS6RLeIFppmz5/w/uT7ZH/9PtnL5PacS1xnQwBevAuz/3AUxY"
+
+[[steps]]
+id = "southwest-first-core-unloader"
+action = "build"
+x = 25
+y = 26
+approach = { x = 46, y = 31 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgZGBkZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwMdI1NjBgZOAozcvJT0xJLWJgYGBkgAAAVrMPMA=="
+
+[[steps]]
+id = "southwest-overdrive-projector"
+action = "build"
+x = 25
+y = 25
+approach = { x = 46, y = 31 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgYmBiZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwMdY1NjRiZBDOL0stSinKLEvVLSjKz0pNLskvYmBgYGSAAABMTxPC"
+
+[[steps]]
+id = "southeast-phase-weaver-expansion-and-overdrive"
+action = "build"
+x = 41
+y = 32
+approach = { x = 46, y = 31 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nCXNy07DMBAF0FsnTaoUwaIbXqWCCnaWEOQ3+ALEwk0GGuTYluM0C8SfA2HcrI6u5nHxgGWCorImkAkvykF8fSPTake6g3h9Q2pUS1h0j2Upn5/KHCdurzqSA6kDeSx3WnVB1r7RGmctVXtlmkpp6frWIefHdd8EnPamJv+u7SA/VCCsLB/z0YGk8/aTqmA9CmcH8tLYmgCsgDVSYIYb5JyxiQm4ndhGBM5RRO6RAQkuYkpwOXE1cT2xZpKUnyXg001kzpuz2HAXG1LmONtGsliymEOMv8jGn/HvWCt4JPAP/G041A=="
+
+[[steps]]
+id = "southwest-thermal-pair"
+action = "build"
+x = 16
+y = 21
+approach = { x = 38, y = 27 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgYmBhZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwMdU1NjJhZBAsyUgtyk3M0U1PzUstSizJL2JgYGBiQAAgGwCdQxLQ"
+
+[[steps]]
+id = "south-surge-smelters-and-thermal-power"
+action = "build"
+x = 28
+y = 24
+approach = { x = 38, y = 27 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nEWO0U7DMAxFb5M2C6vWDST2F5GQhvYXfAHiIVutrVKSVmkKQogP5wGKQx+wYp1cXzsO9qgl1uc+JArpyQ4QH59Qzp7IjRDPLyiD9QQ9PjwezeFwXOE2XSl668yFAkWb+oj65OyYTBs757D1dL7a0J25ZZj8wANdYj15w2te6Z0H1kP/RtGEviVsxileyIyeXKIIPQXX25ZvwB7/IYACDSefO1S5sIPKaFACktUKQmK7oFmwYa/IqBYoFCXuIbScvyHnr3lmR3LucAN2m4wKdX5SMXhByUWlBS/imfkH2fgLlf8E6EXprH4BcTo9Bw=="
+
+[[steps]]
+id = "west-overdrive-and-thermal-pair"
+action = "build"
+x = 22
+y = 40
+approach = { x = 30, y = 39 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nEXJTQrCMBBA4WcbanEnXsOIYEEv4QnExdgO/pAmZRq7Ee8uXflWHzyW7EpWbYpZYz7LQPH5UgW5aRgpLldclF6px31z9IfmVLLOD7Vegr9rVJOcjPodQ5JOjU2a1Dp7TuoHSy9t5w2OfwUsqPCzHFv4ARprHsE="
+
+# West mining conversion and southeast harbor construction.
+
+[[steps]]
+id = "clear-southwest-pneumatic-mines"
+action = "clear"
+approach = { x = 30, y = 39 }
+timeout_ticks = 10800
+sites = [
+  [23, 30, "conveyor"],
+  [23, 31, "conveyor"],
+  [23, 32, "conveyor"],
+  [22, 32, "conveyor"],
+  [21, 29, "mechanical-pump"],
+  [21, 30, "pneumatic-drill"],
+  [21, 32, "conveyor"],
+  [20, 29, "conduit"],
+  [20, 32, "conveyor"],
+  [19, 30, "pneumatic-drill"],
+  [19, 32, "conveyor"],
+  [18, 32, "conveyor"],
+  [17, 29, "mechanical-pump"],
+  [17, 30, "pneumatic-drill"],
+  [17, 32, "conveyor"],
+  [16, 29, "conduit"],
+  [16, 32, "conveyor"],
+  [15, 30, "pneumatic-drill"],
+  [25, 29, "conveyor"],
+  [24, 29, "conveyor"],
+  [23, 29, "conveyor"],
+]
+
+[[steps]]
+id = "southwest-wet-blast-mines-and-thermal-pair"
+action = "build"
+x = 20
+y = 25
+approach = { x = 30, y = 39 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nC2LXQqCUBCFjz9pqRgu5IJQBC2iFUQPow0pXK9yvQURbbaHtmFjNXDmOx/MIEURIKl749i4Aw3wH09EmirWI/zjCaGhjrEcy+1ebXZliLTSNDp1tq3WyIeGRlbyf+N7b7HuuG7ItDVpNVy7AYVr2HZiFzZsyckNsAIWyKXAm+FJyWJZc2aNfxr8NRGdpuktecFHiAyCYEaASOoXMh+y+yuN"
+
+[[steps]]
+id = "clear-east-copper-and-starter-smelter-for-harbor"
+action = "clear"
+approach = { x = 58, y = 37 }
+timeout_ticks = 10800
+sites = [
+  [63, 31, "router"],
+  [63, 32, "router"],
+  [63, 33, "router"],
+  [63, 34, "router"],
+  [63, 35, "router"],
+  [63, 36, "router"],
+  [63, 37, "router"],
+  [63, 38, "router"],
+  [63, 39, "router"],
+  [63, 40, "router"],
+  [63, 41, "router"],
+  [63, 42, "router"],
+  [63, 43, "router"],
+  [74, 29, "conveyor"],
+  [74, 30, "mechanical-drill"],
+  [73, 27, "conveyor"],
+  [73, 29, "conveyor"],
+  [72, 25, "mechanical-drill"],
+  [72, 27, "conveyor"],
+  [72, 29, "conveyor"],
+  [72, 30, "mechanical-drill"],
+  [71, 27, "conveyor"],
+  [71, 29, "conveyor"],
+  [70, 25, "mechanical-drill"],
+  [70, 27, "conveyor"],
+  [70, 29, "conveyor"],
+  [70, 30, "mechanical-drill"],
+  [69, 27, "conveyor"],
+  [69, 29, "conveyor"],
+  [68, 27, "overflow-gate"],
+  [67, 27, "combustion-generator"],
+  [67, 28, "silicon-smelter"],
+  [67, 30, "conveyor"],
+  [80, 33, "conveyor"],
+  [80, 34, "mechanical-drill"],
+  [80, 36, "mechanical-drill"],
+  [80, 38, "conveyor"],
+  [80, 39, "mechanical-drill"],
+  [80, 41, "mechanical-drill"],
+  [80, 43, "conveyor"],
+  [80, 44, "mechanical-drill"],
+  [79, 33, "conveyor"],
+  [79, 38, "conveyor"],
+  [79, 43, "conveyor"],
+  [78, 33, "conveyor"],
+  [78, 34, "mechanical-drill"],
+  [78, 36, "mechanical-drill"],
+  [78, 38, "conveyor"],
+  [78, 39, "mechanical-drill"],
+  [78, 41, "mechanical-drill"],
+  [78, 43, "conveyor"],
+  [78, 44, "mechanical-drill"],
+  [77, 33, "conveyor"],
+  [77, 38, "conveyor"],
+  [77, 43, "conveyor"],
+  [76, 33, "conveyor"],
+  [76, 34, "mechanical-drill"],
+  [76, 36, "mechanical-drill"],
+  [76, 38, "conveyor"],
+  [76, 39, "mechanical-drill"],
+  [76, 41, "mechanical-drill"],
+  [76, 43, "conveyor"],
+  [76, 44, "mechanical-drill"],
+  [75, 33, "conveyor"],
+  [75, 38, "conveyor"],
+  [75, 43, "conveyor"],
+  [74, 33, "conveyor"],
+  [74, 34, "mechanical-drill"],
+  [74, 36, "mechanical-drill"],
+  [74, 38, "conveyor"],
+  [74, 39, "mechanical-drill"],
+  [74, 41, "mechanical-drill"],
+  [74, 43, "conveyor"],
+  [74, 44, "mechanical-drill"],
+  [73, 33, "conveyor"],
+  [73, 38, "conveyor"],
+  [73, 43, "conveyor"],
+  [72, 33, "conveyor"],
+  [72, 34, "mechanical-drill"],
+  [72, 36, "mechanical-drill"],
+  [72, 38, "conveyor"],
+  [72, 39, "mechanical-drill"],
+  [72, 41, "mechanical-drill"],
+  [72, 43, "conveyor"],
+  [72, 44, "mechanical-drill"],
+  [71, 33, "conveyor"],
+  [71, 38, "conveyor"],
+  [71, 43, "conveyor"],
+  [70, 33, "conveyor"],
+  [70, 34, "mechanical-drill"],
+  [70, 36, "mechanical-drill"],
+  [70, 38, "router"],
+  [70, 39, "mechanical-drill"],
+  [70, 41, "mechanical-drill"],
+  [70, 43, "router"],
+  [70, 44, "mechanical-drill"],
+  [69, 33, "conveyor"],
+  [69, 38, "router"],
+  [69, 43, "router"],
+  [68, 33, "conveyor"],
+  [68, 34, "mechanical-drill"],
+  [68, 36, "mechanical-drill"],
+  [68, 38, "router"],
+  [68, 39, "mechanical-drill"],
+  [68, 41, "mechanical-drill"],
+  [68, 43, "router"],
+  [68, 44, "mechanical-drill"],
+  [67, 31, "conveyor"],
+  [67, 32, "conveyor"],
+  [67, 33, "conveyor"],
+  [67, 38, "router"],
+  [67, 43, "router"],
+  [66, 34, "mechanical-drill"],
+  [66, 36, "mechanical-drill"],
+  [66, 38, "router"],
+  [66, 39, "mechanical-drill"],
+  [66, 41, "mechanical-drill"],
+  [66, 43, "router"],
+  [66, 44, "mechanical-drill"],
+  [65, 31, "router"],
+  [65, 32, "router"],
+  [65, 33, "router"],
+  [65, 34, "router"],
+  [65, 35, "router"],
+  [65, 36, "router"],
+  [65, 37, "router"],
+  [65, 38, "router"],
+  [65, 43, "router"],
+  [64, 43, "router"],
+  [80, 29, "conveyor"],
+  [80, 30, "mechanical-drill"],
+  [79, 29, "conveyor"],
+  [78, 25, "mechanical-drill"],
+  [78, 27, "conveyor"],
+  [78, 29, "conveyor"],
+  [78, 30, "mechanical-drill"],
+  [77, 27, "conveyor"],
+  [77, 29, "conveyor"],
+  [76, 25, "mechanical-drill"],
+  [76, 27, "conveyor"],
+  [76, 29, "conveyor"],
+  [76, 30, "mechanical-drill"],
+  [75, 27, "conveyor"],
+  [75, 29, "conveyor"],
+  [74, 25, "mechanical-drill"],
+  [74, 27, "conveyor"],
+]
+
+[[steps]]
+id = "southeast-harbor-vault-and-unloaders"
+action = "build"
+x = 69
+y = 31
+approach = { x = 58, y = 37 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgYWBlZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwNdQ1NjdiYmAtSyzNKWHgKM3LyU9MSS1iYGBgY2BgZGACEcxADKagPGaoDIRiYWAAAEdFEZY="
+
+[[steps]]
+id = "harbor-and-north-silicon-unloaders"
+action = "build"
+x = 65
+y = 50
+approach = { x = 58, y = 44 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgZ1BhZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwNdI1tjBhYuAozcvJT0xJLWLgK80DUmk5+eW66YklqQwMDOwMDGwMjEAGAyuEYgERjECKEUQxwwTZGcBAmYEBAEAaFWk="
+
+[[steps]]
+id = "west-titanium-export-extension"
+action = "build"
+x = 25
+y = 58
+approach = { x = 45, y = 48 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nE3LzwpGQByF4TN/DMnGhaivUG7CFchiaBaK8cVQkntn/DbexXlWBwqRQNzP1hnrav0HPy+oUXdmXMGbFtLqySBaf2We5VXBkLrBaTtsU/a8dnPMC4AECB6YhxGCkERAKCL0cLwJQuIb83MD7NETXw=="
+
+[[steps]]
+id = "harbor-naval-factory-and-feed"
+action = "build"
+x = 64
+y = 31
+approach = { x = 50, y = 42 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgZhBiZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwNdE1tjRjYhAsySxJzMsszdUF6ipLrcwvYuDNSyxLzNFNS0wuyS+qZGBgYGUAA0YIAaaYIBQzAyNIQADCAQCsKxh6"
+
+[[steps]]
+id = "harbor-t2-and-t3-reconstructors"
+action = "build"
+x = 67
+y = 36
+approach = { x = 50, y = 42 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGPgYGBlZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwNdU1MbBgYpDJLc0pySzIyUxOLMksS9UtSgXqLi4pKk0uyS9iEEtMScnEIs7AwMTAwAoiGMGQAQAvdSDu"
+
+[[steps]]
+id = "southeast-replacement-water-pump"
+action = "build"
+x = 59
+y = 23
+approach = { x = 50, y = 42 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgZGBkZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwNdM1MTJgZODPTU3OSMzLTE7M0S0ozS1gYGBgZIAAAOgqEdk="
+
+[[steps]]
+id = "clear-old-southeast-water-pump"
+action = "clear"
+approach = { x = 50, y = 42 }
+timeout_ticks = 10800
+sites = [[61, 23, "mechanical-pump"]]
+
+[[steps]]
+id = "harbor-vault-output-filters"
+action = "build"
+x = 70
+y = 31
+approach = { x = 50, y = 42 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgZGBlZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwtdA1MTJgZODPzCtLLSpJTdEtzgdSRQwMDExAzMDCAAMAbOoSHQ=="
+
+[[steps]]
+id = "harbor-water-and-item-bridges"
+action = "build"
+x = 78
+y = 35
+approach = { x = 61, y = 37 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nE1OW07DMBCcPO2EhHIArhCp4iXRO3ACVEpKTBUpiaM8WqGqFwYh/kuLWcepYK3VeHZ2ZxcTxA7CF1l1ouoe0hoX2+ls2+VdWuV9Obvb7eAX6VIULezHOdwqLQV4O729T26urxhiuRbNayE3ySrtBM6XTZ6tREKGWZ934H1VyDQTDSZ/ylq8yQbs1BPWciOapJKZQJSXdV+0Iqn7sgZwCRMWJWdKqS/KZ9hwwD3Ap7ILDtehT3DSF6Q6hh6HaYeaAjZa2WRmI9TqJ+UTUdfQn3GVZ+j7qLL/qrY60/SDcj7cFQ3ORA+kWYhga8eIDRUdHt0Zclcd1V7tqfOgV6pvqsZ0ie7Vgxo8A74BZoAbCGDTagOhgYCepSHUjGv4BU1Mdl8="
+
+# Finish the north dome before the T4 begins drawing plastanium.
+# The vault plan at (68,31) repeats the existing harbor vault.
+
+[[steps]]
+id = "north-silicon-dome-and-harbor-vault"
+action = "build"
+x = 66
+y = 50
+approach = { x = 64, y = 44 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgZ9BgZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwM9U1sTBgYuDLL0stSinKLEvVTckHSrGWJZbmlDAwMDAxMDAyqIEIViBmAAALFRQg"
+
+[[steps]]
+id = "harbor-t4-reconstructor-and-dome"
+action = "build"
+x = 68
+y = 32
+approach = { x = 61, y = 37 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nBXLMQrCMBhA4WcqRToUBxcPEegQegtPIB1i+w+FmL8ksQji3Y289X1c6Bq6WWORWG5+w3y+tME/JGTMfeIY/VM45WEcrHPOcJX3prHeqw82SaW5pNdcNNHrLmlJ6y520arAwJmW5sA/foyDHFE="
+
+[[steps]]
+id = "clear-southeast-phase-projector"
+action = "clear"
+approach = { x = 61, y = 37 }
+timeout_ticks = 10800
+sites = [[48, 28, "overdrive-projector"]]
+
+[[steps]]
+id = "harbor-first-cryofluid-mixer"
+action = "build"
+x = 72
+y = 40
+approach = { x = 61, y = 37 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgYmBiZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwM9I1MTFhZOBPLqrMT8spzUzRzc2sSC1iYGBgZIAAAO0jEg0="
+
+[[steps]]
+id = "harbor-three-more-cryofluid-mixers-and-power"
+action = "build"
+x = 71
+y = 35
+approach = { x = 61, y = 37 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nCWKQQrCMBQFXxItsRW7sccICGpv4QnERWy+UEiTkraoiDdXY8Q3qzcMKqwE8sa7kdx40D3444nM6jPZAfx4wszpjiCHTb1Vu30tICdnvTYUUDbh7i92ao3q2lsSee+vFJTzhgBk+I9hmQDHGpnk8YU5RHynv0AhGXj8pKT8JQxFkvgCuc8gMA=="
+
+[[steps]]
+id = "southeast-plastanium-feed-extension"
+action = "build"
+x = 51
+y = 23
+approach = { x = 61, y = 37 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nEWMTQ6CMBCFH6X8yELiQUhcEOIlPIFxUaAqSVsIFI0x3s+beAwsnYWZn2/m5eUhQxwia3pjpbFHMYC93oiVqKWawE5ncCO0RDrtq7IoqwNHrmVzE6ZrhCqGWQ/Y2c66f9aFi7nLZz9iO5tWjhfVP4qrsBJ5PXbtVf4NQO4GgW+6/MFceYQkckJEYkxISEwJm3WvcBGhA0soEcy/PFmW5ePm600Rgh85HS0j"
+
+# Finish the recorded plastanium and thermal power expansions.
+
+[[steps]]
+id = "southeast-fifth-plastanium-compressor-and-drill"
+action = "build"
+x = 47
+y = 21
+approach = { x = 58, y = 39 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGPgZmBhZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwM9M1sTRiYhAtyEksLknMyyzN1U3Ozy0oSi0uzi9i4E4CCeumFGXm5DAwMDAxMHCCCEYwZAAAjP8ZLw=="
+
+[[steps]]
+id = "southwest-thermal-generator-east"
+action = "build"
+x = 26
+y = 18
+approach = { x = 45, y = 31 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgYmBiZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYwM9c1NTBhZBAsyUgtyk3M0U1PzUstSizJL2JgYGBkgAAAGY0Szw=="
+
+[[steps]]
+id = "southwest-thermal-generator-west"
+action = "build"
+x = 24
+y = 18
+approach = { x = 43, y = 31 }
+timeout_ticks = 10800
+wait_for_resources = false
+schematic = "bXNjaAF4nGNgYmBiZuBKzs8rSc0r8U0sYGCqrmVgy0lMSs0pZmCKjmVgyUvMTWXgKDYws9A1NTRjZBAsyUgtyk3M0U1PzUstSizJL2JgYGBkgAAAGhIS0w=="

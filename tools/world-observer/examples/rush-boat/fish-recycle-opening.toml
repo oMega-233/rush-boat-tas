@@ -1,0 +1,34 @@
+# SW recycling route, immediately after last-copper, tick 6952 in re-train.
+# The starting thermal (11,11) was reclaimed. The steam starter is counted below.
+second = 115.866667
+prior_power = 0
+stock = { copper = 13, lead = 151, metaglass = 46, graphite = 23, titanium = 223, silicon = 259 }
+
+[counts]
+"mechanical-drill:copper" = 80
+"mechanical-drill:coal" = 42
+"mechanical-drill:sand" = 22
+"mechanical-drill:lead" = 33
+"pneumatic-drill:coal" = 1
+"pneumatic-drill:titanium" = 8
+"mechanical-pump:water" = 6
+combustion-generator = 2
+steam-generator = 1
+silicon-smelter = 2
+graphite-press = 8
+kiln = 2
+
+[commissioning_seconds]
+# Fit through 180 s with this opening stopped after s014. Copper uses re-alter.
+"mechanical-drill:copper" = 5.433333
+silicon-smelter = 10.283333
+graphite-press = 3.433333
+kiln = 14.566667
+"pneumatic-drill:titanium" = 9.25
+"laser-drill:thorium" = 2.816667
+
+[warming_until]
+# Completion ticks plus effective lag. Earlier installations are already active.
+"mechanical-drill:copper" = [120.966667] # 6932 + 326
+graphite-press = [116.9, 118.933333] # 6808, 6930 + 206
+"pneumatic-drill:titanium" = [117.15, 118.1] # 6474, 6531 + 555

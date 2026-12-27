@@ -1,0 +1,13 @@
+# Two alternate southwest startup choices from the matched hot-opening test.
+# They overlap. Choose one for the comparison. Each quote includes hookups.
+[crucible_packages.core-fed-crucible]
+heat = 2.25
+output_per_second = 11
+work_seconds = 2.266666666666667
+bill = { copper = 13, lead = 13, metaglass = 80, plastanium = 35, silicon = 90, titanium = 146 }
+
+[crucible_packages.full-heat-crucible]
+heat = 6.75
+output_per_second = 12
+work_seconds = 3.216666666666667
+bill = { copper = 36, lead = 32, metaglass = 80, plastanium = 35, silicon = 150, titanium = 209 }

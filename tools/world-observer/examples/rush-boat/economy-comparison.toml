@@ -1,0 +1,17 @@
+# Matched three-hull deadlines. Prices and native opening are shared.
+target = 390
+deadlines = [390, 490, 520]
+common = [
+  "--mode", "delivery", "--step", "5", "--prestage", "--launch-count", "3",
+  "--native-prefix", "fish-funded-prefix.toml",
+  "--copper-plan", "fish-copper-funded.toml", "--opening-copper-cap", "180", "21.25",
+  "--silicon-plan", "fish-silicon-incremental.toml",
+  "--mineral-plan", "fish-titanium-mines.toml",
+  "--omit-site", "silicon-crucible", "--omit-site", "silicon-crucible:hot",
+]
+
+[cases.north]
+args = ["--fish-profile", "fish-north-economy.toml"]
+
+[cases.southeast]
+args = ["--fish-profile", "fish-shared-dome-economy.toml"]

@@ -1,0 +1,489 @@
+# Fish practice map, southwest Gamma at (28,28).
+# Progressive capital through the first two phase and first two plastanium machines.
+# See fish-resource-timeline.md for measured rates and the remaining buildout.
+version = 1
+
+[[stages]]
+id = "east-copper-south"
+blocks = [
+  ["conveyor",65,36,3],
+  ["mechanical-drill",66,34],
+  ["mechanical-drill",68,34],
+  ["mechanical-drill",70,34],
+  ["mechanical-drill",72,34],
+  ["mechanical-drill",74,34],
+  ["mechanical-drill",76,34],
+  ["mechanical-drill",78,34],
+  ["mechanical-drill",66,37],
+  ["mechanical-drill",68,37],
+  ["mechanical-drill",70,37],
+  ["mechanical-drill",72,37],
+  ["mechanical-drill",74,37],
+  ["mechanical-drill",76,37],
+  ["mechanical-drill",78,37],
+]
+runs = [["conveyor",79,36,2,14], ["conveyor",65,35,3,5]]
+
+[[stages]]
+id = "east-copper-north"
+blocks = [
+  ["conveyor",64,42,3],
+  ["mechanical-drill",66,40],
+  ["mechanical-drill",68,40],
+  ["mechanical-drill",70,40],
+  ["mechanical-drill",72,40],
+  ["mechanical-drill",74,40],
+  ["mechanical-drill",76,40],
+  ["mechanical-drill",78,40],
+  ["mechanical-drill",66,43],
+  ["mechanical-drill",68,43],
+  ["mechanical-drill",70,43],
+  ["mechanical-drill",72,43],
+  ["mechanical-drill",74,43],
+  ["mechanical-drill",76,43],
+  ["mechanical-drill",78,43],
+]
+runs = [["conveyor",79,42,2,15], ["conveyor",64,41,3,11]]
+
+[[stages]]
+id = "graphite-first"
+blocks = [
+  ["mechanical-drill", 18, 66],
+  ["mechanical-drill", 18, 68],
+  ["mechanical-drill", 21, 66],
+  ["mechanical-drill", 21, 68],
+  ["graphite-press", 21, 70],
+  ["inverted-sorter", 20, 70, 0, "coal"],
+  ["conveyor", 23, 70, 0],
+]
+runs = [["conveyor", 20, 66, 1, 4], ["conveyor", 24, 70, 3, 6], ["conveyor", 24, 64, 0, 2]]
+
+[[stages]]
+id = "lead-first"
+blocks = [
+  ["mechanical-drill",17,53], ["mechanical-drill",20,53],
+  ["mechanical-drill",17,55], ["mechanical-drill",20,55],
+  ["mechanical-drill",17,57], ["mechanical-drill",20,57],
+  ["conveyor",19,61,0], ["conveyor",27,61,1],
+]
+runs = [["conveyor",19,53,1,8], ["conveyor",20,61,0,7]]
+
+[[stages]]
+id = "graphite-second"
+blocks = [
+  ["mechanical-drill", 18, 74],
+  ["mechanical-drill", 18, 76],
+  ["mechanical-drill", 18, 78],
+  ["mechanical-drill", 21, 76],
+  ["mechanical-drill", 21, 78],
+  ["graphite-press", 21, 74],
+  ["inverted-sorter", 20, 74, 0, "coal"],
+  ["conveyor", 23, 74, 0],
+]
+runs = [["conveyor", 20, 79, 3, 5], ["conveyor", 24, 74, 3, 4]]
+
+[[stages]]
+id = "copper-first"
+when.buildings = [{ x = 28, y = 64, block = "core-nucleus" }]
+blocks = [
+  ["mechanical-drill",37,67], ["mechanical-drill",40,67],
+  ["mechanical-drill",37,69], ["mechanical-drill",40,69],
+  ["mechanical-drill",37,71], ["mechanical-drill",40,71],
+  ["mechanical-drill",37,73], ["mechanical-drill",40,73],
+  ["conveyor",39,65,2],
+]
+runs = [["conveyor",38,65,2,8], ["conveyor",39,74,3,9]]
+
+[[stages]]
+id = "early-power"
+stand = [23, 64]
+blocks = [
+  ["mechanical-drill",14,68], ["mechanical-drill",16,70],
+  ["combustion-generator",16,68], ["power-node",17,72], ["power-node",21,72], ["power-node",25,69],
+  ["power-node",25,65], ["power-node",25,60],
+]
+
+[[stages]]
+id = "glass-direct"
+when.core = { graphite = 30 }
+blocks = [
+  ["kiln",23,54],
+  ["mechanical-drill",21,49], ["mechanical-drill",21,51],
+  ["mechanical-drill",25,53], ["mechanical-drill",25,55],
+  ["power-node",24,56],
+]
+runs = [
+  ["conveyor",23,49,1,5],
+  ["conveyor",23,56,1,5], ["conveyor",23,61,0,1],
+]
+
+[[stages]]
+id = "east-seed-silicon"
+blocks = [
+  ["combustion-generator", 67, 27], ["underflow-gate", 68, 27], ["conveyor", 69, 27, 2],
+  ["conveyor", 70, 27, 2], ["conveyor", 71, 27, 2], ["conveyor", 72, 27, 2],
+  ["conveyor", 73, 27, 2], ["conveyor", 74, 27, 2], ["conveyor", 75, 27, 2],
+  ["conveyor", 76, 27, 2], ["conveyor", 77, 27, 2], ["conveyor", 78, 27, 2],
+  ["conveyor", 79, 27, 2], ["silicon-smelter", 67, 28], ["conveyor", 69, 29, 2],
+  ["conveyor", 70, 29, 2], ["conveyor", 71, 29, 2], ["conveyor", 72, 29, 2],
+  ["conveyor", 73, 29, 2], ["conveyor", 74, 29, 2], ["conveyor", 75, 29, 2],
+  ["conveyor", 76, 29, 2], ["conveyor", 77, 29, 2], ["conveyor", 78, 29, 2],
+  ["conveyor", 79, 29, 2], ["conveyor", 80, 29, 2], ["conveyor", 67, 30, 2],
+  ["mechanical-drill", 70, 30], ["mechanical-drill", 72, 30], ["mechanical-drill", 74, 30],
+  ["mechanical-drill", 76, 30], ["mechanical-drill", 78, 30], ["mechanical-drill", 80, 30],
+  ["conveyor", 67, 31, 3], ["conveyor", 80, 27, 2], ["mechanical-drill", 72, 25],
+  ["mechanical-drill", 74, 25], ["mechanical-drill", 76, 25], ["mechanical-drill", 78, 25],
+  ["mechanical-drill", 80, 25],
+]
+
+[[stages]]
+id = "west-titanium-one"
+when.core = { graphite = 10 }
+blocks = [
+  ["pneumatic-drill", 21, 31],
+  ["conveyor", 20, 28, 0],
+  ["mechanical-pump", 23, 31],
+]
+runs = [["conveyor", 20, 32, 3, 4], ["conveyor", 21, 28, 0, 5]]
+
+[[stages]]
+id = "west-titanium-three"
+blocks = [
+  ["pneumatic-drill", 18, 31],
+  ["pneumatic-drill", 18, 33],
+  ["pneumatic-drill", 21, 33],
+]
+runs = [["conveyor", 20, 34, 3, 2]]
+
+[[stages]]
+id = "thermal-service"
+blocks = [
+  ["power-node",13,13], ["power-node",17,17], ["power-node",21,21],
+  ["power-node",25,24], ["power-node",31,26], ["power-node",34,28],
+  ["power-node",34,33],
+  ["power-node",33,38],
+  ["power-node",34,43],
+  ["power-node",34,48],
+  ["power-node",35,53],
+  ["power-node",29,55],
+  ["power-node",27,59],
+]
+
+[[stages]]
+id = "graphite-west"
+blocks = [
+  ["mechanical-drill", 14, 73],
+  ["mechanical-drill", 14, 77],
+  ["mechanical-drill", 12, 71],
+  ["mechanical-drill", 12, 75],
+  ["mechanical-drill", 12, 79],
+  ["graphite-press", 12, 73],
+  ["graphite-press", 12, 77],
+  ["bridge-conveyor", 11, 77, 0, [11, 73]],
+  ["bridge-conveyor", 11, 73, 0, [11, 69]],
+  ["bridge-conveyor", 11, 69, 0, [11, 65]],
+  ["bridge-conveyor", 11, 65],
+  ["conveyor", 11, 64, 0],
+]
+runs = [["conveyor", 12, 64, 0, 12]]
+
+[[stages]]
+id = "east-lead"
+blocks = [
+  ["mechanical-drill", 48, 18],
+  ["mechanical-drill", 48, 21],
+  ["mechanical-drill", 50, 18],
+  ["mechanical-drill", 50, 21],
+  ["mechanical-drill", 52, 18],
+  ["mechanical-drill", 52, 21],
+  ["mechanical-drill", 54, 18],
+  ["mechanical-drill", 54, 21],
+  ["mechanical-drill", 56, 18],
+  ["mechanical-drill", 56, 21],
+  ["mechanical-drill", 58, 18],
+  ["mechanical-drill", 58, 21],
+  ["conveyor", 60, 20, 1],
+  ["conveyor", 60, 24, 0],
+  ["conveyor", 62, 24, 1],
+  ["conveyor", 62, 25, 1],
+]
+runs = [["conveyor", 48, 20, 0, 12], ["conveyor", 60, 21, 1, 3], ["conveyor", 61, 24, 0, 1]]
+
+[[stages]]
+id = "glass-lead-water"
+blocks = [
+  ["mechanical-pump",20,46],
+  ["conduit",20,47,1], ["conduit",20,48,1],
+  ["conduit",20,49,1], ["conduit",20,50,1],
+  ["conduit",20,51,1], ["conduit",20,52,0],
+]
+
+[[stages]]
+id = "glass-full-water"
+blocks = [
+  ["mechanical-pump",27,54], ["liquid-router",27,55],
+]
+
+[[stages]]
+id = "water-west-titanium"
+blocks = [
+  ["mechanical-pump", 18, 29],
+  ["conduit", 18, 30, 1],
+  ["mechanical-pump", 23, 33],
+]
+
+[[stages]]
+id = "first-thorium"
+stand = [25, 25]
+when.core = { graphite = 30, titanium = 20 }
+blocks = [
+  ["laser-drill",36,32],
+  ["conveyor",31,32,3], ["conveyor",31,31,3], ["conveyor",31,30,2],
+  ["power-node",13,13], ["power-node",17,17], ["power-node",21,21],
+  ["power-node",25,24], ["power-node",31,26], ["power-node",34,28],
+]
+runs = [["conveyor",34,32,2,3]]
+
+[[stages]]
+id = "cool-first-thorium"
+stand = [35, 29]
+blocks = [["mechanical-pump",36,29], ["conduit",36,30,1]]
+
+[[stages]]
+id = "second-direct-kiln"
+when.core = { graphite = 30 }
+blocks = [
+  ["kiln", 30, 47],
+  ["mechanical-drill", 12, 47],
+  ["mechanical-drill", 14, 47],
+  ["mechanical-drill", 16, 47],
+  ["mechanical-drill", 18, 47],
+  ["mechanical-drill", 22, 47],
+  ["mechanical-drill", 32, 47],
+  ["mechanical-drill", 36, 47],
+  ["mechanical-drill", 38, 47],
+  ["mechanical-drill", 32, 50],
+  ["mechanical-drill", 34, 50],
+  ["mechanical-drill", 36, 50],
+  ["bridge-conveyor", 19, 46, 0, [23, 46]],
+  ["bridge-conveyor", 23, 46],
+  ["underflow-gate", 31, 49],
+  ["conveyor", 30, 46, 1],
+  ["conveyor", 29, 48, 2],
+  ["power-node", 31, 45],
+]
+runs = [["conveyor", 12, 46, 0, 7], ["conveyor", 24, 46, 0, 6], ["conveyor", 39, 49, 2, 8], ["conveyor", 28, 48, 1, 14]]
+
+[[stages]]
+id = "silicon-six"
+blocks = [
+  ["silicon-smelter", 45, 48],
+  ["silicon-smelter", 45, 50],
+  ["silicon-smelter", 45, 53],
+  ["silicon-smelter", 45, 56],
+  ["silicon-smelter", 45, 59],
+  ["silicon-smelter", 45, 61],
+  ["mechanical-drill", 43, 48],
+  ["mechanical-drill", 43, 50],
+  ["mechanical-drill", 43, 53],
+  ["mechanical-drill", 43, 56],
+  ["mechanical-drill", 43, 59],
+  ["mechanical-drill", 43, 61],
+  ["mechanical-drill", 47, 47],
+  ["mechanical-drill", 47, 50],
+  ["mechanical-drill", 47, 53],
+  ["mechanical-drill", 47, 56],
+  ["mechanical-drill", 47, 59],
+  ["mechanical-drill", 47, 61],
+  ["power-node", 35, 55],
+  ["power-node", 41, 55],
+  ["power-node", 47, 55],
+  ["power-node", 47, 49],
+  ["power-node", 49, 58],
+  ["power-node", 49, 61],
+  ["bridge-conveyor", 42, 47, 0, [42, 49]],
+  ["bridge-conveyor", 42, 49, 0, [42, 52]],
+  ["bridge-conveyor", 42, 52, 0, [42, 55]],
+  ["bridge-conveyor", 42, 55, 0, [42, 58]],
+  ["bridge-conveyor", 42, 58],
+  ["bridge-conveyor", 45, 52, 0, [42, 52]],
+  ["bridge-conveyor", 45, 58, 0, [42, 58]],
+  ["bridge-conveyor", 45, 63, 0, [42, 63]],
+  ["bridge-conveyor", 42, 63],
+]
+runs = [["conveyor", 45, 47, 2, 3], ["conveyor", 41, 58, 1, 5], ["conveyor", 41, 63, 2, 11]]
+
+[[stages]]
+id = "phase-thermal-a"
+blocks = [
+  ["thermal-generator", 13, 11],
+]
+
+[[stages]]
+id = "first-live-phase"
+when.core = { silicon = 190, thorium = 150 }
+blocks = [
+  ["phase-weaver", 47, 31],
+  ["laser-drill", 44, 31],
+  ["blast-drill", 48, 34],
+  ["mechanical-pump", 46, 31],
+  ["mechanical-pump", 46, 34],
+  ["titanium-conveyor", 46, 30, 0],
+  ["underflow-gate", 47, 30],
+  ["underflow-gate", 49, 30],
+  ["titanium-conveyor", 48, 30, 0],
+  ["titanium-conveyor", 50, 30, 0],
+  ["titanium-conveyor", 51, 30, 0],
+  ["titanium-conveyor", 52, 30, 0],
+  ["titanium-conveyor", 53, 30, 0],
+  ["titanium-conveyor", 54, 30, 0],
+  ["titanium-conveyor", 55, 30, 0],
+  ["titanium-conveyor", 56, 30, 0],
+  ["titanium-conveyor", 57, 30, 0],
+  ["titanium-conveyor", 58, 30, 0],
+  ["titanium-conveyor", 59, 30, 0],
+  ["titanium-conveyor", 60, 30, 0],
+  ["titanium-conveyor", 61, 30, 0],
+  ["power-node",47,28], ["power-node",42,28], ["power-node",38,28],
+]
+
+[[stages]]
+id = "phase-thermal-b"
+blocks = [
+  ["thermal-generator", 15, 11],
+]
+
+[[stages]]
+id = "wet-silicon-credit"
+blocks = [
+  ["mechanical-pump", 46, 55],
+  ["conduit", 45, 55, 2],
+  ["liquid-router", 44, 55],
+  ["mechanical-pump", 43, 63],
+]
+
+[[stages]]
+id = "plastanium-feed"
+blocks = [
+  ["rotary-pump", 61, 15],
+  ["power-node", 64, 18],
+  ["power-node", 60, 18],
+  ["power-node", 58, 23],
+  ["power-node", 54, 25],
+  ["power-node", 50, 26],
+  ["liquid-router", 63, 16],
+  ["conduit", 63, 17, 1],
+  ["conduit", 63, 18, 1],
+  ["conduit", 63, 19, 0],
+  ["liquid-router", 64, 19],
+  ["conduit", 65, 19, 0],
+  ["conduit", 66, 19, 0],
+  ["liquid-router", 67, 19],
+  ["unloader", 63, 25, 0, "titanium"],
+  ["titanium-conveyor", 63, 24, 3],
+  ["titanium-conveyor", 63, 23, 3],
+  ["titanium-conveyor", 63, 22, 0],
+  ["underflow-gate", 64, 22],
+  ["titanium-conveyor", 65, 22, 0],
+  ["titanium-conveyor", 66, 22, 0],
+  ["underflow-gate", 67, 22],
+  ["bridge-conveyor", 66, 20, 0, [63, 20]],
+  ["bridge-conveyor", 63, 20],
+  ["titanium-conveyor", 63, 21, 2],
+  ["titanium-conveyor", 62, 20, 1],
+  ["titanium-conveyor", 62, 21, 1],
+  ["titanium-conveyor", 62, 22, 1],
+  ["titanium-conveyor", 62, 23, 1],
+]
+
+[[stages]]
+id = "first-live-plastanium"
+when.core = { silicon = 80, titanium = 80, graphite = 60, lead = 115 }
+blocks = [
+  ["plastanium-compressor", 64, 20],
+]
+
+[[stages]]
+id = "second-live-plastanium"
+when.core = { silicon = 80, titanium = 80, graphite = 60, lead = 115 }
+blocks = [
+  ["plastanium-compressor", 67, 20],
+]
+
+[[stages]]
+id = "second-live-phase"
+when.core = { silicon = 130, lead = 120, thorium = 75 }
+blocks = [
+  ["phase-weaver", 49, 31],
+]
+
+[[stages]]
+id = "phase-thermal-c"
+blocks = [
+  ["thermal-generator", 17, 11],
+]
+
+[[stages]]
+id = "north-silicon-four"
+blocks = [
+  ["silicon-smelter", 27, 70],
+  ["silicon-smelter", 27, 73],
+  ["silicon-smelter", 27, 76],
+  ["silicon-smelter", 27, 79],
+  ["mechanical-drill", 25, 70],
+  ["mechanical-drill", 25, 73],
+  ["mechanical-drill", 25, 76],
+  ["mechanical-drill", 25, 79],
+  ["mechanical-drill", 29, 70],
+  ["mechanical-drill", 29, 73],
+  ["mechanical-drill", 29, 76],
+  ["mechanical-drill", 29, 79],
+  ["bridge-conveyor", 28, 81, 0, [28, 78]],
+  ["bridge-conveyor", 28, 78, 0, [28, 75]],
+  ["bridge-conveyor", 28, 75, 0, [28, 72]],
+  ["bridge-conveyor", 28, 72, 0, [28, 69]],
+  ["bridge-conveyor", 28, 69],
+  ["conveyor", 28, 68, 3],
+  ["conveyor", 28, 67, 3],
+  ["power-node", 27, 69],
+  ["power-node", 27, 72],
+  ["power-node", 27, 75],
+  ["power-node", 27, 78],
+]
+
+[[stages]]
+id = "copper-second-stem"
+blocks = [
+  ["mechanical-drill",42,67], ["mechanical-drill",45,67],
+  ["mechanical-drill",42,69], ["mechanical-drill",45,69],
+]
+runs = [["conveyor",44,70,3,6], ["conveyor",44,64,2,14]]
+
+[[stages]]
+id = "copper-expansion"
+stand = [31, 64]
+blocks = [
+  ["mechanical-drill",37,75], ["mechanical-drill",40,75],
+  ["mechanical-drill",37,77], ["mechanical-drill",40,77],
+  ["mechanical-drill",42,71], ["mechanical-drill",45,71],
+  ["mechanical-drill",42,73], ["mechanical-drill",45,73],
+  ["mechanical-drill",42,75], ["mechanical-drill",45,75],
+  ["mechanical-drill",42,77], ["mechanical-drill",45,77],
+]
+runs = [["conveyor",39,78,3,4], ["conveyor",44,78,3,8]]
+
+[[stages]]
+id = "wet-silicon"
+blocks = [
+  ["mechanical-pump", 41, 46],
+  ["conduit", 41, 47, 1],
+  ["conduit", 41, 48, 1],
+  ["conduit", 41, 49, 1],
+  ["conduit", 41, 50, 0],
+  ["conduit", 42, 50, 0],
+  ["mechanical-pump", 46, 52],
+  ["liquid-router", 47, 52],
+  ["mechanical-pump", 46, 58],
+  ["liquid-router", 47, 58],
+  ["mechanical-pump", 47, 63],
+]

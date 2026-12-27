@@ -1,0 +1,7 @@
+/tmp/
+/dependencies/
+/.venv/
+__pycache__/
+*.pyc
+*.class
+/fixtures/*.msav

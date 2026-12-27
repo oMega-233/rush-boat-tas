@@ -1,0 +1,30 @@
+# Quotes and final 60-second return measurements of the funded route prefixes.
+# The northwest expansion shares the stem's return. Rates are net additions.
+[copper_lanes.east-copper-south]
+bill = { copper = 188 }
+work_seconds = 0.8
+output_per_second = 4.61
+belt_rate = 4.61
+delivery_seconds = 8
+
+[copper_lanes.east-copper-north]
+bill = { copper = 195 }
+work_seconds = 0.916666666666667
+output_per_second = 4.23
+belt_rate = 4.23
+delivery_seconds = 8
+
+[copper_lanes.second-copper-stem-2]
+bill = { copper = 104, lead = 4 }
+work_seconds = 1.083333333333333
+output_per_second = 0.13
+belt_rate = 12.38
+delivery_seconds = 12
+
+[copper_lanes.copper-expansion-1]
+requires = "second-copper-stem-2"
+bill = { copper = 697, lead = 8 }
+work_seconds = 3.283333333333333
+output_per_second = 12.25
+belt_rate = 12.38
+delivery_seconds = 12

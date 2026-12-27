@@ -1,0 +1,159 @@
+version = 1
+
+[[stages]]
+id = "copper-first"
+when.buildings = [{ x = 28, y = 64, block = "core-nucleus" }]
+blocks = [
+  ["mechanical-drill",37,67], ["mechanical-drill",40,67],
+  ["mechanical-drill",37,69], ["mechanical-drill",40,69],
+  ["mechanical-drill",37,71], ["mechanical-drill",40,71],
+  ["mechanical-drill",37,73], ["mechanical-drill",40,73],
+  ["conveyor",39,65,2],
+]
+runs = [["conveyor",38,65,2,8], ["conveyor",39,74,3,9]]
+
+[[stages]]
+id = "lead-first"
+blocks = [
+  ["mechanical-drill",17,53], ["mechanical-drill",20,53],
+  ["mechanical-drill",17,55], ["mechanical-drill",20,55],
+  ["mechanical-drill",17,57], ["mechanical-drill",20,57],
+  ["conveyor",19,61,0], ["conveyor",27,61,1],
+]
+runs = [["conveyor",19,53,1,8], ["conveyor",20,61,0,7]]
+
+[[stages]]
+id = "graphite"
+blocks = [
+  ["mechanical-drill",18,66], ["mechanical-drill",18,68],
+  ["mechanical-drill",21,66], ["mechanical-drill",21,68],
+  ["mechanical-drill",18,74], ["mechanical-drill",18,76],
+  ["mechanical-drill",18,78], ["mechanical-drill",21,76],
+  ["mechanical-drill",21,78],
+  ["graphite-press",21,70], ["graphite-press",21,74],
+  ["inverted-sorter",20,70,0,"coal"], ["inverted-sorter",20,74,0,"coal"],
+  ["conveyor",23,70,0], ["conveyor",23,74,0],
+]
+runs = [
+  ["conveyor",20,66,1,4], ["conveyor",20,79,3,5],
+  ["conveyor",24,74,3,10], ["conveyor",24,64,0,2],
+]
+
+[[stages]]
+id = "copper-second-stem"
+blocks = [
+  ["mechanical-drill",42,67], ["mechanical-drill",45,67],
+  ["mechanical-drill",42,69], ["mechanical-drill",45,69],
+]
+runs = [["conveyor",44,70,3,6], ["conveyor",44,64,2,14]]
+
+[[stages]]
+id = "titanium-first"
+when.core = { graphite = 10 }
+blocks = [
+  ["pneumatic-drill",18,31], ["pneumatic-drill",21,31],
+  ["conveyor",20,28,0],
+]
+runs = [["conveyor",20,32,3,4], ["conveyor",21,28,0,5]]
+
+[[stages]]
+id = "copper-expansion"
+stand = [31, 64]
+blocks = [
+  ["mechanical-drill",37,75], ["mechanical-drill",40,75],
+  ["mechanical-drill",37,77], ["mechanical-drill",40,77],
+  ["mechanical-drill",42,71], ["mechanical-drill",45,71],
+  ["mechanical-drill",42,73], ["mechanical-drill",45,73],
+  ["mechanical-drill",42,75], ["mechanical-drill",45,75],
+  ["mechanical-drill",42,77], ["mechanical-drill",45,77],
+]
+runs = [["conveyor",39,78,3,4], ["conveyor",44,78,3,8]]
+
+[[stages]]
+id = "titanium-expand"
+stand = [26, 49]
+blocks = [
+  ["pneumatic-drill",18,33], ["pneumatic-drill",21,33],
+]
+runs = [["conveyor",20,34,3,2]]
+
+[[stages]]
+id = "sand-to-core"
+blocks = [
+  ["mechanical-drill",36,56], ["mechanical-drill",39,56],
+  ["mechanical-drill",36,58], ["mechanical-drill",39,58],
+  ["mechanical-drill",36,60], ["mechanical-drill",39,60],
+  ["conveyor",38,62,2],
+]
+runs = [["conveyor",38,56,1,6], ["conveyor",37,62,2,7]]
+
+[[stages]]
+id = "early-power"
+stand = [23, 64]
+blocks = [
+  ["mechanical-drill",14,68], ["mechanical-drill",16,70],
+  ["mechanical-drill",14,74], ["mechanical-drill",16,76],
+  ["combustion-generator",16,68], ["combustion-generator",16,74],
+  ["power-node",17,72], ["power-node",21,72], ["power-node",25,69],
+  ["power-node",25,65], ["power-node",25,60],
+]
+
+[[stages]]
+id = "coal-to-core"
+stand = [50, 57]
+blocks = [
+  ["mechanical-drill",54,57], ["mechanical-drill",57,57],
+  ["mechanical-drill",54,59], ["mechanical-drill",57,59],
+  ["conveyor",56,62,0], ["underflow-gate",60,62], ["conveyor",61,62,0],
+]
+runs = [["conveyor",56,57,1,5], ["conveyor",57,62,0,3]]
+
+[[stages]]
+id = "first-kiln"
+when.core = { graphite = 30, titanium = 50 }
+blocks = [
+  ["kiln",28,59],
+  ["unloader",28,61,0,"lead"], ["unloader",29,61,0,"sand"],
+  ["conveyor",30,60,1], ["conveyor",30,61,1],
+]
+
+[[stages]]
+id = "first-silicon-direct"
+stand = [51, 55]
+blocks = [
+  ["mechanical-drill",38,54], ["mechanical-drill",40,54],
+  ["mechanical-drill",42,54], ["mechanical-drill",42,51],
+  ["silicon-smelter",59,60],
+  ["combustion-generator",61,54], ["mechanical-drill",61,56],
+  ["mechanical-drill",61,52], ["power-node",61,58],
+]
+runs = [
+  ["conveyor",38,53,0,22], ["conveyor",60,53,1,7], ["conveyor",61,60,1,2],
+]
+
+[[stages]]
+id = "first-thorium"
+stand = [25, 25]
+when.core = { graphite = 30, titanium = 20 }
+blocks = [
+  ["laser-drill",36,32],
+  ["conveyor",31,32,3], ["conveyor",31,31,3], ["conveyor",31,30,2],
+  ["power-node",13,13], ["power-node",17,17], ["power-node",21,21],
+  ["power-node",25,24], ["power-node",31,26], ["power-node",34,28],
+]
+runs = [["conveyor",34,32,2,3]]
+
+[[stages]]
+id = "cool-first-thorium"
+stand = [35, 29]
+blocks = [["mechanical-pump",36,29], ["conduit",36,30,1]]
+
+[[stages]]
+id = "first-thorium-blast"
+stand = [33,37]
+when.core = { thorium = 75, silicon = 60, titanium = 50 }
+blocks = [
+  ["blast-drill",35,37],
+  ["mechanical-pump",35,46], ["power-node",34,35], ["power-node",34,30], ["titanium-conveyor",28,37,3],
+]
+runs = [["conduit",35,45,3,6], ["titanium-conveyor",33,37,2,5], ["titanium-conveyor",28,36,3,6]]

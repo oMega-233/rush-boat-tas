@@ -1,0 +1,13 @@
+name = "Fish Surge"
+
+[core]
+try = ["nucleus1"]
+links = false
+
+[settings]
+alloy_cap = 120
+lead_floor = 400
+
+[[enable]]
+blocks = ["smelter1", "smelter2"]
+when = ["core.surge-alloy < alloy_cap", "core.lead >= lead_floor"]

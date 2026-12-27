@@ -1,0 +1,81 @@
+# Native incremental quotes from fish-funded/route.toml on the original map.
+# Generic power and resource sites in the economic model budget upstream supply.
+# Power and raw-feed packaging uses the original Fish component calibration.
+# Each rate credits the measured incremental gain above the previous section.
+bank_output_per_second = 29.68
+module_purchase_interval = 10
+
+[silicon_modules.east-seed-silicon]
+bank_smelters = 0
+work_seconds = 1.183333333333333
+bill = { copper = 217, lead = 42 }
+output_per_second = 1.25
+power = 0
+delivery_seconds = 12
+ore_tiles = { sand = 24, coal = 20 }
+
+[silicon_modules.first-four-fed]
+# Two wet feeds, the shared return path and the first four smelters.
+bank_smelters = 4
+work_seconds = 5.466666666666667
+bill = { copper = 474, lead = 208, metaglass = 30, silicon = 123, thorium = 150, titanium = 106 }
+output_per_second = 1.67
+power = 11
+delivery_seconds = 8
+ore_tiles = { sand = 16, coal = 16 }
+
+[silicon_modules.second-four-fed]
+# This schematic adds six smelters in the funded route.
+requires = ["first-four-fed"]
+bank_smelters = 6
+work_seconds = 3.766666666666667
+bill = { copper = 342, lead = 156, metaglass = 20, silicon = 120, thorium = 150, titanium = 100 }
+output_per_second = 5.51
+power = 12
+delivery_seconds = 8
+ore_tiles = { sand = 16, coal = 16 }
+
+[silicon_modules.last-four-fed]
+# Last two active smelters, shared connections and the final extraction hookup.
+requires = ["second-four-fed"]
+bank_smelters = 2
+work_seconds = 3.166666666666667
+bill = { copper = 415, graphite = 4, lead = 170, metaglass = 26, silicon = 60, thorium = 75, titanium = 50 }
+output_per_second = 9.19
+power = 5.5
+delivery_seconds = 8
+ore_tiles = { sand = 16 }
+
+[silicon_modules.second-twelve-smelters-1]
+# The twelve machines and second-silicon-input-1 leave most east sites short
+# of both feeds. The measured gain accounts for changes on the shared grid.
+bank_smelters = 12
+work_seconds = 6.716666666666667
+bill = { copper = 658, graphite = 4, lead = 389, metaglass = 37, silicon = 120, thorium = 150, titanium = 101 }
+output_per_second = 0.11
+power = 15
+delivery_seconds = 8
+ore_tiles = { sand = 16, coal = 16 }
+
+[silicon_modules.east-grid-power]
+# power-extra-1 and east-grid-reach. Three full-coverage thermals and one node.
+bank_smelters = 0
+work_seconds = 3.083333333333333
+bill = { copper = 120, graphite = 105, lead = 160, metaglass = 120, silicon = 108, titanium = 5 }
+output_per_second = 0
+power = 0
+generation = 16.2
+delivery_seconds = 0
+ore_tiles = { heat = 9 }
+
+[silicon_modules.east-bank-feeds]
+# Two sand blasts and one coal blast. The added generation qualifies delivery.
+requires = ["east-grid-power", "second-twelve-smelters-1"]
+bank_smelters = 0
+bank_output = true
+work_seconds = 3.55
+bill = { copper = 195, silicon = 180, thorium = 225, titanium = 150 }
+output_per_second = 13.2
+power = 9
+delivery_seconds = 12
+ore_tiles = { sand = 32, coal = 16 }

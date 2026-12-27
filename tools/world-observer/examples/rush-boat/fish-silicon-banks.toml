@@ -1,0 +1,32 @@
+# Complete placements in small-silicon-layout.toml, priced on original Fish.
+# The 26.2/s combined cap is the measured output of the original bank returns.
+bank_output_per_second = 26.2
+module_purchase_interval = 15
+
+[silicon_modules.east-seed-silicon]
+# Existing standalone starter with its own combustion generator.
+bank_smelters = 0
+work_seconds = 1.183333333333333
+bill = { copper = 217, lead = 42 }
+output_per_second = 0.9
+power = 0
+delivery_seconds = 8
+ore_tiles = { sand = 24, coal = 20 }
+
+[silicon_modules.small-silicon-west]
+bank_smelters = 12
+work_seconds = 13.733333333333333
+bill = { copper = 1019, graphite = 150, lead = 598, metaglass = 150, silicon = 303, thorium = 375, titanium = 301 }
+output_per_second = 16.37
+power = 28.5
+delivery_seconds = 8
+ore_tiles = { sand = 48, coal = 32 }
+
+[silicon_modules.small-silicon-east]
+bank_smelters = 12
+work_seconds = 12.833333333333333
+bill = { copper = 958, graphite = 150, lead = 540, metaglass = 150, silicon = 303, thorium = 375, titanium = 255 }
+output_per_second = 11.35
+power = 28.5
+delivery_seconds = 8
+ore_tiles = { sand = 48, coal = 32 }

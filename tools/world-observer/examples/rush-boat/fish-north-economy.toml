@@ -1,0 +1,32 @@
+# Original Fish southwest sector, northeast harbor and southeast industrial dome.
+# The 18/s opening copper limit is a measured-route planning scenario.
+opening_copper_cap = [180, 18]
+release_seconds = 0.72
+harbor_boosted_oil_tiles = 0
+industry_boosted_oil_tiles = 18
+# Candidate schedule for the separately funded industrial dome.
+industry_dome_seconds = 330
+# The reference queued this construction stage at 535.87 s.
+replay_industry_dome_seconds = 536
+
+[commissioning_seconds]
+# Initial stage completion to first core deposit in the funded-route reference.
+phase-weaver = 8
+plastanium-compressor = 5
+
+[replay_ready_seconds]
+# First core deposits and first positive T4 activity from the same run.
+phase-weaver = 304
+plastanium-compressor = 312
+exponential-reconstructor = 554
+
+[replay_installed_ceiling]
+# Installed counts sampled every two seconds. The 25th small smelter is the
+# starter in the recording, while the solver budgets only the two banks.
+silicon-smelter = [[6, 1], [178, 3], [180, 5], [198, 6], [204, 7], [206, 8],
+                  [208, 10], [210, 11], [212, 12], [214, 13], [254, 14], [266, 16],
+                  [268, 18], [274, 19], [276, 21], [278, 24], [280, 25]]
+phase-weaver = [[290, 1], [292, 2], [366, 3], [368, 4], [370, 5], [376, 6]]
+plastanium-compressor = [[298, 1], [300, 2], [302, 3], [304, 4], [452, 5],
+                        [456, 6], [460, 7], [464, 8], [466, 9], [540, 10],
+                        [542, 12], [544, 13], [546, 14], [548, 15], [550, 16]]

@@ -1,0 +1,4 @@
+mbp 2 7 7
+tag name "Fish surge quota"
+tiles
+1 micro-processor 4 1 logic fish-surge.runtime.mlog nucleus1 1,5 smelter1 1,1 smelter2 6,5

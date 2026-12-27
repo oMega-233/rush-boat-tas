@@ -1,0 +1,20 @@
+# Southeast Sei chain (T4 at 74,33) and separate north silicon dome (64,69).
+# Dome dates are proposed purchases. Both are funded and consume fuel.
+opening_copper_cap = [180, 24]
+# 1107 ticks from the first productive frame to release, including 1080 work ticks.
+release_seconds = 0.45
+# Measured consecutive intervals alternate between 1129 and 1130 ticks.
+cycle_overhead_seconds = 0.825
+shared_dome_seconds = 330
+shared_dome_sites = ["phase-weaver", "plastanium-compressor", "cryofluid-mixer", "oil"]
+harbor_boosted_oil_tiles = 18
+industry_dome_seconds = 370
+industry_dome_sites = ["silicon-smelter"]
+# The east tar field remains in range of the southeast dome after the north dome starts.
+industry_boosted_oil_tiles = 18
+
+[commissioning_seconds]
+phase-weaver = 8
+plastanium-compressor = 5
+# 1152 ticks from an empty completed T4 to the first productive frame with a waiting Bryde.
+exponential-reconstructor = 19.2

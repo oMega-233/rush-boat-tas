@@ -1,0 +1,64 @@
+# Harbor geometry. Select Risso in the naval factory when commissioning.
+version = 1
+
+[[stages]]
+id = "east-harbor"
+stand = [64, 28]
+blocks = [
+  ["naval-factory",71,35,3], ["additive-reconstructor",71,32,3],
+  ["multiplicative-reconstructor",71,28,0], ["exponential-reconstructor",77,28,0],
+  ["overdrive-dome",66,35],
+  ["unloader",65,25,0,"silicon"], ["unloader",66,25,0,"silicon"],
+  ["titanium-conveyor",65,24,0],
+  ["phase-conveyor",66,24,0,[76,24]], ["phase-conveyor",76,24],
+  ["unloader",63,25,0,"titanium"], ["unloader",64,25,0,"titanium"],
+  ["titanium-conveyor",63,24,3], ["titanium-conveyor",63,23,0],
+  ["titanium-conveyor",64,24,3],
+  ["phase-conveyor",64,23,0,[74,23]], ["phase-conveyor",74,23,0,[74,24]], ["phase-conveyor",74,24],
+  ["unloader",65,31,0,"plastanium"], ["unloader",66,31,0,"plastanium"],
+  ["titanium-conveyor",65,32,0],
+  ["phase-conveyor",66,32,0,[74,32]], ["phase-conveyor",74,32],
+]
+
+[[stages]]
+id = "harbor-coolant"
+stand = [74,35]
+blocks = [
+  ["cryofluid-mixer",75,32], ["cryofluid-mixer",75,35], ["cryofluid-mixer",75,38],
+  ["cryofluid-mixer",78,32], ["cryofluid-mixer",78,35], ["cryofluid-mixer",78,38],
+  ["impulse-pump",85,34], ["rotary-pump",85,39],
+  ["bridge-conduit",83,34,0,[80,34]], ["bridge-conduit",80,34],
+  ["bridge-conduit",84,40,0,[80,40]], ["bridge-conduit",80,40],
+  ["phase-conduit",80,37,0,[80,32]], ["phase-conduit",80,32],
+  ["unloader",63,31,0,"titanium"],
+  ["phase-conveyor",63,32,0,[73,32]], ["phase-conveyor",73,32,0,[77,32]], ["phase-conveyor",77,32],
+  ["bridge-conveyor",77,33,0,[77,35]], ["bridge-conveyor",77,35],
+  ["bridge-conveyor",77,36,0,[77,38]], ["bridge-conveyor",77,38],
+]
+runs = [["liquid-router",75,34,0,5], ["liquid-router",75,37,0,5], ["liquid-router",75,40,0,5]]
+
+[[stages]]
+id = "harbor-dome-fuel"
+stand = [65,32]
+blocks = [
+  ["unloader",62,31,0,"silicon"], ["unloader",64,31,0,"phase-fabric"],
+  ["conveyor",62,32,1], ["conveyor",62,33,0], ["conveyor",63,33,0],
+  ["bridge-conveyor",64,32,0,[64,35]], ["bridge-conveyor",64,35], ["conveyor",64,33,0], ["conveyor",65,33,1],
+]
+
+[[stages]]
+id = "harbor-lower-tier-feed"
+stand = [66,32]
+blocks = [
+  ["unloader",67,26,0,"titanium"], ["unloader",67,27,0,"silicon"], ["unloader",67,28,0,"metaglass"],
+  ["conveyor",68,26,0], ["conveyor",68,27,0], ["conveyor",68,28,0],
+  ["unloader",67,29,0,"graphite"], ["phase-conveyor",68,29,0,[68,32]],
+  ["phase-conveyor",68,32], ["conveyor",69,32,0],
+  ["unloader",67,30,0,"silicon"], ["conveyor",67,31,1], ["conveyor",67,32,1],
+  ["phase-conveyor",67,33,0,[69,33]], ["phase-conveyor",69,33],
+  ["unloader",61,30,0,"silicon"], ["conveyor",61,31,1], ["conveyor",61,32,1],
+  ["conveyor",61,33,1], ["phase-conveyor",61,34,0,[61,37]],
+  ["phase-conveyor",61,37,0,[70,37]], ["phase-conveyor",70,37],
+  ["unloader",61,27,0,"metaglass"], ["phase-conveyor",60,27,0,[60,34]],
+  ["phase-conveyor",60,34,0,[69,34]], ["phase-conveyor",69,34],
+]

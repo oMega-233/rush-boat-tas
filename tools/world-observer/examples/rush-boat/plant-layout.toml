@@ -1,0 +1,105 @@
+version = 1
+
+[[stages]]
+id = "first-thermal-bank"
+stand = [17, 15]
+blocks = [
+  ["thermal-generator", 13, 11],
+  ["thermal-generator", 15, 11],
+  ["thermal-generator", 17, 11],
+  ["thermal-generator", 19, 11],
+  ["thermal-generator", 21, 11],
+  ["thermal-generator", 23, 11],
+  ["thermal-generator", 25, 11],
+  ["thermal-generator", 11, 13],
+  ["thermal-generator", 15, 13],
+  ["thermal-generator", 17, 13],
+  ["thermal-generator", 19, 13],
+  ["thermal-generator", 21, 13],
+  ["thermal-generator", 23, 13],
+  ["thermal-generator", 25, 13],
+  ["thermal-generator", 11, 15],
+  ["thermal-generator", 13, 15],
+  ["thermal-generator", 15, 15],
+  ["thermal-generator", 17, 15],
+  ["thermal-generator", 19, 15],
+  ["thermal-generator", 21, 15],
+  ["thermal-generator", 23, 15],
+  ["thermal-generator", 25, 15],
+  ["thermal-generator", 11, 17],
+  ["thermal-generator", 13, 17],
+  ["thermal-generator", 15, 17],
+  ["thermal-generator", 19, 17],
+  ["thermal-generator", 21, 17],
+  ["thermal-generator", 23, 17],
+  ["thermal-generator", 25, 17]
+]
+
+[[stages]]
+id = "surge-bank"
+stand = [29, 21]
+blocks = [
+  ["surge-smelter", 29, 23],
+  ["surge-smelter", 34, 23]
+]
+
+[[stages]]
+id = "whole-phase-bank"
+stand = [61, 67]
+blocks = [
+  ["phase-weaver", 52, 70],
+  ["phase-weaver", 55, 70],
+  ["phase-weaver", 58, 70],
+  ["phase-weaver", 69, 70],
+  ["phase-weaver", 72, 70],
+  ["phase-weaver", 52, 73],
+  ["phase-weaver", 55, 73],
+  ["phase-weaver", 58, 73],
+  ["phase-weaver", 69, 73],
+  ["phase-weaver", 72, 73]
+]
+
+[[stages]]
+id = "whole-plastanium-bank"
+stand = [66, 20]
+blocks = [
+  ["impulse-pump", 61, 12],
+  ["impulse-pump", 61, 15],
+  ["plastanium-compressor", 64, 12],
+  ["plastanium-compressor", 67, 12],
+  ["plastanium-compressor", 70, 12],
+  ["plastanium-compressor", 73, 12],
+  ["plastanium-compressor", 76, 12],
+  ["plastanium-compressor", 64, 16],
+  ["plastanium-compressor", 67, 16],
+  ["plastanium-compressor", 70, 16],
+  ["plastanium-compressor", 73, 16],
+  ["plastanium-compressor", 76, 16],
+  ["plastanium-compressor", 64, 20],
+  ["plastanium-compressor", 67, 20],
+  ["plastanium-compressor", 70, 20],
+  ["plastanium-compressor", 73, 20],
+  ["plastanium-compressor", 76, 20]
+]
+
+[[stages]]
+id = "pyratite-bank"
+stand = [53, 36]
+blocks = [
+  ["pyratite-mixer", 48, 35],
+  ["pyratite-mixer", 51, 35],
+  ["pyratite-mixer", 54, 35],
+  ["pyratite-mixer", 57, 35],
+  ["pyratite-mixer", 60, 35]
+]
+
+[[stages]]
+id = "whole-silicon-bank"
+stand = [55, 40]
+blocks = [
+  ["silicon-crucible", 48, 39],
+  ["silicon-crucible", 52, 39],
+  ["silicon-crucible", 56, 39],
+  ["silicon-crucible", 60, 39],
+  ["silicon-crucible", 58, 44]
+]

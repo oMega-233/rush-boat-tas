@@ -1,0 +1,74 @@
+# Original-map placement quotes and measured return differences of the
+# cumulative stages in titanium-layout.toml. Power is modeled separately.
+[mineral_modules.titanium-starter]
+item = "titanium"
+block = "pneumatic-drill"
+work_seconds = 1.333333333333333
+bill = { copper = 146, graphite = 60 }
+output_per_second = 2.61
+power = 0
+delivery_seconds = 18
+ore_tiles = { titanium = 24 }
+
+[mineral_modules.titanium-starter-water]
+item = "titanium"
+block = "mechanical-pump"
+requires = ["titanium-starter"]
+work_seconds = 0.4
+bill = { copper = 45, metaglass = 30 }
+output_per_second = 2.02
+power = 0
+delivery_seconds = 10
+
+[mineral_modules.titanium-south-one]
+item = "titanium"
+block = "blast-drill"
+work_seconds = 1.883333333333333
+bill = { copper = 100, graphite = 30, lead = 35, metaglass = 30, silicon = 60, thorium = 75, titanium = 55 }
+output_per_second = 7.23
+power = 4.5
+delivery_seconds = 12
+ore_tiles = { titanium = 16 }
+
+[mineral_modules.titanium-south-two]
+item = "titanium"
+block = "blast-drill"
+requires = ["titanium-south-one"]
+work_seconds = 2
+bill = { copper = 107, graphite = 30, lead = 42, metaglass = 30, silicon = 60, thorium = 75, titanium = 62 }
+output_per_second = 7.23
+power = 4.5
+delivery_seconds = 12
+ore_tiles = { titanium = 16 }
+
+[mineral_modules.titanium-west-two]
+item = "titanium"
+block = "blast-drill"
+work_seconds = 4.1
+bill = { copper = 221, graphite = 60, lead = 88, metaglass = 60, silicon = 120, thorium = 150, titanium = 128 }
+output_per_second = 14.48
+power = 9
+delivery_seconds = 12
+ore_tiles = { titanium = 32 }
+
+[mineral_modules.titanium-south-three]
+item = "titanium"
+block = "blast-drill"
+requires = ["titanium-south-two"]
+work_seconds = 6.433333333333333
+bill = { copper = 347, graphite = 90, lead = 152, metaglass = 90, silicon = 180, thorium = 225, titanium = 212 }
+output_per_second = 21.66
+power = 13.5
+delivery_seconds = 12
+ore_tiles = { titanium = 48 }
+
+[mineral_modules.titanium-west-three]
+item = "titanium"
+block = "blast-drill"
+requires = ["titanium-west-two"]
+work_seconds = 6.2
+bill = { copper = 335, graphite = 90, lead = 134, metaglass = 90, silicon = 180, thorium = 225, titanium = 194 }
+output_per_second = 19.11
+power = 13.5
+delivery_seconds = 12
+ore_tiles = { titanium = 48 }

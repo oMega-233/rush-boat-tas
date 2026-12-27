@@ -1,0 +1,30 @@
+# Sensitivity study, SW Fish. Rate caps are scenario choices, not map limits.
+progressive = true
+continuous_t4 = true
+opening_copper_cap = [180, 30]
+release_seconds = 0.45
+cycle_overhead_seconds = 0.825
+shared_dome_seconds = 315
+shared_dome_sites = ["phase-weaver", "plastanium-compressor", "cryofluid-mixer", "oil"]
+harbor_boosted_oil_tiles = 18
+industry_dome_seconds = 370
+industry_dome_sites = ["silicon-smelter"]
+industry_boosted_oil_tiles = 18
+
+[commissioning_seconds]
+# Effective lags fitted on staged actions 0..14. Later layouts are extrapolations.
+# Copper was fitted with player mining disabled.
+"mechanical-drill:copper" = 6.15
+silicon-smelter = 10.583333
+graphite-press = 3.4
+kiln = 5.45
+"pneumatic-drill:titanium" = 6.5
+"laser-drill:thorium" = 2.5
+# From the cold scenario.
+phase-weaver = 8
+plastanium-compressor = 5
+exponential-reconstructor = 19.2
+
+[replay_installed_ceiling]
+"pneumatic-drill:titanium" = [[0, 12]]
+phase-weaver = [[0, 6]]

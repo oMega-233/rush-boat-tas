@@ -1,0 +1,1315 @@
+@ recover-thermal clear 28.0 28.0 -
+thermal-generator 11 11 -1
+@ s000-000 build 64 28 copper
+mechanical-drill 66 44 0
+mechanical-drill 68 44 0
+mechanical-drill 70 44 0
+mechanical-drill 72 44 0
+mechanical-drill 74 44 0
+mechanical-drill 76 44 0
+mechanical-drill 78 44 0
+mechanical-drill 80 44 0
+mechanical-pump 67 46 0
+conduit 68 46 3
+mechanical-pump 71 46 0
+conduit 72 46 3
+mechanical-pump 75 46 0
+conduit 76 46 3
+mechanical-drill 66 42 0
+mechanical-drill 68 42 0
+mechanical-drill 70 42 0
+mechanical-drill 72 42 0
+mechanical-drill 74 42 0
+mechanical-drill 76 42 0
+mechanical-drill 78 42 0
+mechanical-drill 80 42 0
+mechanical-drill 66 40 0
+mechanical-drill 68 40 0
+mechanical-drill 70 40 0
+mechanical-drill 72 40 0
+mechanical-drill 74 40 0
+mechanical-drill 76 40 0
+mechanical-drill 78 40 0
+mechanical-drill 80 40 0
+mechanical-drill 66 38 0
+mechanical-drill 68 38 0
+mechanical-drill 70 38 0
+mechanical-drill 72 38 0
+mechanical-drill 74 38 0
+mechanical-drill 76 38 0
+mechanical-drill 78 38 0
+mechanical-drill 80 38 0
+mechanical-drill 66 36 0
+mechanical-drill 68 36 0
+mechanical-drill 70 36 0
+mechanical-drill 72 36 0
+mechanical-drill 74 36 0
+mechanical-drill 76 36 0
+mechanical-drill 78 36 0
+mechanical-drill 80 36 0
+mechanical-drill 66 34 0
+mechanical-drill 68 34 0
+mechanical-drill 70 34 0
+mechanical-drill 72 34 0
+mechanical-drill 74 34 0
+mechanical-drill 76 34 0
+mechanical-drill 78 34 0
+mechanical-drill 80 34 0
+@ north build 28 64 copper
+mechanical-drill 36 66 0
+mechanical-drill 39 66 0
+mechanical-drill 41 66 0
+mechanical-drill 44 66 0
+mechanical-drill 34 68 0
+mechanical-drill 36 68 0
+mechanical-drill 39 68 0
+mechanical-drill 41 68 0
+mechanical-drill 44 68 0
+mechanical-drill 34 70 0
+mechanical-drill 36 70 0
+mechanical-drill 39 70 0
+mechanical-drill 41 70 0
+mechanical-drill 44 70 0
+mechanical-drill 34 72 0
+mechanical-drill 36 72 0
+mechanical-drill 39 72 0
+mechanical-drill 41 72 0
+@ two build 28 64 copper
+pneumatic-drill 25 42 0
+pneumatic-drill 25 44 0
+mechanical-pump 27 43 0
+conduit 27 44 2
+@ duo build 28 64 copper
+mechanical-drill 25 70 0
+mechanical-drill 23 70 0
+mechanical-drill 21 70 0
+mechanical-drill 19 70 0
+graphite-press 26 67 0
+graphite-press 28 67 0
+mechanical-drill 17 70 0
+mechanical-drill 15 70 0
+mechanical-drill 13 70 0
+mechanical-drill 11 70 0
+@ north-b build 28 64 copper
+mechanical-drill 44 72 0
+mechanical-drill 34 74 0
+mechanical-drill 36 74 0
+mechanical-drill 39 74 0
+mechanical-drill 41 74 0
+mechanical-drill 44 74 0
+mechanical-drill 34 76 0
+mechanical-drill 36 76 0
+mechanical-drill 39 76 0
+mechanical-drill 41 76 0
+mechanical-drill 44 76 0
+mechanical-drill 34 78 0
+mechanical-drill 36 78 0
+mechanical-drill 39 78 0
+mechanical-drill 41 78 0
+mechanical-drill 44 78 0
+mechanical-drill 34 80 0
+mechanical-drill 36 80 0
+mechanical-drill 39 80 0
+mechanical-drill 41 80 0
+mechanical-drill 44 80 0
+@ quartet build 28 64 copper
+conveyor 32 68 2
+conveyor 32 69 3
+conveyor 32 70 3
+conveyor 32 71 3
+conveyor 31 69 3
+conveyor 31 70 3
+conveyor 31 71 3
+distributor 30 67 0
+conveyor 30 69 3
+mechanical-drill 25 72 0
+mechanical-drill 25 75 0
+mechanical-drill 23 72 0
+mechanical-drill 23 75 0
+mechanical-drill 21 72 0
+mechanical-drill 21 75 0
+conveyor 32 72 3
+conveyor 32 73 3
+conveyor 32 74 3
+conveyor 32 75 3
+conveyor 31 72 3
+conveyor 31 73 3
+conveyor 31 74 3
+conveyor 31 75 0
+conveyor 31 76 3
+conveyor 30 74 0
+graphite-press 29 72 0
+underflow-gate 29 74 0
+graphite-press 29 75 0
+underflow-gate 28 74 0
+graphite-press 27 72 0
+router 27 74 0
+graphite-press 27 75 0
+router 26 74 0
+router 25 74 0
+router 24 74 0
+conveyor 23 74 0
+conveyor 22 74 0
+conveyor 21 74 0
+conveyor 20 74 0
+conveyor 19 74 0
+conveyor 18 74 0
+conveyor 17 74 0
+conveyor 16 74 0
+conveyor 15 74 0
+conveyor 14 74 0
+conveyor 13 74 0
+conveyor 12 74 0
+mechanical-drill 19 72 0
+mechanical-drill 19 75 0
+mechanical-drill 17 72 0
+mechanical-drill 17 75 0
+mechanical-drill 15 72 0
+mechanical-drill 15 75 0
+mechanical-drill 13 72 0
+mechanical-drill 13 75 0
+mechanical-drill 11 72 0
+mechanical-drill 11 75 0
+@ sand-beds build 28 64 copper
+mechanical-drill 32 55 0
+mechanical-drill 34 55 0
+mechanical-drill 36 55 0
+mechanical-drill 38 55 0
+mechanical-drill 40 55 0
+mechanical-drill 32 57 0
+mechanical-drill 34 57 0
+mechanical-drill 36 57 0
+mechanical-drill 38 57 0
+mechanical-drill 40 57 0
+@ first-glass build 28 64 copper
+combustion-generator 28 59 0
+kiln 26 60 0
+unloader 28 61 0
+combustion-generator 28 60 0
+@ lead-beds build 28 64 copper
+mechanical-drill 21 55 0
+mechanical-drill 19 55 0
+mechanical-drill 17 55 0
+mechanical-drill 15 55 0
+mechanical-drill 13 55 0
+mechanical-drill 11 55 0
+@ return-cu clear 64 28 -
+mechanical-pump 67 46 -1
+conduit 68 46 -1
+mechanical-pump 71 46 -1
+conduit 72 46 -1
+mechanical-pump 75 46 -1
+conduit 76 46 -1
+@ ti-2 build 28 64 copper
+pneumatic-drill 25 38 0
+pneumatic-drill 25 40 0
+mechanical-pump 27 39 0
+conduit 27 40 2
+@ coal-beds build 28 64 copper
+mechanical-drill 11 77 0
+mechanical-drill 13 77 0
+mechanical-drill 15 77 0
+mechanical-drill 17 77 0
+mechanical-drill 19 77 0
+mechanical-drill 21 77 0
+mechanical-drill 23 77 0
+mechanical-drill 25 77 0
+@ burn build 28 64 copper
+combustion-generator 25 79 0
+combustion-generator 23 79 0
+combustion-generator 21 79 0
+combustion-generator 19 79 0
+power-node-large 27 79 0 22,65;25,79;23,79;21,79;19,79;17,79;15,79;13,79
+@ steam build 28 64 copper
+mechanical-pump 26 69 0
+power-node 22 65 0 27,79;24,63;26,60;24,65
+@ coal-close build 28 64 lead
+mechanical-drill 11 66 0
+mechanical-drill 13 66 0
+mechanical-drill 15 66 0
+mechanical-drill 17 66 0
+mechanical-drill 19 66 0
+mechanical-drill 21 66 0
+mechanical-drill 11 68 0
+mechanical-drill 13 68 0
+mechanical-drill 15 68 0
+mechanical-drill 17 68 0
+mechanical-drill 19 68 0
+mechanical-drill 21 68 0
+@ plastic build 28 64 lead
+mechanical-pump 14 62 0
+mechanical-pump 15 62 0
+mechanical-pump 16 62 0
+conduit 14 63 0
+conduit 15 63 0
+conduit 16 63 0
+conduit 17 63 0
+conduit 18 63 0
+conduit 19 63 0
+conduit 20 63 0
+conduit 21 63 0
+conduit 22 63 0
+liquid-router 23 63 0
+power-node 26 58 0 29,52;24,63
+plastanium-compressor 24 63 0
+@ starter-Si build 28 64 copper
+silicon-smelter 31 62 0
+silicon-smelter 31 65 0
+unloader 31 64 0
+combustion-generator 30 59 0
+power-node 31 60 0 30,59;31,62;31,65;28,60;26,58;31,57;31,54
+@ sand-beds-2 build 28 64 copper
+mechanical-drill 32 50 0
+mechanical-drill 34 50 0
+mechanical-drill 36 50 0
+mechanical-drill 38 50 0
+mechanical-drill 32 52 0
+mechanical-drill 34 52 0
+mechanical-drill 36 52 0
+mechanical-drill 38 52 0
+@ lead-beds-2 build 28 64 copper
+mechanical-drill 21 57 0
+mechanical-drill 19 57 0
+mechanical-drill 17 57 0
+mechanical-drill 15 57 0
+mechanical-drill 13 57 0
+mechanical-drill 11 57 0
+mechanical-drill 21 50 0
+mechanical-drill 19 50 0
+mechanical-drill 17 50 0
+mechanical-drill 15 50 0
+mechanical-drill 13 50 0
+mechanical-drill 11 50 0
+mechanical-drill 21 52 0
+mechanical-drill 19 52 0
+mechanical-drill 17 52 0
+mechanical-drill 15 52 0
+mechanical-drill 13 52 0
+mechanical-drill 11 52 0
+@ kiln2 build 28 64 copper
+kiln 29 60 0
+@ back-coal build 28 64 copper
+mechanical-drill 11 80 0
+mechanical-drill 13 80 0
+mechanical-drill 15 80 0
+mechanical-drill 17 80 0
+mechanical-drill 19 80 0
+mechanical-drill 21 80 0
+mechanical-drill 23 80 0
+mechanical-drill 25 80 0
+@ sand-deferred build 28 64 copper
+mechanical-drill 40 50 0
+mechanical-drill 40 52 0
+mechanical-drill 42 50 0
+mechanical-drill 44 50 0
+mechanical-drill 42 52 0
+mechanical-drill 44 52 0
+mechanical-drill 42 55 0
+mechanical-drill 44 55 0
+mechanical-drill 42 57 0
+mechanical-drill 44 57 0
+@ link build 28 64 lead
+power-node-large 20 39 0 19,25;31,35;35,42;23,52
+power-node 23 52 0 20,39;24,56
+power-node 24 56 0 23,52;26,58;26,60
+battery 24 52 0
+@ si-plus build 28 64 lead
+silicon-smelter 24 65 0
+@ ti-3 build 29 56 lead
+pneumatic-drill 25 34 0
+pneumatic-drill 25 36 0
+mechanical-pump 27 35 0
+conduit 27 36 2
+@ laser build 29 54 lead
+mechanical-pump 31 33 0
+laser-drill 31 35 0
+power-node 35 42 0 31,35;20,39;36,36
+conveyor 29 35 2
+conveyor 28 35 3
+conveyor 28 34 3
+conveyor 28 33 3
+conveyor 28 32 3
+conveyor 28 31 3
+@ sand-beds-3 build 28 64 lead
+mechanical-drill 32 47 0
+mechanical-drill 34 47 0
+mechanical-drill 36 47 0
+mechanical-drill 38 47 0
+mechanical-drill 40 47 0
+mechanical-drill 42 47 0
+mechanical-drill 44 47 0
+@ auto-ti build 28 53 lead
+conveyor 24 45 3
+conveyor 24 44 3
+conveyor 24 43 3
+conveyor 24 42 3
+conveyor 24 41 3
+conveyor 24 40 3
+conveyor 24 39 3
+conveyor 24 38 3
+conveyor 24 37 3
+conveyor 24 36 3
+conveyor 24 35 3
+conveyor 24 34 3
+conveyor 24 33 3
+conveyor 24 32 3
+conveyor 24 31 3
+conveyor 24 30 0
+conveyor 25 30 0
+@ ti-4 build 26 47 lead
+conveyor 22 32 0
+conveyor 23 32 3
+conveyor 23 31 3
+conveyor 23 30 3
+conveyor 23 29 0
+conveyor 24 29 0
+conveyor 25 29 0
+pneumatic-drill 21 30 0
+mechanical-pump 21 29 0
+conduit 20 29 1
+conveyor 18 32 0
+conveyor 19 32 0
+conveyor 20 32 0
+conveyor 21 32 0
+pneumatic-drill 19 30 0
+pneumatic-drill 17 30 0
+@ ti-5 build 26 47 lead
+mechanical-pump 17 29 0
+conduit 16 29 1
+pneumatic-drill 15 30 0
+conveyor 16 32 0
+conveyor 17 32 0
+@ lead-beds-3 build 26 53 lead
+mechanical-drill 17 60 0
+mechanical-drill 19 60 0
+mechanical-drill 21 60 0
+@ cash-si clear 28 64 -
+silicon-smelter 31 62 -1
+silicon-smelter 31 65 -1
+unloader 31 64 -1
+@ south-node build 28 48 lead
+power-node-large 19 25 0 20,39;25,21;24,24;21,24;24,27;33,20;31,29;34,28;12,31;16,31;20,31;21,22;21,19;24,18;19,23
+@ crucible build 29 43 lead
+silicon-crucible 25 21 0
+bridge-conveyor 27 21 0 27,25
+bridge-conveyor 27 25 0 -1,-1
+sorter 26 23 0 sand
+overflow-gate 25 23 0
+bridge-conveyor 26 24 0 -1,-1
+pyratite-mixer 24 24 0
+bridge-conveyor 28 24 0 26,24
+unloader 26 25 0
+@ cash clear 28 64 -
+graphite-press 26 67 -1
+graphite-press 28 67 -1
+@ last-si clear 28 64 -
+silicon-smelter 24 65 -1
+@ generator-rest build 28 64 copper
+combustion-generator 17 79 0
+combustion-generator 15 79 0
+combustion-generator 13 79 0
+@ east-ore build 64 28 copper
+mechanical-drill 47 11 0
+mechanical-drill 49 11 0
+mechanical-drill 51 11 0
+mechanical-drill 53 11 0
+mechanical-drill 55 11 0
+mechanical-drill 47 13 0
+mechanical-drill 49 13 0
+mechanical-drill 51 13 0
+mechanical-drill 53 13 0
+mechanical-drill 55 13 0
+@ second-feed build 28 28 lead
+unloader 28 25 0 sand
+@ sulfur-2 build 28 28 lead
+pyratite-mixer 21 24 0
+unloader 23 24 0
+overflow-gate 23 23 0
+inverted-sorter 23 22 0 coal
+bridge-conveyor 23 21 0 -1,-1
+bridge-conveyor 23 25 0 23,21
+bridge-conveyor 27 20 0 27,24
+bridge-conveyor 27 24 0 27,25
+@ second-laser build 29 54 lead
+mechanical-pump 29 39 0
+laser-drill 31 39 0
+conveyor 29 38 2
+conveyor 28 38 3
+conveyor 28 37 3
+conveyor 28 36 3
+@ chill build 28 28 lead
+power-node 33 20 0 19,25;31,24;31,26;31,22;29,21;34,24;31,16
+pyratite-mixer 31 24 0
+unloader 30 25 0
+mechanical-pump 33 26 0
+steam-generator 31 26 0
+@ central-sand build 30 56 copper
+mechanical-drill 34 59 0
+mechanical-drill 36 59 0
+mechanical-drill 38 59 0
+mechanical-drill 40 59 0
+mechanical-drill 42 59 0
+mechanical-drill 44 59 0
+mechanical-drill 34 61 0
+mechanical-drill 36 61 0
+mechanical-drill 38 61 0
+mechanical-drill 40 61 0
+mechanical-drill 42 61 0
+mechanical-drill 44 61 0
+@ wet-lead build 28 64 lead
+mechanical-drill 11 47 0
+mechanical-drill 13 47 0
+mechanical-drill 15 47 0
+mechanical-drill 17 47 0
+mechanical-drill 19 47 0
+mechanical-drill 21 47 0
+@ dry-coal build 33 55 copper
+mechanical-drill 47 57 0
+mechanical-drill 49 57 0
+mechanical-drill 51 57 0
+mechanical-drill 53 57 0
+mechanical-drill 55 57 0
+mechanical-drill 57 57 0
+mechanical-drill 47 59 0
+mechanical-drill 49 59 0
+mechanical-drill 51 59 0
+mechanical-drill 53 59 0
+mechanical-drill 55 59 0
+mechanical-drill 57 59 0
+mechanical-drill 47 61 0
+mechanical-drill 49 61 0
+mechanical-drill 51 61 0
+mechanical-drill 53 61 0
+@ auto-plast build 28 64 copper
+unloader 25 65 0 titanium
+@ open-pb-boost clear 28 64 -
+mechanical-drill 21 60 -1
+@ open-pb1 clear 28 64 -
+mechanical-drill 19 55 -1
+mechanical-drill 19 57 -1
+mechanical-drill 21 55 -1
+mechanical-drill 21 57 -1
+@ pb1 build 28 64 copper
+mechanical-pump 23 59 0
+conduit 23 58 2
+blast-drill 20 56 0
+@ lane1 build 28 64 copper
+titanium-conveyor 21 59 0
+bridge-conveyor 22 59 0 24,59
+bridge-conveyor 24 59 0 -1,-1
+titanium-conveyor 24 60 1
+titanium-conveyor 24 61 1
+titanium-conveyor 24 62 0
+overflow-gate 25 62 0
+@ sand-loan build 64 64 lead
+mechanical-drill 74 57 0
+mechanical-drill 76 57 0
+mechanical-drill 78 57 0
+mechanical-drill 80 57 0
+mechanical-drill 74 55 0
+mechanical-drill 76 55 0
+mechanical-drill 78 55 0
+mechanical-drill 80 55 0
+mechanical-drill 74 53 0
+mechanical-drill 76 53 0
+mechanical-drill 78 53 0
+mechanical-drill 80 53 0
+mechanical-drill 74 51 0
+mechanical-drill 76 51 0
+mechanical-drill 78 51 0
+mechanical-drill 80 51 0
+@ phase-zero build 28 28 copper
+phase-weaver 31 29 0
+@ laser-three build 31 51 lead
+laser-drill 31 42 0
+mechanical-pump 29 41 0
+titanium-conveyor 29 42 2
+titanium-conveyor 28 42 3
+titanium-conveyor 28 41 3
+titanium-conveyor 28 40 3
+titanium-conveyor 28 39 3
+titanium-conveyor 28 38 3
+titanium-conveyor 28 37 3
+titanium-conveyor 28 36 3
+titanium-conveyor 28 35 3
+titanium-conveyor 28 34 3
+titanium-conveyor 28 33 3
+titanium-conveyor 28 32 3
+titanium-conveyor 28 31 3
+@ s043-312 build 28 28 lead
+overdrive-projector 24 27 0
+@ diff-one build 28 39 lead
+mechanical-pump 29 17 0
+mechanical-pump 28 18 0
+conduit 29 18 1
+conduit 29 19 0
+conduit 30 19 0
+conduit 31 19 1
+conduit 31 20 1
+conduit 31 21 1
+cryofluid-mixer 31 22 0
+inverted-sorter 30 24 0
+sorter 30 23 0 pyratite
+inverted-sorter 29 24 0 pyratite
+differential-generator 29 21 0
+@ laser-four build 28 28 lead
+mechanical-pump 36 29 0
+laser-drill 36 31 0
+power-node 36 36 0 35,42;36,31;39,31;31,35
+@ plus-th build 28 28 copper
+mechanical-pump 33 33 0
+laser-drill 34 35 0
+titanium-conveyor 34 32 2
+titanium-conveyor 33 32 2
+titanium-conveyor 32 32 2
+titanium-conveyor 31 32 2
+titanium-conveyor 30 32 3
+titanium-conveyor 30 31 3
+titanium-conveyor 34 33 3
+@ retire-starter clear 28 64 -
+combustion-generator 28 59 -1
+combustion-generator 28 60 -1
+combustion-generator 30 59 -1
+@ s048-360 clear 28 28 -
+conveyor 23 30 -1
+conveyor 23 31 -1
+conveyor 23 32 -1
+conveyor 22 32 -1
+mechanical-pump 21 29 -1
+pneumatic-drill 21 30 -1
+conveyor 21 32 -1
+conduit 20 29 -1
+conveyor 20 32 -1
+pneumatic-drill 19 30 -1
+conveyor 19 32 -1
+conveyor 18 32 -1
+mechanical-pump 17 29 -1
+pneumatic-drill 17 30 -1
+conveyor 17 32 -1
+conduit 16 29 -1
+conveyor 16 32 -1
+pneumatic-drill 15 30 -1
+conveyor 25 29 -1
+conveyor 24 29 -1
+conveyor 23 29 -1
+conveyor 24 30 -1
+conveyor 25 30 -1
+@ ti-nw-blast build 28 28 -
+blast-drill 20 31 0
+mechanical-pump 23 31 0
+blast-drill 16 31 0
+mechanical-pump 15 29 0
+distributor 24 29 0
+titanium-conveyor 23 30 0
+inverted-sorter 23 29 0
+overflow-gate 22 29 0
+titanium-conveyor 18 29 0
+titanium-conveyor 19 29 0
+titanium-conveyor 20 29 0
+titanium-conveyor 21 29 0
+@ open-pb2 clear 28 28 -
+mechanical-drill 19 50 -1
+mechanical-drill 19 52 -1
+mechanical-drill 21 50 -1
+mechanical-drill 21 52 -1
+@ pb2 build 28 28 copper
+mechanical-pump 27 51 0
+conduit 26 51 2
+conduit 25 51 2
+conduit 24 51 2
+conduit 23 51 2
+blast-drill 20 51 0
+@ lane2 build 28 64 copper
+titanium-conveyor 21 54 0
+titanium-conveyor 22 54 0
+titanium-conveyor 23 54 0
+titanium-conveyor 24 54 0
+titanium-conveyor 25 54 1
+titanium-conveyor 25 55 1
+titanium-conveyor 25 56 1
+titanium-conveyor 25 57 1
+titanium-conveyor 25 58 1
+titanium-conveyor 25 59 1
+titanium-conveyor 25 60 1
+titanium-conveyor 25 61 1
+@ west-wire build 28 28 copper
+power-node 39 40 0 35,42;44,37
+power-node 44 37 0 39,40;43,31;54,42;48,34;47,31
+@ coal-extra build 64 64 -
+mechanical-drill 55 61 0
+mechanical-drill 57 61 0
+mechanical-drill 47 53 0
+mechanical-drill 49 53 0
+mechanical-drill 51 53 0
+mechanical-drill 53 53 0
+mechanical-drill 55 53 0
+mechanical-drill 47 55 0
+mechanical-drill 49 55 0
+mechanical-drill 51 55 0
+mechanical-drill 53 55 0
+mechanical-drill 55 55 0
+@ east-wire build 64 28 lead
+titanium-conveyor 62 25 1
+titanium-conveyor 62 24 1
+mechanical-pump 59 23 0
+titanium-conveyor 62 23 1
+power-node 59 32 0 59,26;54,42;52,34;53,31;55,31;56,34;64,38;64,35
+power-node-large 54 42 0 59,32;44,37;49,31;51,31;68,36
+power-node 59 26 0 59,32;60,20;53,24
+@ east-pb build 64 28 lead
+titanium-conveyor 63 22 1
+titanium-conveyor 63 23 1
+titanium-conveyor 63 24 1
+titanium-conveyor 63 25 1
+blast-drill 60 20 0
+@ save-grid build 28 28 lead
+battery-large 20 37 0
+@ ne-node build 64 64 -
+power-node-large 59 59 0 54,42;60,56;60,61;67,56;71,60;69,64;69,67;65,69;63,67;60,51
+power-node 58 50 0 54,42;60,56;59,59;60,51
+@ diff-two build 28 28 lead
+differential-generator 34 24 0
+@ ne-sand build 64 64 -
+blast-drill 67 56 0
+mechanical-pump 66 59 0
+titanium-conveyor 65 56 1
+titanium-conveyor 65 57 1
+titanium-conveyor 65 58 1
+titanium-conveyor 65 59 1
+titanium-conveyor 65 60 1
+titanium-conveyor 65 61 1
+@ boost-lead build 28 64 copper
+overdrive-projector 22 61 0
+@ store-grid build 28 28 lead
+battery-large 17 37 0
+@ sand-pumps build 28 28 copper
+mechanical-pump 33 46 0
+conduit 34 46 1
+mechanical-pump 37 46 0
+conduit 38 46 1
+mechanical-pump 41 46 0
+conduit 42 46 1
+@ east-trunk build 64 28 -
+underflow-gate 49 30 0
+underflow-gate 48 30 0
+underflow-gate 52 30 0
+underflow-gate 53 30 0
+underflow-gate 56 30 0
+underflow-gate 57 30 0
+@ s036-264 build 64 28 -
+mechanical-pump 46 33 0
+titanium-conveyor 50 30 0
+titanium-conveyor 51 30 0
+titanium-conveyor 54 30 0
+titanium-conveyor 55 30 0
+titanium-conveyor 58 30 0
+titanium-conveyor 59 30 0
+titanium-conveyor 60 30 0
+titanium-conveyor 61 30 0
+titanium-conveyor 46 30 0
+titanium-conveyor 47 30 0
+blast-drill 43 31 0
+@ s038-264 build 64 28 -
+mechanical-pump 46 34 0
+blast-drill 48 34 0
+@ trim-sand0 clear 28 64 -
+mechanical-drill 32 52 -1
+mechanical-drill 32 55 -1
+mechanical-drill 32 57 -1
+@ wet-sand0 build 28 64 lead
+mechanical-pump 29 57 0
+laser-drill 31 57 0
+mechanical-pump 27 54 0
+conduit 28 54 0
+conduit 29 54 0
+laser-drill 31 54 0
+titanium-conveyor 33 54 1
+titanium-conveyor 33 55 1
+titanium-conveyor 33 56 1
+titanium-conveyor 33 57 1
+titanium-conveyor 33 58 1
+titanium-conveyor 33 59 1
+titanium-conveyor 33 60 1
+titanium-conveyor 33 61 1
+titanium-conveyor 33 62 1
+titanium-conveyor 33 63 1
+titanium-conveyor 33 64 1
+titanium-conveyor 33 65 1
+titanium-conveyor 33 66 1
+titanium-conveyor 33 67 2
+titanium-conveyor 32 67 2
+@ multi build 28 64 copper
+multi-press 28 68 0
+unloader 26 67 0 coal
+@ weaver-1 build 64 28 -
+phase-weaver 49 31 0
+@ s040-288 build 64 28 -
+phase-weaver 47 31 0
+@ coal-east build 64 28 -
+mechanical-pump 46 37 0
+conduit 47 37 0
+conduit 48 37 0
+conduit 49 37 0
+conduit 50 37 0
+conduit 51 37 3
+@ late-pair build 28 28 -
+thermal-generator 19 23 0
+thermal-generator 17 23 0
+@ thermal-early build 28 28 -
+thermal-generator 17 25 0
+@ weave-boost build 28 28 -
+overdrive-projector 48 28 0
+@ manual-th build 28 28 lead
+power-node 41 41 0 39,40;39,44;43,44;43,39;44,37;37,41;35,42
+@ another-kiln build 28 64 copper
+kiln 31 62 0
+kiln 31 65 0
+unloader 31 64 0
+@ s041-300 build 28 28 -
+blast-drill 52 34 0
+@ return-sand clear 64 64 -
+mechanical-drill 74 57 -1
+mechanical-drill 76 57 -1
+mechanical-drill 78 57 -1
+mechanical-drill 80 57 -1
+mechanical-drill 74 55 -1
+mechanical-drill 76 55 -1
+mechanical-drill 78 55 -1
+mechanical-drill 80 55 -1
+mechanical-drill 74 53 -1
+mechanical-drill 76 53 -1
+mechanical-drill 78 53 -1
+mechanical-drill 80 53 -1
+mechanical-drill 74 51 -1
+mechanical-drill 76 51 -1
+mechanical-drill 78 51 -1
+mechanical-drill 80 51 -1
+@ weaver-3 build 28 28 -
+phase-weaver 53 31 0
+phase-weaver 51 31 0
+@ thorium-west build 28 28 -
+bridge-conveyor 41 29 0 45,29
+bridge-conveyor 45 29 0 -1,-1
+bridge-conveyor 46 29 0 50,29
+bridge-conveyor 50 29 0 -1,-1
+blast-drill 39 31 0
+mechanical-pump 38 29 0
+@ weavers-rest build 64 28 -
+mechanical-pump 59 33 0
+blast-drill 56 34 0
+phase-weaver 55 31 0
+phase-weaver 57 31 0
+@ mono-poly build 64 28 -
+air-factory 51 39 1 =1
+additive-reconstructor 51 42 1
+@ twin build 28 64 copper
+conduit 12 63 0
+conduit 13 63 0
+mechanical-pump 12 62 0
+mechanical-pump 13 62 0
+conduit 23 64 1
+conduit 23 65 1
+conduit 23 66 0
+plastanium-compressor 24 66 0
+@ power-buffer build 28 28 -
+thermal-generator 19 21 0
+thermal-generator 17 21 0
+@ silicon-projector build 64 64 -
+overdrive-projector 60 61 0
+@ diff-ne build 64 64 -
+mechanical-pump 51 64 0
+mechanical-pump 52 63 0
+mechanical-pump 52 65 0
+mechanical-pump 53 63 0
+conduit 52 64 0
+conduit 53 64 1
+conduit 53 65 1
+conduit 53 66 1
+conduit 53 67 1
+conduit 53 68 1
+bridge-conduit 53 69 0 57,69
+bridge-conveyor 57 70 0 -1,-1
+bridge-conduit 57 69 0 -1,-1
+conveyor 57 66 2
+power-node 57 65 0 59,59;55,69;55,66;57,72;57,67;58,69;58,65;60,72;60,68
+overflow-gate 59 68 0
+sorter 59 67 0
+bridge-conveyor 60 70 0 57,70
+junction 60 67 0
+bridge-conveyor 60 66 0 60,70
+inverted-sorter 60 65 0
+conveyor 61 70 1
+inverted-sorter 61 67 0 titanium
+inverted-sorter 61 66 0
+unloader 61 65 0
+cryofluid-mixer 57 67 0
+cryofluid-mixer 58 69 0
+pyratite-mixer 58 65 0
+pyratite-mixer 60 68 0
+differential-generator 55 69 0
+differential-generator 55 66 0
+@ surge2 build 64 64 -
+surge-smelter 65 69 0
+unloader 66 67 0
+conveyor 64 67 3
+@ retire-test clear 28 28 -
+phase-weaver 31 29 -1
+@ surge1 build 28 28 -
+surge-smelter 34 28 0
+junction 31 28 0
+inverted-sorter 32 28 0
+inverted-sorter 32 29 0
+unloader 31 29 0
+@ ne-sand2 build 64 64 -
+blast-drill 71 60 0
+mechanical-pump 73 63 0
+titanium-conveyor 69 61 2
+titanium-conveyor 68 61 2
+titanium-conveyor 67 61 2
+titanium-conveyor 66 61 1
+@ ne-coal build 64 64 -
+blast-drill 60 56 0
+mechanical-pump 61 59 0
+titanium-conveyor 62 59 1
+titanium-conveyor 62 60 1
+titanium-conveyor 62 61 1
+@ sell-NW clear 28 64 -
+mechanical-drill 36 66 -1
+mechanical-drill 39 66 -1
+mechanical-drill 41 66 -1
+mechanical-drill 44 66 -1
+mechanical-drill 34 68 -1
+mechanical-drill 36 68 -1
+mechanical-drill 39 68 -1
+mechanical-drill 41 68 -1
+mechanical-drill 44 68 -1
+mechanical-drill 34 70 -1
+mechanical-drill 36 70 -1
+mechanical-drill 39 70 -1
+mechanical-drill 41 70 -1
+mechanical-drill 44 70 -1
+mechanical-drill 34 72 -1
+mechanical-drill 36 72 -1
+mechanical-drill 39 72 -1
+mechanical-drill 41 72 -1
+mechanical-drill 44 72 -1
+@ ne-coal2 build 64 64 -
+blast-drill 60 51 0
+mechanical-pump 63 50 0
+titanium-conveyor 63 52 1
+titanium-conveyor 63 53 1
+titanium-conveyor 63 54 1
+titanium-conveyor 63 55 1
+titanium-conveyor 63 56 1
+titanium-conveyor 63 57 1
+titanium-conveyor 63 58 1
+titanium-conveyor 63 59 1
+titanium-conveyor 63 60 1
+titanium-conveyor 63 61 1
+@ retire-glass clear 28 64 -
+kiln 26 60 -1
+kiln 29 60 -1
+@ revive-si build 28 64 copper
+silicon-smelter 26 60 0
+silicon-smelter 29 60 0
+@ ne-smelt build 64 64 copper
+unloader 67 64 0
+silicon-smelter 67 62 0
+silicon-smelter 67 65 0
+@ east-diff-pair build 64 64 copper
+differential-generator 57 72 0
+differential-generator 60 72 0
+@ cash-graph clear 28 64 -
+graphite-press 29 75 -1
+graphite-press 27 75 -1
+graphite-press 29 72 -1
+graphite-press 27 72 -1
+@ ti-mid build 64 28 copper
+mechanical-pump 39 27 0
+blast-drill 39 24 0
+titanium-conveyor 40 27 0
+bridge-conveyor 41 27 0 45,27
+bridge-conveyor 45 27 0 -1,-1
+bridge-conveyor 46 27 0 50,27
+bridge-conveyor 50 27 0 -1,-1
+bridge-conveyor 51 27 0 55,27
+bridge-conveyor 55 27 0 -1,-1
+titanium-conveyor 56 27 0
+bridge-conveyor 57 27 0 61,27
+bridge-conveyor 61 27 0 -1,-1
+power-node 39 28 0 39,24;43,31;36,31
+power-node 52 27 0 53,24;59,26;51,31;47,27
+@ s050-360 clear 64 28 -
+mechanical-drill 66 34 -1
+mechanical-drill 68 34 -1
+mechanical-drill 70 34 -1
+mechanical-drill 72 34 -1
+mechanical-drill 74 34 -1
+mechanical-drill 76 34 -1
+mechanical-drill 78 34 -1
+mechanical-drill 80 34 -1
+mechanical-drill 66 36 -1
+mechanical-drill 68 36 -1
+mechanical-drill 70 36 -1
+mechanical-drill 72 36 -1
+mechanical-drill 74 36 -1
+mechanical-drill 76 36 -1
+mechanical-drill 78 36 -1
+mechanical-drill 80 36 -1
+mechanical-drill 66 38 -1
+mechanical-drill 68 38 -1
+mechanical-drill 70 38 -1
+mechanical-drill 72 38 -1
+mechanical-drill 74 38 -1
+mechanical-drill 76 38 -1
+mechanical-drill 78 38 -1
+mechanical-drill 80 38 -1
+mechanical-drill 66 40 -1
+mechanical-drill 68 40 -1
+mechanical-drill 70 40 -1
+mechanical-drill 72 40 -1
+mechanical-drill 74 40 -1
+mechanical-drill 76 40 -1
+mechanical-drill 78 40 -1
+mechanical-drill 80 40 -1
+mechanical-drill 66 42 -1
+mechanical-drill 68 42 -1
+mechanical-drill 70 42 -1
+mechanical-drill 72 42 -1
+mechanical-drill 74 42 -1
+mechanical-drill 76 42 -1
+mechanical-drill 78 42 -1
+mechanical-drill 80 42 -1
+mechanical-drill 66 44 -1
+mechanical-drill 68 44 -1
+mechanical-drill 70 44 -1
+mechanical-drill 72 44 -1
+mechanical-drill 74 44 -1
+mechanical-drill 76 44 -1
+mechanical-drill 78 44 -1
+mechanical-drill 80 44 -1
+@ more-east build 28 28 copper
+mechanical-drill 47 15 0
+@ backup-wire build 28 28 copper
+power-node 46 32 0 44,37;43,31;47,27
+power-node 47 27 0 46,32;47,23;47,24;43,24;43,31;47,31
+@ west-trunk build 28 28 -
+underflow-gate 48 26 0
+underflow-gate 49 26 0
+underflow-gate 52 26 0
+underflow-gate 53 26 0
+power-node 47 23 0 49,24;43,24;51,24;53,24;51,21;43,20
+@ ti-lower build 28 28 copper
+mechanical-pump 27 16 0
+conduit 27 15 0
+conduit 28 15 0
+conduit 29 15 0
+inverted-sorter 29 16 0
+blast-drill 31 16 0
+bridge-conveyor 28 16 0 28,19
+bridge-conveyor 28 19 0 28,23
+bridge-conveyor 28 23 0 29,23
+bridge-conveyor 29 23 0 -1,-1
+inverted-sorter 29 25 0
+@ retire-mono clear 64 28 -
+air-factory 51 39 -1
+additive-reconstructor 51 42 -1
+@ press-row build 64 28 -
+blast-drill 43 24 0
+mechanical-pump 46 25 0
+titanium-conveyor 46 26 0
+titanium-conveyor 47 26 0
+titanium-conveyor 50 26 0
+titanium-conveyor 51 26 0
+titanium-conveyor 54 26 0
+titanium-conveyor 55 26 0
+titanium-conveyor 56 26 0
+titanium-conveyor 57 26 0
+bridge-conveyor 58 26 0 60,26
+bridge-conveyor 60 26 0 -1,-1
+titanium-conveyor 61 26 0
+plastanium-compressor 53 24 0
+conduit 59 16 2
+conduit 58 16 2
+bridge-conduit 57 16 0 57,18
+bridge-conduit 57 18 0 -1,-1
+conduit 57 19 1
+conduit 57 20 1
+conduit 57 21 1
+conduit 57 22 1
+conduit 57 23 2
+conduit 56 23 2
+conduit 55 23 2
+conduit 54 23 2
+liquid-router 48 23 0
+liquid-router 49 23 0
+liquid-router 50 23 0
+liquid-router 51 23 0
+liquid-router 52 23 0
+liquid-router 53 23 0
+impulse-pump 61 15 0
+plastanium-compressor 47 24 0
+power-node 62 18 0
+@ press-b build 64 28 -
+plastanium-compressor 49 24 0
+plastanium-compressor 51 24 0
+@ ti-boost build 28 28 copper
+blast-drill 12 31 0
+mechanical-pump 13 29 0
+titanium-conveyor 14 29 3
+titanium-conveyor 14 28 0
+titanium-conveyor 15 28 0
+titanium-conveyor 16 28 0
+titanium-conveyor 17 28 0
+titanium-conveyor 18 28 0
+titanium-conveyor 19 28 0
+titanium-conveyor 20 28 0
+titanium-conveyor 21 28 0
+titanium-conveyor 22 28 1
+@ preheat build 28 28 -
+plastanium-compressor 47 21 0
+plastanium-compressor 49 21 0
+@ pump-oil build 64 28 -
+impulse-pump 61 12 0
+conduit 59 13 2
+conduit 58 13 1
+conduit 58 14 1
+liquid-router 58 15 0
+power-node 57 12 0 53,13;61,12;56,17
+@ s051-372 build 64 28 -
+vault 68 31 0
+unloader 70 30 0 silicon
+unloader 70 31 0 titanium
+unloader 70 32 0 plastanium
+unloader 69 29 0 titanium
+unloader 69 33 0
+@ s064-468 build 64 28 -
+mechanical-pump 46 21 0
+titanium-conveyor 46 20 0
+titanium-conveyor 47 20 0
+underflow-gate 48 20 0
+underflow-gate 49 20 0
+titanium-conveyor 50 20 0
+titanium-conveyor 51 20 0
+underflow-gate 52 20 0
+underflow-gate 53 20 0
+titanium-conveyor 54 20 0
+titanium-conveyor 55 20 1
+titanium-conveyor 55 21 1
+bridge-conveyor 55 22 0 55,24
+bridge-conveyor 55 24 0 -1,-1
+titanium-conveyor 55 25 1
+@ s066-492 build 64 28 -
+blast-drill 43 20 0
+@ s052-384 build 64 28 -
+unloader 68 33 0
+unloader 67 33 0
+unloader 66 32 0
+underflow-gate 66 33 0
+underflow-gate 65 33 0
+unloader 66 39 0
+@ s054-396 build 64 28 -
+naval-factory 64 38 3 =0
+@ preload-row build 64 28 -
+plastanium-compressor 51 21 0
+@ second-row build 64 28 -
+plastanium-compressor 53 21 0
+@ retire-ne-coal clear 64 28 -
+blast-drill 60 51 -1
+@ retire-grid clear 28 28 -
+battery-large 17 37 -1
+@ southeast-dome place 64 28 -
+overdrive-dome 59 28 0
+@ stop-surge-ne clear 64 64 -
+unloader 66 67 -1
+surge-smelter 65 69 -1
+@ stop-surge clear 28 28 -
+mechanical-pump 36 29 -1
+laser-drill 36 31 -1
+unloader 31 29 -1
+surge-smelter 34 28 -1
+@ s061-444 clear 28 28 -
+overdrive-projector 48 28 -1
+@ s059-432 build 64 28 -
+overflow-gate 71 29 0
+unloader 74 37 0 titanium
+overflow-gate 75 37 0
+bridge-conveyor 71 38 0 54,-123
+bridge-conveyor 74 38 0 71,38
+bridge-conveyor 75 38 0 75,40
+bridge-conveyor 75 40 0 54,-123
+power-node 77 39 0 74,33;71,39;73,40;81,34
+@ s055-408 build 64 28 -
+multiplicative-reconstructor 68 36 0
+additive-reconstructor 64 35 0
+@ s058-420 build 64 28 -
+inverted-sorter 70 33 0
+inverted-sorter 70 29 0
+@ dock-parallel-feeds build 64 28 -
+unloader 67 27 0 silicon
+unloader 67 26 0 plastanium
+armored-conveyor 68 26 0
+titanium-conveyor 69 26 0
+titanium-conveyor 70 26 0
+titanium-conveyor 71 26 0
+titanium-conveyor 72 26 0
+titanium-conveyor 73 26 0
+titanium-conveyor 74 26 0
+titanium-conveyor 75 26 0
+titanium-conveyor 76 26 1
+titanium-conveyor 76 27 1
+titanium-conveyor 76 28 1
+titanium-conveyor 76 29 1
+titanium-conveyor 68 27 0
+titanium-conveyor 69 27 0
+titanium-conveyor 70 27 0
+titanium-conveyor 71 27 0
+titanium-conveyor 72 27 0
+titanium-conveyor 73 27 0
+titanium-conveyor 74 27 1
+titanium-conveyor 74 28 1
+titanium-conveyor 74 29 1
+unloader 67 28 0 titanium
+titanium-conveyor 68 28 0
+titanium-conveyor 69 28 0
+titanium-conveyor 70 28 0
+titanium-conveyor 71 28 0
+titanium-conveyor 72 28 0
+titanium-conveyor 73 29 1
+titanium-conveyor 73 28 1
+bridge-conveyor 68 29 0 72,29
+bridge-conveyor 72 29 0
+unloader 67 29 0 titanium
+@ southeast-t4 place 64 28 -
+exponential-reconstructor 74 33 3
+@ southeast-rally rally - - -
+rally 74 33 0 95,28
+@ pay-for-water clear 64 28 -
+blast-drill 48 34 -1
+@ late-water build 64 28 -
+bridge-conduit 71 37 0 54,-123
+bridge-conduit 73 39 0 54,-123
+bridge-conduit 75 39 0 73,39
+bridge-conduit 76 39 0 54,-123
+bridge-conduit 78 39 0 76,39
+bridge-conduit 71 41 0 71,37
+conduit 72 41 2
+bridge-conduit 75 41 0 71,41
+impulse-pump 84 31 0
+conduit 83 33 1
+conduit 83 34 1
+conduit 83 35 1
+conduit 83 36 1
+conduit 83 37 1
+conduit 83 38 2
+conduit 82 38 2
+conduit 81 38 2
+conduit 80 38 1
+conduit 80 39 2
+conduit 79 39 2
+@ s063-456 build 64 28 -
+power-node 81 34 0 77,39;84,31
+power-node 70 39 0 72,37;
+@ s062-444 build 64 28 -
+cryofluid-mixer 71 39 0
+@ restore-dome build 64 28 -
+unloader 61 28 0
+@ stop-buying-mono clear 64 28 -
+phase-weaver 47 31 -1
+phase-weaver 49 31 -1
+phase-weaver 51 31 -1
+blast-drill 52 34 -1
+@ late-cryo build 64 28 -
+cryofluid-mixer 73 40 0
+cryofluid-mixer 76 40 0
+cryofluid-mixer 72 37 0
+cryofluid-mixer 76 37 0
+@ return-east-ore clear 64 28 -
+phase-weaver 57 31 -1
+phase-weaver 55 31 -1
+phase-weaver 53 31 -1
+mechanical-drill 47 11 -1
+mechanical-drill 49 11 -1
+mechanical-drill 51 11 -1
+mechanical-drill 53 11 -1
+mechanical-drill 55 11 -1
+mechanical-drill 47 13 -1
+mechanical-drill 49 13 -1
+mechanical-drill 51 13 -1
+mechanical-drill 53 13 -1
+mechanical-drill 55 13 -1
+mechanical-drill 47 15 -1
+@ lower-returns build 64 28 -
+blast-drill 43 16 0
+mechanical-pump 46 17 0
+titanium-conveyor 46 18 0
+titanium-conveyor 47 18 0
+liquid-router 48 15 0
+underflow-gate 48 18 0
+liquid-router 49 15 0
+underflow-gate 49 18 0
+conduit 50 15 2
+titanium-conveyor 50 18 0
+conduit 51 15 2
+titanium-conveyor 51 18 0
+liquid-router 52 15 0
+underflow-gate 52 18 0
+liquid-router 53 15 0
+underflow-gate 53 18 0
+conduit 54 15 2
+titanium-conveyor 54 18 0
+conduit 55 15 2
+phase-conveyor 55 18 0 55,26
+conduit 57 15 2
+conduit 56 15 2
+plastanium-compressor 47 16 0
+plastanium-compressor 49 16 0
+power-node 47 15 0 49,16;49,13;43,16;43,12;51,13;51,16;53,13;53,16;58,22
+@ upgrade-plastics-return clear 64 28 -
+titanium-conveyor 55 26 -1
+titanium-conveyor 61 26 -1
+blast-drill 39 31 -1
+@ upper-return build 64 28 -
+phase-conveyor 55 26 0 61,26
+phase-conveyor 61 26 0 -1,-1
+@ dock-plastanium-bridge-power place 64 28 -
+power-node 56 17 0
+@ retire-strip clear 64 28 -
+blast-drill 43 31 -1
+blast-drill 56 34 -1
+@ lower-four-last build 64 28 -
+plastanium-compressor 51 16 0
+plastanium-compressor 53 16 0
+@ sell-finish clear 28 28 -
+mechanical-pump 31 33 -1
+laser-drill 31 35 -1
+mechanical-pump 29 39 -1
+laser-drill 31 39 -1
+laser-drill 31 42 -1
+mechanical-pump 29 41 -1
+mechanical-pump 33 33 -1
+laser-drill 34 35 -1
+@ bottom-returns build 64 28 -
+blast-drill 43 12 0
+titanium-conveyor 46 12 0
+mechanical-pump 46 13 0
+titanium-conveyor 47 12 0
+underflow-gate 48 12 0
+underflow-gate 49 12 0
+titanium-conveyor 50 12 0
+titanium-conveyor 51 12 0
+underflow-gate 52 12 0
+underflow-gate 53 12 0
+titanium-conveyor 54 12 0
+titanium-conveyor 55 12 1
+titanium-conveyor 55 13 1
+bridge-conveyor 55 14 0 55,16
+bridge-conveyor 55 16 0 -1,-9
+titanium-conveyor 55 17 1
+@ bottom-four build 64 28 -
+plastanium-compressor 47 13 0
+plastanium-compressor 49 13 0
+@ bottom-thermal build 28 28 -
+thermal-generator 15 23 0
+thermal-generator 15 25 0
+@ maintain wait - - 3600

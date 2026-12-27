@@ -1,0 +1,19 @@
+# After s013-108, tick 7287 in the same run as fish-staged-nine.toml.
+second = 121.45
+stock = { lead = 81, metaglass = 79, graphite = 27, titanium = 2, silicon = 300 }
+
+[counts]
+"mechanical-drill:copper" = 80
+"mechanical-drill:coal" = 42
+"mechanical-drill:sand" = 22
+"mechanical-drill:lead" = 33
+combustion-generator = 2
+silicon-smelter = 2
+graphite-press = 8
+kiln = 2
+"mechanical-pump:water" = 2
+"pneumatic-drill:titanium" = 8
+
+[warming_until]
+# Completion ticks 6949..7261 plus the 390-tick effective lag.
+"pneumatic-drill:titanium" = [122.316667, 123, 123.633333, 124.666667, 125.766667, 126.35, 126.9, 127.516667]
