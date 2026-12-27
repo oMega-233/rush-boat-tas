@@ -20,4 +20,6 @@ python3 qualify.py routes/crest.txt --seed 11 --limit 17999
 
 前期用密铺机械钻和手搬省下物流成本，提前启动超速。建造 T4 时，三架 Poly 从第一帧起就参与施工。
 
-[建造顺序](tools/world-observer/examples/rush-boat/theory/routes/crest.txt) · [搬运策略](tools/world-observer/examples/rush-boat/theory/routes/crest.haul) · [求解器与实验记录](tools/world-observer/examples/rush-boat/theory/README.md) · [来源与许可](NOTICE.md)
+[建造顺序](tools/world-observer/examples/rush-boat/theory/routes/crest.txt) · [搬运策略](tools/world-observer/examples/rush-boat/theory/routes/crest.haul) · [求解器与实验记录](tools/world-observer/examples/rush-boat/theory/README.md)
+
+本项目原创内容采用 [GPL-3.0-only](LICENSE)。地图、第三方素材和视频不在授权范围内，详见[来源与许可](NOTICE.md)。
