@@ -6,7 +6,7 @@
 
 ## 复现
 
-Linux 需要 Bash、curl、Python 3.12+、支持 C++17 的 g++ 和 JDK 21。先[准备练习存档](fixtures/README.md)，再从仓库根目录运行以下命令。首次构建会下载并校验官方服务端。
+Linux 需要 Bash、curl、Python 3.12+、支持 C++17 的 g++ 和 JDK 21。在仓库根目录运行以下命令。首次构建会下载并校验官方服务端和 [Fish 地图](fixtures/README.md)。
 
 ```bash
 ./setup.sh

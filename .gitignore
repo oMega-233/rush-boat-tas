@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 *.class
 /fixtures/*.msav
+/fixtures/*.msav.part.*
